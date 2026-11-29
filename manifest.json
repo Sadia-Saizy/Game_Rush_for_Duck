@@ -2,8 +2,17 @@
   "name": "Rush for Ducks",
   "short_name": "Rush for Ducks",
   "description": "Arcade endless-runner starring Sailor, Chef, Wooly, Surfer, Sparkle, Hopper, and Quack with individualized rival enemies.",
-  "start_url": "./",
+  "scope": "/Game_Rush_for_Duck/",
+  "start_url": "/Game_Rush_for_Duck/",
   "display": "standalone",
   "background_color": "#1a103c",
-  "theme_color": "#1a103c"
+  "theme_color": "#1a103c",
+  "icons": [
+    {
+      "src": "/Game_Rush_for_Duck/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
