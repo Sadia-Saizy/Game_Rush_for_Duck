@@ -1,22 +1,19 @@
-Rush for Ducks
-
+## Rush for Ducks
+An arcade endless-runner and platformer built as an installable Progressive Web App (PWA) and hosted on GitHub Pages.
 🎮 Play Now: https://sadia-saizy.github.io/Game_Rush_for_Duck/
 
-An arcade endless-runner and platformer built as an installable Progressive Web App (PWA) and hosted on GitHub Pages.
-
-📱 Scan to Play on Mobile:
-<br />
+📱 Scan to Play on Mobile: <br />
 <img width="220" alt="Rush for Ducks QR Code" src="https://github.com/user-attachments/assets/c196bcbf-447a-47ff-874c-1a17ef35fde4" />
 
-Playable Cast & Rivals
+## Playable Cast & Rivals
 
-Sailor (Level 1): Skipper duck in a white cap with an anchor emblem and double-flap agility along the harbor pier (Rival: Barnacle Crow).
+Sailor Duck (Level 1): Sailoe duck in a white cap with an anchor emblem and double-flap agility along the harbor pier (Rival: Barnacle Crow).
 
-Chef (Level 3): Pastry chef duck in a pink toque hat and apron featuring air gliding and a mid-air dive ground-smash earthquake on the sunny bistro terrace (Rival: Skillet Ember).
+Chef Duck (Level 3): Pastry chef duck in a pink toque hat and apron featuring air gliding and a mid-air dive ground-smash earthquake on the sunny bistro terrace (Rival: Skillet Ember).
 
-Wooly (Level 10): Fluffy golden-wooly duck with bouncy curls, triple-flap lift, and a Sonic Wooly Blast in the skyward cloud meadow (Rival: Thunder Hawk).
+Wooly Duck (Level 10): Fluffy golden-wooly duck with bouncy curls, triple-flap lift, and a Sonic Wooly Blast in the skyward cloud meadow (Rival: Thunder Hawk).
 
-Surfer (Level 13): Sun-shades wave duck on a surfboard with triple-flap lift and a Tidal Wave Surge that scares off rivals at the golden reef break (Rival: Chirp the Reef Shark).
+Surfer Duck (Level 13): Sun-shades wave duck on a surfboard with triple-flap lift and a Tidal Wave Surge that scares off rivals at the golden reef break (Rival: Chirp the Reef Shark).
 
 Sparkle (Level 16): Starlight cosmo duck with a helmet aura, triple-flap lift, and a Cosmic Star Burst along the starlit skyway (Rival: Nebula Phantom).
 
@@ -28,7 +25,7 @@ Gameplay & Controls
 
 Web Audio Sound Engine: Synthesized audio cues for jumping, collecting items, hero specials, level-ups, and mute toggling.
 
-Keyboard Controls:
+## Keyboard Controls:
 
 Space / W / ArrowUp: Jump & Flap (hold with Chef to glide)
 
@@ -42,7 +39,7 @@ P / Esc: Pause / Resume
 
 Mobile & Touch Controls: Tap on the canvas, or use the on-screen JUMP / FLY, DUCK / DIVE, and SPECIAL buttons.
 
-Repository Files
+## Repository Files
 
 index.html: Single-file game application with the canvas loop, procedural character and rival artwork, HUD, modals, and sound engine.
 
