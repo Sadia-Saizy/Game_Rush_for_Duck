@@ -9,7 +9,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Rush for Ducks" />
   <link id="pwa-manifest-link" rel="manifest" href="./manifest.json" />
-  
+
   <title>Rush for Ducks</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -404,7 +404,7 @@
   <script>
     /**
      * RUSH FOR DUCKS
-     * 2D Arcade Endless-Runner starring Sailor, Chef, Wooly, and Surfer
+     * 2D Arcade Endless-Runner starring Sailor, Chef, Wooly, Surfer, Sparkle, Hopper & Quack
      */
 
     (function setupIndependentPwa() {
@@ -416,7 +416,7 @@
           const fallbackManifest = {
             name: 'Rush for Ducks',
             short_name: 'Rush for Ducks',
-            description: 'Arcade endless-runner starring Sailor, Chef, Wooly, and Surfer!',
+            description: 'Arcade endless-runner starring Sailor, Chef, Wooly, Surfer, Sparkle, Hopper & Quack!',
             display: 'standalone',
             background_color: '#1a103c',
             theme_color: '#1a103c'
@@ -501,7 +501,7 @@
           this.playTone(340, 520, 0.14, 'triangle', 0.13, 0.05);
         } else if (heroId === 'wooly') {
           this.playTone(220 + jumpNum * 45, 410 + jumpNum * 55, 0.18, 'sine', 0.18);
-        } else if (heroId === 'surfer') {
+        } else {
           this.playTone(460 + jumpNum * 80, 820 + jumpNum * 90, 0.14, 'triangle', 0.15);
         }
       }
@@ -547,6 +547,8 @@
     }
 
     const sfx = new SoundEngine();
+
+    const HERO_ORDER = ['sailor', 'chef', 'wooly', 'surfer', 'sparkle', 'hopper', 'quack'];
 
     const HEROES = {
       sailor: {
@@ -663,351 +665,220 @@
             <line x1="43" y1="28" x2="46" y2="28" stroke="#0F172A" stroke-width="2.5"/>
             <line x1="33" y1="27" x2="36" y2="32" stroke="#38BDF8" stroke-width="1.6"/>
             <line x1="49" y1="27" x2="52" y2="32" stroke="#38BDF8" stroke-width="1.6"/>
-      surfer: {
-        id: 'surfer',
-        name: 'Surfer',
-        title: 'Sun-Shades Wave Duck',
-        unlockLevel: 13,
-        maxHearts: 4,
-        maxJumps: 3,
-        speedMult: 1.22,
-        jumpForce: -735,
-        gravity: 1660,
-        theme: 'surf',
-        themeLabel: 'Golden Reef Break',
-        badgeColor: 'bg-cyan-200 text-cyan-950',
-        abilityName: 'Tidal Wave Surge (Scares Shark!)',
-        description: 'A cool wave-riding duck rocking dark shades and a bright surfboard who unleashes a sparkling tidal surge that sends Chirp flying!',
-        svg: `
-          <svg viewBox="0 0 80 80" class="w-full h-full">
-            <rect x="14" y="64" width="52" height="7" rx="3.5" fill="#06B6D4" stroke="#0F172A" stroke-width="2.6"/>
-            <path d="M33 56 L32 64 M47 56 L48 64" stroke="#592C0C" stroke-width="3.2" stroke-linecap="round"/>
-            <ellipse cx="40" cy="41" rx="21" ry="19" fill="#FACC15" stroke="#592C0C" stroke-width="3.2"/>
-            <rect x="30" y="25" width="13" height="9" rx="2.5" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
-            <rect x="46" y="25" width="13" height="9" rx="2.5" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
-            <line x1="43" y1="28" x2="46" y2="28" stroke="#0F172A" stroke-width="2.5"/>
-            <line x1="33" y1="27" x2="36" y2="32" stroke="#38BDF8" stroke-width="1.6"/>
-            <line x1="49" y1="27" x2="52" y2="32" stroke="#38BDF8" stroke-width="1.6"/>
-            <path d="M43 37 Q59 36 60 41 Q59 46 43 45 Z" fill="#F97316" stroke="#592C0C" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M40 38 Q56 36 57 41 Q56 46 40 45 Z" fill="#F97316" stroke="#592C0C" stroke-width="2.4" stroke-linejoin="round"/>
           </svg>`
       },
       sparkle: {
         id: 'sparkle',
         name: 'Sparkle',
-        title: 'Cosmic Space Duck',
+        title: 'Starlight Cosmo Duck',
         unlockLevel: 16,
         maxHearts: 4,
         maxJumps: 3,
-        speedMult: 1.24,
-        jumpForce: -670,
-        gravity: 1320,
-        theme: 'space',
-        themeLabel: 'Starlight Space Orbit',
+        speedMult: 1.25,
+        jumpForce: -740,
+        gravity: 1640,
+        theme: 'cloud',
+        themeLabel: 'Starlit Skyway',
         badgeColor: 'bg-indigo-200 text-indigo-950',
-        abilityName: 'Low-G Star Float + Meteor Spark Burst',
-        description: 'An astronaut-visored oval space duck cruising through deep starlight with low gravity and a sparkling star burst that vaporizes hazards!',
+        abilityName: 'Triple Flap + Cosmic Star Burst',
+        description: 'A cosmic-suited duck surrounded by starlight who releases a radiant burst that clears nearby rivals and obstacles.',
         svg: `
           <svg viewBox="0 0 80 80" class="w-full h-full">
-            <path d="M32 63 L32 73 M23 76 L32 72 L41 76 Z M48 63 L48 73 M39 76 L48 72 L57 76 Z" fill="#FB923C" stroke="#1E1B4B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <ellipse cx="40" cy="46" rx="23.5" ry="17" fill="#E0E7FF" stroke="#1E1B4B" stroke-width="3.2"/>
-            <ellipse cx="42" cy="34" rx="15" ry="12" fill="#38BDF8" fill-opacity="0.35" stroke="#1E1B4B" stroke-width="2.6"/>
-            <ellipse cx="42" cy="35" rx="11" ry="8.5" fill="#FDE047" stroke="#1E1B4B" stroke-width="2.2"/>
-            <circle cx="38" cy="34" r="2.6" fill="#0F172A"/>
-            <circle cx="47" cy="34" r="2.4" fill="#0F172A"/>
-            <path d="M44 37 Q58 36 59 40.5 Q58 44.5 44 44 Z" fill="#FB923C" stroke="#1E1B4B" stroke-width="2.2" stroke-linejoin="round"/>
-            <path d="M62 16 L64 21 L69 23 L64 25 L62 30 L60 25 L55 23 L60 21 Z" fill="#FDE047"/>
+            <circle cx="40" cy="42" r="27" fill="none" stroke="#818CF8" stroke-width="2.5" stroke-dasharray="5 4"/>
+            <ellipse cx="40" cy="45" rx="21" ry="18" fill="#E0E7FF" stroke="#1E1B4B" stroke-width="3"/>
+            <circle cx="42" cy="32" r="13" fill="#FDE047" stroke="#1E1B4B" stroke-width="2.5"/>
+            <path d="M42 38 Q57 36 58 41 Q57 46 42 45 Z" fill="#FB923C" stroke="#1E1B4B" stroke-width="2.4" stroke-linejoin="round"/>
           </svg>`
       },
       hopper: {
         id: 'hopper',
         name: 'Hopper',
-        title: 'Spring-Loaded Bunny-Ear Duck',
+        title: 'Bunny-Ear Spring Duck',
         unlockLevel: 19,
-        maxHearts: 4,
+        maxHearts: 5,
         maxJumps: 3,
-        speedMult: 1.27,
-        jumpForce: -810,
-        gravity: 1920,
-        theme: 'meadow',
-        themeLabel: 'Spring Clover Meadow',
-        badgeColor: 'bg-lime-200 text-lime-950',
-        abilityName: 'Super Spring Hop + Triple Bounce',
-        description: 'A bouncy oval duck wearing tall perked bunny ears who launches sky-high with springy hops and nimble mid-air bounds!',
+        speedMult: 1.28,
+        jumpForce: -755,
+        gravity: 1620,
+        theme: 'bistro',
+        themeLabel: 'Sunlit Garden Path',
+        badgeColor: 'bg-orange-200 text-orange-950',
+        abilityName: 'Triple Flap + Spring Mega-Hop',
+        description: 'A bouncy bunny-eared duck with extra hearts and a springy mega-hop special that launches high above hazards.',
         svg: `
           <svg viewBox="0 0 80 80" class="w-full h-full">
-            <path d="M32 63 L32 73 M23 76 L32 72 L41 76 Z M48 63 L48 73 M39 76 L48 72 L57 76 Z" fill="#F97316" stroke="#3F2E05" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <ellipse cx="32" cy="17" rx="5.5" ry="13" transform="rotate(-10 32 17)" fill="#FEF08A" stroke="#3F2E05" stroke-width="2.6"/>
-            <ellipse cx="46" cy="17" rx="5.5" ry="13" transform="rotate(10 46 17)" fill="#FEF08A" stroke="#3F2E05" stroke-width="2.6"/>
-            <ellipse cx="32" cy="17.5" rx="2.4" ry="8" transform="rotate(-10 32 17.5)" fill="#F9A8D4"/>
-            <ellipse cx="46" cy="17.5" rx="2.4" ry="8" transform="rotate(10 46 17.5)" fill="#F9A8D4"/>
-            <ellipse cx="40" cy="46" rx="23.5" ry="17" fill="#FDE047" stroke="#3F2E05" stroke-width="3.2"/>
-            <circle cx="36" cy="36" r="3.4" fill="#1E1B4B"/>
-            <circle cx="46" cy="35" r="3.2" fill="#1E1B4B"/>
-            <circle cx="35" cy="34.8" r="1.3" fill="#FFFFFF"/>
-            <path d="M41 40 Q57 39 58 43.5 Q57 47.5 41 47 Z" fill="#F97316" stroke="#3F2E05" stroke-width="2.2" stroke-linejoin="round"/>
+            <ellipse cx="32" cy="18" rx="5" ry="12" transform="rotate(-12 32 18)" fill="#FEF08A" stroke="#3F2E05" stroke-width="2.5"/>
+            <ellipse cx="48" cy="18" rx="5" ry="12" transform="rotate(12 48 18)" fill="#FEF08A" stroke="#3F2E05" stroke-width="2.5"/>
+            <ellipse cx="40" cy="46" rx="21" ry="18" fill="#FDE047" stroke="#3F2E05" stroke-width="3"/>
+            <path d="M41 40 Q57 38 58 43 Q57 48 41 47 Z" fill="#F97316" stroke="#3F2E05" stroke-width="2.4" stroke-linejoin="round"/>
           </svg>`
       },
       quack: {
         id: 'quack',
         name: 'Quack',
-        title: 'Rockstar Duck',
+        title: 'Rockstar Riff Duck',
         unlockLevel: 22,
         maxHearts: 5,
         maxJumps: 3,
-        speedMult: 1.3,
-        jumpForce: -755,
-        gravity: 1700,
-        theme: 'stage',
-        themeLabel: 'Neon Rock Arena',
+        speedMult: 1.32,
+        jumpForce: -750,
+        gravity: 1640,
+        theme: 'surf',
+        themeLabel: 'Sunset Stage Pier',
         badgeColor: 'bg-fuchsia-200 text-fuchsia-950',
-        abilityName: 'Power-Chord Sonic Quack Blast',
-        description: 'Quack is a rockstar duck with a spiky mohawk crest, cool star shades, and a blasting electric guitar who rocks the stage with a sonic quack wave!',
+        abilityName: 'Triple Flap + Rockstar Sonic Quack',
+        description: 'A mohawk-rocking duck with electric guitar flair whose sonic quack shockwave knocks back rivals and obstacles.',
         svg: `
           <svg viewBox="0 0 80 80" class="w-full h-full">
-            <path d="M32 63 L32 73 M23 76 L32 72 L41 76 Z M48 63 L48 73 M39 76 L48 72 L57 76 Z" fill="#F97316" stroke="#18181B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <polygon points="30,22 25,9 36,19 41,7 45,19 54,11 49,23" fill="#EC4899" stroke="#18181B" stroke-width="2.4" stroke-linejoin="round"/>
-            <ellipse cx="40" cy="46" rx="23.5" ry="17" fill="#FACC15" stroke="#18181B" stroke-width="3.2"/>
-            <polygon points="34,26 36.5,31 42,31.5 37.8,35 39.2,40.5 34,37.5 28.8,40.5 30.2,35 26,31.5 31.5,31" fill="#A855F7" stroke="#18181B" stroke-width="1.8"/>
-            <polygon points="48,26 50.5,31 56,31.5 51.8,35 53.2,40.5 48,37.5 42.8,40.5 44.2,35 40,31.5 45.5,31" fill="#A855F7" stroke="#18181B" stroke-width="1.8"/>
-            <path d="M43 40 Q59 39 60 44 Q59 48 43 47 Z" fill="#F97316" stroke="#18181B" stroke-width="2.2" stroke-linejoin="round"/>
-            <ellipse cx="26" cy="50" rx="11" ry="6.5" transform="rotate(-24 26 50)" fill="#EF4444" stroke="#18181B" stroke-width="2.4"/>
-            <rect x="34" y="42" width="22" height="4" rx="2" transform="rotate(-24 34 42)" fill="#E4E4E7" stroke="#18181B" stroke-width="1.8"/>
+            <path d="M28 24 L24 11 L36 21 L40 9 L44 21 L54 12 L50 24 Z" fill="#EC4899" stroke="#18181B" stroke-width="2.4" stroke-linejoin="round"/>
+            <ellipse cx="40" cy="46" rx="21" ry="18" fill="#FACC15" stroke="#18181B" stroke-width="3"/>
+            <rect x="29" y="29" width="11" height="8" rx="2.5" fill="#A855F7" stroke="#18181B" stroke-width="2"/>
+            <rect x="44" y="29" width="11" height="8" rx="2.5" fill="#A855F7" stroke="#18181B" stroke-width="2"/>
+            <path d="M41 40 Q57 38 58 43 Q57 48 41 47 Z" fill="#F97316" stroke="#18181B" stroke-width="2.4" stroke-linejoin="round"/>
           </svg>`
       }
     };
 
     const DUCK_RIVALS = {
       sailor: {
-        name: 'Pirate',
-        title: 'Swashbuckling Sea Raider',
-        color: '#DC2626',
-        accent: '#FACC15',
-        description: 'A mischievous pirate raider who charges along the harbor with hat and eye-patch—fleeing when Sailor blasts waves!'
+        name: 'Barnacle Crow',
+        color: '#1E293B',
+        description: 'A salty harbor rival swooping low across the pier to ruffle Sailor feathers.'
       },
       chef: {
-        name: 'Fire',
-        title: 'Blazing Stove Flame',
+        name: 'Skillet Ember',
         color: '#EF4444',
-        accent: '#FDE047',
-        description: 'A flickering kitchen flame spirit that dances and darts across the bistro—extinguished when Chef slams down with a Pan Earthquake!'
+        description: 'A sizzling kitchen rival that darts forward along the bistro terrace.'
       },
       wooly: {
-        name: 'Wolf',
-        title: 'Howling Cloud Wolf',
+        name: 'Thunder Hawk',
         color: '#475569',
-        accent: '#E2E8F0',
-        description: 'A nimble mountain wolf prowling the cloud meadow—blown away when Wooly unleashes a Sonic Wooly Blast!'
+        description: 'A storm-cloud rival patrolling the high skyward meadow.'
       },
       surfer: {
-        name: 'Shark',
-        title: 'Fin-Slashing Reef Shark',
+        name: 'Chirp the Reef Shark',
         color: '#0284C7',
-        accent: '#BAE6FD',
-        description: 'A sleek finned shark slicing through the surf break—sent zooming away when Surfer triggers a Tidal Wave Surge!'
+        description: 'A finned wave rival charging through the reef break—scared off by Surfer’s Tidal Wave Surge!'
       },
       sparkle: {
-        name: 'Meteor',
-        title: 'Blazing Space Meteor',
-        color: '#A855F7',
-        accent: '#FDE047',
-        description: 'A streaking cosmic meteor rocketing through deep space—shattered into stardust by Sparkle’s Cosmic Star Burst!'
+        name: 'Nebula Phantom',
+        color: '#7E22CE',
+        description: 'A cosmic rival weaving through starlight obstacles.'
       },
       hopper: {
-        name: 'Fox',
-        title: 'Pouncing Meadow Fox',
+        name: 'Burrow Bandit',
         color: '#EA580C',
-        accent: '#FEF08A',
-        description: 'A quick-footed red fox bounding through the clover meadow—out-jumped by Hopper’s Super Spring Hop!'
+        description: 'A fast garden rival bounding across the sunlit path.'
       },
       quack: {
-        name: 'Rival Rocker',
-        title: 'Backstage Riff Rival',
+        name: 'Feedback Gremlin',
         color: '#EC4899',
-        accent: '#38BDF8',
-        description: 'A rival rockstar trying to steal the spotlight on stage—blown off-beat by Quack’s Power-Chord Sonic Quack Blast!'
+        description: 'A loud stage rival crashing toward Quack’s spotlight.'
       }
     };
 
-    function getCurrentRival() {
-      const heroId = state.selectedHeroId;
-      return DUCK_RIVALS[heroId] || DUCK_RIVALS.sailor;
-    }
+    const STORAGE_KEY = 'rush_for_ducks_save_v1';
 
-    const ENEMY_CHIRP = {
-      name: 'Chirp',
-      title: 'Swooping Robin Rival',
-      description: 'A feisty red-breasted robin who patrols high, mid, and low flight paths and dives as levels rise—or flees when Chef triggers an earthquake or Surfer unleashes a tidal wave!',
-      svg: `
-        <svg viewBox="0 0 80 80" class="w-full h-full">
-          <path d="M52 44 L72 36 L68 48 Z" fill="#78350F" stroke="#451A03" stroke-width="2.5" stroke-linejoin="round"/>
-          <ellipse cx="40" cy="43" rx="22" ry="17" fill="#92400E" stroke="#451A03" stroke-width="3"/>
-          <ellipse cx="31" cy="47" rx="12" ry="11" fill="#F97316"/>
-          <circle cx="27" cy="36" r="5" fill="#FFFFFF" stroke="#451A03" stroke-width="2.2"/>
-          <circle cx="26" cy="36" r="2.2" fill="#0F172A"/>
-          <polygon points="18,38 8,41 18,44" fill="#FBBF24" stroke="#451A03" stroke-width="2" stroke-linejoin="round"/>
-        </svg>`
-    };
-
-    const HERO_ORDER = ['sailor', 'chef', 'wooly', 'surfer', 'sparkle', 'hopper', 'quack'];
-
-    const STORAGE_KEYS = {
-      maxLevel: 'rushForDucks_maxLevel_v2',
-      bestScore: 'rushForDucks_bestScore_v2',
-      selectedHero: 'rushForDucks_selectedHero_v2'
-    };
-
-    function loadProgress() {
-      let maxLevel = 1;
-      let bestScore = 0;
-      let selectedHero = 'sailor';
+    function loadSaveData() {
       try {
-        const savedLv = parseInt(localStorage.getItem(STORAGE_KEYS.maxLevel), 10);
-        if (!isNaN(savedLv) && savedLv >= 1) maxLevel = savedLv;
-
-        const savedBest = parseInt(localStorage.getItem(STORAGE_KEYS.bestScore), 10);
-        if (!isNaN(savedBest) && savedBest >= 0) bestScore = savedBest;
-
-        const savedHero = localStorage.getItem(STORAGE_KEYS.selectedHero);
-        if (savedHero && HEROES[savedHero] && maxLevel >= HEROES[savedHero].unlockLevel) {
-          selectedHero = savedHero;
-        }
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return { maxUnlockedLevel: 1, bestScore: 0, selectedHeroId: 'sailor' };
+        const parsed = JSON.parse(raw);
+        const maxUnlockedLevel = Math.max(1, Number(parsed.maxUnlockedLevel) || 1);
+        const bestScore = Math.max(0, Number(parsed.bestScore) || 0);
+        const selectedHeroId = HEROES[parsed.selectedHeroId] ? parsed.selectedHeroId : 'sailor';
+        return { maxUnlockedLevel, bestScore, selectedHeroId };
       } catch (e) {
-        // Fallback if storage is restricted
+        return { maxUnlockedLevel: 1, bestScore: 0, selectedHeroId: 'sailor' };
       }
-      return { maxLevel, bestScore, selectedHero };
     }
 
-    function saveProgress(maxLevel, bestScore, selectedHero) {
+    function persistSaveData() {
       try {
-        localStorage.setItem(STORAGE_KEYS.maxLevel, String(maxLevel));
-        localStorage.setItem(STORAGE_KEYS.bestScore, String(bestScore));
-        localStorage.setItem(STORAGE_KEYS.selectedHero, selectedHero);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          maxUnlockedLevel: state.maxUnlockedLevel,
+          bestScore: state.bestScore,
+          selectedHeroId: state.selectedHeroId
+        }));
       } catch (e) {
         // Ignore storage errors
       }
     }
 
-    const progress = loadProgress();
+    const canvas = document.getElementById('gameCanvas');
+    const ctx = canvas.getContext('2d');
+
+    const saved = loadSaveData();
 
     const state = {
       mode: 'start', // 'start' | 'playing' | 'paused' | 'gameover'
-      selectedHeroId: progress.selectedHero,
-      maxUnlockedLevel: progress.maxLevel,
-      bestScore: progress.bestScore,
-
+      selectedHeroId: saved.selectedHeroId,
+      maxUnlockedLevel: saved.maxUnlockedLevel,
+      bestScore: saved.bestScore,
       level: 1,
       xp: 0,
       xpToNext: 100,
       score: 0,
       hearts: 3,
       maxHearts: 3,
-
+      specialCharge: 100,
+      worldScroll: 0,
+      width: 980,
+      height: 550,
+      groundY: 460,
+      lastTime: 0,
+      spawnTimer: 1.1,
+      collectibleTimer: 0.9,
+      screenShake: 0,
+      earthquakeTimer: 0,
+      earthquakeMagnitude: 0,
+      bannerQueue: [],
+      bannerActive: false,
+      bannerTimeout: null,
+      pendingUnlockHeroId: null,
+      keys: {
+        jumpHeld: false,
+        duckHeld: false
+      },
       player: {
-        x: 150,
-        y: 0,
+        x: 130,
+        y: 380,
+        width: 48,
+        height: 48,
         vy: 0,
-        width: 54,
-        height: 58,
         jumpsUsed: 0,
+        isGrounded: true,
         isDucking: false,
-        isGliding: false,
-        isDiveSmashing: false,
+        isDiving: false,
         invulnTimer: 0,
         runCycle: 0,
         squashX: 1,
         squashY: 1
       },
-
-      specialCharge: 100,
-      earthquakeTimer: 0,
-      earthquakeMagnitude: 0,
-      waveSurgeTimer: 0,
-      screenShake: 0,
-
-      worldScroll: 0,
-      baseSpeed: 310,
       obstacles: [],
       collectibles: [],
       particles: [],
-      floatingTexts: [],
-      spawnTimer: 0.9,
-      collectibleTimer: 0.7,
-
-      keys: {
-        jumpHeld: false,
-        duckHeld: false
-      },
-
-      bannerQueue: [],
-      activeBanner: null,
-      bannerTimer: 0,
-      pendingUnlockHeroId: null,
-
-      lastTime: 0,
-      width: 960,
-      height: 540,
-      groundY: 445
+      floatingTexts: []
     };
-
-    const canvas = document.getElementById('gameCanvas');
-    const ctx = canvas.getContext('2d');
-    const gameFrame = document.getElementById('game-frame');
-
-    function resizeCanvas() {
-      const rect = gameFrame.getBoundingClientRect();
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      state.width = Math.max(320, rect.width);
-      state.height = Math.max(280, rect.height);
-      canvas.width = Math.round(state.width * dpr);
-      canvas.height = Math.round(state.height * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-      state.groundY = Math.round(state.height * 0.81);
-      state.player.x = Math.round(Math.min(170, Math.max(68, state.width * 0.17)));
-
-      if (state.mode === 'start') {
-        state.player.y = state.groundY - state.player.height;
-      } else if (state.player.y > state.groundY - state.player.height) {
-        state.player.y = state.groundY - state.player.height;
-      }
-    }
-
-    window.addEventListener('resize', resizeCanvas);
 
     function getCurrentHero() {
       return HEROES[state.selectedHeroId] || HEROES.sailor;
     }
 
     function isHeroUnlocked(heroId) {
-      return state.maxUnlockedLevel >= HEROES[heroId].unlockLevel;
-    }
-
-    function getXpRequirementForLevel(lv) {
-      return Math.round(100 + (lv - 1) * 35);
-    }
-
-    function getCurrentSpeed() {
-      const hero = getCurrentHero();
-      const levelBoost = 1 + (state.level - 1) * 0.065;
-      return state.baseSpeed * hero.speedMult * levelBoost;
+      const h = HEROES[heroId];
+      return Boolean(h && state.maxUnlockedLevel >= h.unlockLevel);
     }
 
     function selectHero(heroId) {
-      if (!isHeroUnlocked(heroId)) return false;
+      if (!HEROES[heroId] || !isHeroUnlocked(heroId)) return;
       state.selectedHeroId = heroId;
       const hero = getCurrentHero();
       state.maxHearts = hero.maxHearts;
-      if (state.hearts > state.maxHearts) {
-        state.hearts = state.maxHearts;
-      }
-      if (state.mode === 'start') {
-        state.hearts = hero.maxHearts;
-        state.player.y = state.groundY - state.player.height;
-      }
-      saveProgress(state.maxUnlockedLevel, state.bestScore, state.selectedHeroId);
+      state.hearts = Math.min(state.hearts || hero.maxHearts, hero.maxHearts);
+      persistSaveData();
       syncAllUI();
-      spawnBurst(state.player.x + 25, state.player.y + 25, '#FACC15', 14);
-      return true;
     }
 
     function cycleUnlockedHero() {
@@ -1016,160 +887,140 @@
       const idx = unlocked.indexOf(state.selectedHeroId);
       const nextId = unlocked[(idx + 1) % unlocked.length];
       selectHero(nextId);
-      addFloatingText(state.player.x, state.player.y - 16, `Switched to ${HEROES[nextId].name}!`, '#FDE047');
+      addFloatingText(state.player.x + 24, state.player.y - 14, `Switched to ${HEROES[nextId].name}!`, '#FDE047');
     }
 
-    function queueBanner(bannerObj) {
-      state.bannerQueue.push(bannerObj);
-      if (!state.activeBanner) {
-        showNextBanner();
+    function resizeCanvas() {
+      const frame = document.getElementById('game-frame');
+      const rect = frame.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      state.width = Math.max(320, Math.floor(rect.width));
+      state.height = Math.max(280, Math.floor(rect.height));
+      state.groundY = Math.floor(state.height * 0.82);
+
+      canvas.width = Math.floor(state.width * dpr);
+      canvas.height = Math.floor(state.height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      state.player.x = Math.min(150, Math.max(70, Math.floor(state.width * 0.14)));
+      if (state.player.isGrounded || state.mode !== 'playing') {
+        state.player.y = state.groundY - state.player.height;
       }
+    }
+
+    window.addEventListener('resize', resizeCanvas);
+
+    function setOverlay(name) {
+      document.getElementById('screen-start').classList.toggle('hidden', name !== 'start');
+      document.getElementById('screen-pause').classList.toggle('hidden', name !== 'paused');
+      document.getElementById('screen-gameover').classList.toggle('hidden', name !== 'gameover');
+      document.getElementById('hud-overlay').classList.toggle('hidden', name === 'start');
     }
 
     function showNextBanner() {
       if (state.bannerQueue.length === 0) {
-        state.activeBanner = null;
+        state.bannerActive = false;
         document.getElementById('banner-toast').classList.add('hidden');
         return;
       }
-      const next = state.bannerQueue.shift();
-      state.activeBanner = next;
-      state.bannerTimer = next.duration || 3.2;
-
+      state.bannerActive = true;
+      const item = state.bannerQueue.shift();
       const toast = document.getElementById('banner-toast');
-      const card = document.getElementById('banner-card');
-      document.getElementById('banner-badge').textContent = next.badge;
-      document.getElementById('banner-title').textContent = next.title;
-      document.getElementById('banner-subtitle').textContent = next.subtitle;
+      document.getElementById('banner-badge').textContent = item.badge || 'LEVEL UP!';
+      document.getElementById('banner-title').textContent = item.title;
+      document.getElementById('banner-subtitle').textContent = item.subtitle;
 
-      if (next.unlockHeroId) {
-        state.pendingUnlockHeroId = next.unlockHeroId;
-        document.getElementById('banner-action-wrap').classList.remove('hidden');
-        document.getElementById('banner-switch-btn').textContent = `Switch to ${HEROES[next.unlockHeroId].name} Now!`;
-        card.className = 'bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 text-white p-3 sm:p-4 rounded-2xl border-4 border-white shadow-2xl text-center';
+      const actionWrap = document.getElementById('banner-action-wrap');
+      if (item.unlockHeroId && isHeroUnlocked(item.unlockHeroId)) {
+        state.pendingUnlockHeroId = item.unlockHeroId;
+        document.getElementById('banner-switch-btn').textContent = `Play as ${HEROES[item.unlockHeroId].name} Now!`;
+        actionWrap.classList.remove('hidden');
       } else {
-        state.pendingUnlockHeroId = null;
-        document.getElementById('banner-action-wrap').classList.add('hidden');
-        card.className = 'bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white p-3 sm:p-4 rounded-2xl border-4 border-yellow-300 shadow-2xl text-center';
+        actionWrap.classList.add('hidden');
       }
 
       toast.classList.remove('hidden');
+      if (state.bannerTimeout) clearTimeout(state.bannerTimeout);
+      state.bannerTimeout = setTimeout(() => {
+        showNextBanner();
+      }, 3200);
     }
 
-    function updateBanners(dt) {
-      if (!state.activeBanner) return;
-      state.bannerTimer -= dt;
-      if (state.bannerTimer <= 0) {
+    function queueBanner(banner) {
+      state.bannerQueue.push(banner);
+      if (!state.bannerActive) {
         showNextBanner();
       }
     }
 
-    function gainXp(amount) {
-      if (state.mode !== 'playing') return;
-      state.xp += amount;
-      while (state.xp >= state.xpToNext) {
-        state.xp -= state.xpToNext;
-        state.level += 1;
-        state.xpToNext = getXpRequirementForLevel(state.level);
+    function addFloatingText(x, y, text, color = '#FFFFFF') {
+      state.floatingTexts.push({
+        x,
+        y,
+        text,
+        color,
+        alpha: 1,
+        vy: -42,
+        life: 0.95
+      });
+    }
 
-        if (state.level > state.maxUnlockedLevel) {
-          state.maxUnlockedLevel = state.level;
-        }
-
-        if (state.hearts < state.maxHearts) {
-          state.hearts += 1;
-        }
-
-        const newlyUnlockedHero = HERO_ORDER.find(id => HEROES[id].unlockLevel === state.level);
-        saveProgress(state.maxUnlockedLevel, state.bestScore, state.selectedHeroId);
-
-        if (newlyUnlockedHero) {
-          const h = HEROES[newlyUnlockedHero];
-          sfx.playLevelUp(true);
-          queueBanner({
-            badge: `NEW DUCK UNLOCKED! • LV.${state.level}`,
-            title: `${h.name} Joined the Rush!`,
-            subtitle: `${h.abilityName} • ${h.themeLabel}`,
-            unlockHeroId: newlyUnlockedHero,
-            duration: 4.4
-          });
-        } else {
-          sfx.playLevelUp(false);
-          queueBanner({
-            badge: `LEVEL UP! • LV.${state.level}`,
-            title: `Reached Level ${state.level}!`,
-            subtitle: 'Faster pace & trickier flock hazards ahead!',
-            duration: 2.6
-          });
-        }
-
-        spawnBurst(state.player.x + 26, state.player.y + 26, '#FDE047', 24);
+    function spawnBurst(x, y, color, count = 12) {
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + Math.random() * 0.4;
+        const speed = 70 + Math.random() * 170;
+        state.particles.push({
+          x,
+          y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 40,
+          size: 3 + Math.random() * 4,
+          color,
+          alpha: 1,
+          life: 0.45 + Math.random() * 0.25
+        });
       }
     }
 
     function startNewGame() {
       sfx.init();
+      if (!isHeroUnlocked(state.selectedHeroId)) {
+        state.selectedHeroId = 'sailor';
+      }
       const hero = getCurrentHero();
+
       state.mode = 'playing';
       state.level = 1;
       state.xp = 0;
-      state.xpToNext = getXpRequirementForLevel(1);
+      state.xpToNext = 100;
       state.score = 0;
       state.maxHearts = hero.maxHearts;
       state.hearts = hero.maxHearts;
-
-      state.player.y = state.groundY - state.player.height;
-      state.player.vy = 0;
-      state.player.jumpsUsed = 0;
-      state.player.isDucking = false;
-      state.player.isGliding = false;
-      state.player.isDiveSmashing = false;
-      state.player.invulnTimer = 1.0;
-      state.player.squashX = 1.15;
-      state.player.squashY = 0.85;
-
       state.specialCharge = 100;
-      state.earthquakeTimer = 0;
-      state.waveSurgeTimer = 0;
+      state.spawnTimer = 1.0;
+      state.collectibleTimer = 0.7;
       state.screenShake = 0;
+      state.earthquakeTimer = 0;
+      state.bannerQueue = [];
+      state.bannerActive = false;
+      document.getElementById('banner-toast').classList.add('hidden');
 
       state.obstacles = [];
       state.collectibles = [];
       state.particles = [];
       state.floatingTexts = [];
-      state.spawnTimer = 0.85;
-      state.collectibleTimer = 0.55;
-      state.bannerQueue = [];
-      state.activeBanner = null;
-      document.getElementById('banner-toast').classList.add('hidden');
 
-      setOverlay('none');
-      syncAllUI();
-    }
+      state.player.y = state.groundY - state.player.height;
+      state.player.vy = 0;
+      state.player.jumpsUsed = 0;
+      state.player.isGrounded = true;
+      state.player.isDucking = false;
+      state.player.isDiving = false;
+      state.player.invulnTimer = 0;
+      state.player.squashX = 1;
+      state.player.squashY = 1;
 
-    function triggerGameOver() {
-      state.mode = 'gameover';
-      state.player.isDiveSmashing = false;
-      state.player.isGliding = false;
-      if (state.score > state.bestScore) {
-        state.bestScore = Math.floor(state.score);
-      }
-      saveProgress(state.maxUnlockedLevel, state.bestScore, state.selectedHeroId);
-
-      document.getElementById('go-score').textContent = Math.floor(state.score);
-      document.getElementById('go-best').textContent = Math.floor(state.bestScore);
-      document.getElementById('go-level').textContent = state.level;
-
-      const nextLocked = HERO_ORDER.find(id => !isHeroUnlocked(id));
-      const hintEl = document.getElementById('go-unlock-hint');
-      if (nextLocked) {
-        const nh = HEROES[nextLocked];
-        hintEl.textContent = `Next Duck: ${nh.name} unlocks at Level ${nh.unlockLevel} (${nh.abilityName})!`;
-      } else {
-        hintEl.textContent = 'All 7 ducks unlocked! Keep pushing your high score!';
-      }
-
-      setOverlay('gameover');
+      setOverlay('playing');
       syncAllUI();
     }
 
@@ -1177,55 +1028,66 @@
       if (state.mode === 'playing') {
         state.mode = 'paused';
         renderPauseSwitcher();
-        setOverlay('pause');
+        setOverlay('paused');
       } else if (state.mode === 'paused') {
         state.mode = 'playing';
         state.lastTime = performance.now();
-        setOverlay('none');
+        setOverlay('playing');
       }
     }
 
-    function setOverlay(which) {
-      document.getElementById('screen-start').classList.toggle('hidden', which !== 'start');
-      document.getElementById('screen-pause').classList.toggle('hidden', which !== 'pause');
-      document.getElementById('screen-gameover').classList.toggle('hidden', which !== 'gameover');
-      document.getElementById('hud-overlay').classList.toggle('hidden', which === 'start');
+    function triggerGameOver() {
+      state.mode = 'gameover';
+      if (state.score > state.bestScore) {
+        state.bestScore = Math.floor(state.score);
+      }
+      persistSaveData();
+
+      document.getElementById('go-score').textContent = Math.floor(state.score);
+      document.getElementById('go-best').textContent = Math.floor(state.bestScore);
+      document.getElementById('go-level').textContent = state.level;
+
+      const nextLocked = HERO_ORDER.find(id => !isHeroUnlocked(id));
+      document.getElementById('go-unlock-hint').textContent = nextLocked
+        ? `Next unlock: ${HEROES[nextLocked].name} at Level ${HEROES[nextLocked].unlockLevel}!`
+        : 'All 7 ducks unlocked! Go for a new high score!';
+
+      setOverlay('gameover');
+      syncAllUI();
     }
 
     function performJump() {
       if (state.mode !== 'playing') return;
       const hero = getCurrentHero();
       const p = state.player;
-      const onGround = p.y >= state.groundY - p.height - 1;
 
-      if (onGround || p.jumpsUsed < hero.maxJumps) {
+      if (p.jumpsUsed < hero.maxJumps) {
         p.jumpsUsed += 1;
-        p.vy = hero.jumpForce;
+        p.isGrounded = false;
         p.isDucking = false;
-        p.isDiveSmashing = false;
+        p.isDiving = false;
+        p.vy = hero.jumpForce;
         p.squashX = 0.82;
         p.squashY = 1.22;
         sfx.playJump(hero.id, p.jumpsUsed);
-        spawnBurst(p.x + p.width * 0.4, state.groundY - 4, '#FFFFFF', p.jumpsUsed === 1 ? 8 : 13);
-        if (p.jumpsUsed > 1) {
-          addFloatingText(p.x, p.y - 10, p.jumpsUsed === 3 ? 'TRIPLE FLAP!' : 'DOUBLE FLAP!', '#FDE047');
-        }
+        spawnBurst(p.x + p.width / 2, p.y + p.height, '#FEF08A', 7);
       }
     }
 
     function performDuckOrDive(active) {
-      state.keys.duckHeld = active;
       if (state.mode !== 'playing') return;
+      const hero = getCurrentHero();
       const p = state.player;
-      const onGround = p.y >= state.groundY - p.height - 1;
+      state.keys.duckHeld = active;
 
       if (active) {
-        if (!onGround && !p.isDiveSmashing) {
-          p.isDiveSmashing = true;
-          p.isGliding = false;
-          p.vy = Math.max(p.vy + 520, 760);
-          p.squashX = 0.78;
-          p.squashY = 1.25;
+        if (!p.isGrounded && hero.id === 'chef') {
+          p.isDiving = true;
+          p.vy = Math.max(p.vy, 980);
+          addFloatingText(p.x + 24, p.y - 10, 'SMASH DIVE!', '#F9A8D4');
+        } else if (!p.isGrounded) {
+          p.vy = Math.max(p.vy, 640);
+          p.isDucking = true;
         } else {
           p.isDucking = true;
         }
@@ -1239,527 +1101,515 @@
       const hero = getCurrentHero();
       const p = state.player;
 
-      if (hero.id === 'wooly') {
-        if (state.specialCharge < 100) {
-          addFloatingText(p.x, p.y - 14, `Blast ${Math.floor(state.specialCharge)}%`, '#E9D5FF');
-          return;
-        }
+      if (hero.id === 'wooly' && state.specialCharge >= 100) {
         state.specialCharge = 0;
-        state.screenShake = 14;
         sfx.playWoolyBlast();
-        addFloatingText(p.x + 20, p.y - 24, '☁️ WOOLY GUST BLAST!', '#FDE047');
-
-        let cleared = 0;
-        state.obstacles = state.obstacles.filter(obs => {
-          if (obs.x > p.x - 40 && obs.x < state.width + 120) {
-            spawnBurst(obs.x + obs.width / 2, obs.y + obs.height / 2, '#FDE047', 16);
-            cleared++;
-            return false;
-          }
-          return true;
-        });
-        state.score += cleared * 35;
-        gainXp(cleared * 15);
-      } else if (hero.id === 'surfer') {
-        if (state.specialCharge < 100) {
-          addFloatingText(p.x, p.y - 14, `Wave ${Math.floor(state.specialCharge)}%`, '#FECDD3');
-          return;
-        }
-        state.specialCharge = 0;
-        state.waveSurgeTimer = 2.6;
         state.screenShake = 10;
+        state.obstacles = [];
+        spawnBurst(p.x + 50, p.y + 24, '#FDE047', 22);
+        addFloatingText(p.x + 40, p.y - 16, 'WOOLY BLAST!', '#FEF08A');
+      } else if (hero.id === 'surfer' && state.specialCharge >= 100) {
+        state.specialCharge = 0;
         sfx.playSurferWave();
-        addFloatingText(p.x + 20, p.y - 26, '🏄 TIDAL SURGE! SHARK FLEES!', '#38BDF8');
+        state.screenShake = 9;
+        state.obstacles = state.obstacles.filter(o => o.type !== 'rival');
+        spawnBurst(p.x + 50, p.y + 24, '#38BDF8', 20);
+        addFloatingText(p.x + 40, p.y - 16, 'TIDAL SURGE!', '#7DD3FC');
+      } else if (hero.id === 'sparkle' && state.specialCharge >= 100) {
+        state.specialCharge = 0;
+        sfx.playSurferWave();
+        state.obstacles = state.obstacles.slice(2);
+        spawnBurst(p.x + 30, p.y + 20, '#C4B5FD', 22);
+        addFloatingText(p.x + 40, p.y - 16, 'STAR BURST!', '#E0E7FF');
+      } else if (hero.id === 'hopper' && state.specialCharge >= 100) {
+        state.specialCharge = 0;
+        sfx.playJump('wooly', 3);
+        p.isGrounded = false;
+        p.vy = -880;
+        p.squashX = 0.78;
+        p.squashY = 1.28;
+        spawnBurst(p.x + 24, p.y + p.height, '#FDBA74', 16);
+        addFloatingText(p.x + 30, p.y - 16, 'MEGA HOP!', '#FDBA74');
+      } else if (hero.id === 'quack' && state.specialCharge >= 100) {
+        state.specialCharge = 0;
+        sfx.playWoolyBlast();
+        state.screenShake = 11;
+        state.obstacles = [];
+        spawnBurst(p.x + 40, p.y + 20, '#F472B6', 24);
+        addFloatingText(p.x + 40, p.y - 16, 'SONIC QUACK!', '#F9A8D4');
+      }
+      syncAllUI();
+    }
 
-        state.obstacles.forEach(obs => {
-          if (obs.type === 'rival') {
-          if (obs.fleeing) {
-            obs.x += obs.vx * dt;
-            obs.y += obs.vy * dt;
-            obs.vy += 650 * dt;
-          } else {
-            obs.x += obs.vx * dt;
-            const rKind = obs.rivalKind || state.selectedHeroId;
-            if (rKind === 'sparkle') {
-              obs.x -= speed * 0.25 * dt;
-              obs.y = obs.baseY + Math.sin(obs.phase * 1.3) * 18;
-            } else if (rKind === 'chef') {
-              obs.y = obs.baseY + Math.sin(obs.phase * 1.8) * 14;
-            } else if (rKind === 'hopper') {
-              obs.y = Math.min(state.groundY - obs.height, obs.baseY - Math.abs(Math.sin(obs.phase * 1.2)) * 22);
-            } else {
-              obs.y = Math.min(state.groundY - obs.height, obs.baseY + Math.sin(obs.phase) * 6);
-            }
-          }
-        } } else {
-          obs.x += obs.vx * dt;
+    function addXp(amount) {
+      state.xp += amount;
+      while (state.xp >= state.xpToNext) {
+        state.xp -= state.xpToNext;
+        state.level += 1;
+        state.xpToNext = Math.round(state.xpToNext * 1.22);
+        sfx.playLevelUp(false);
+
+        if (state.level > state.maxUnlockedLevel) {
+          state.maxUnlockedLevel = state.level;
+          persistSaveData();
         }
 
-        if (!obs.passed && obs.x + obs.width < p.x) {
-          obs.passed = true;
-          state.score += 10;
-          gainXp(6);
-        }
-
-        if (!obs.fleeing && rectsOverlap(playerBox, obs, 7)) {
-          if (p.isDiveSmashing && obs.type !== 'rival') {
-            obs.crumbled = true;
-            spawnBurst(obs.x + obs.width / 2, obs.y + obs.height / 2, '#FDE047', 14);
-            addFloatingText(obs.x, obs.y - 10, 'SMASH +25', '#FDE047');
-            state.score += 25;
-            sfx.playStunEnemy();
-          } else {
-            handlePlayerHit(obs.type === 'rival' ? getCurrentRival().name : 'Obstacle');
-          }
-        }
-
-        if (obs.crumbled || obs.x < -120 || obs.x > state.width + 260 || obs.y < -160) {
-          state.obstacles.splice(i, 1);
+        const newlyUnlockedId = HERO_ORDER.find(id => HEROES[id].unlockLevel === state.level);
+        if (newlyUnlockedId) {
+          sfx.playLevelUp(true);
+          queueBanner({
+            badge: 'NEW DUCK UNLOCKED!',
+            title: `Level ${state.level} — ${HEROES[newlyUnlockedId].name} Unlocked!`,
+            subtitle: `${HEROES[newlyUnlockedId].abilityName} is now available!`,
+            unlockHeroId: newlyUnlockedId
+          });
+        } else {
+          const rival = DUCK_RIVALS[state.selectedHeroId];
+          queueBanner({
+            badge: 'LEVEL UP!',
+            title: `Reached Level ${state.level}!`,
+            subtitle: `Speed rises! Watch out for ${rival ? rival.name : 'rivals'}!`
+          });
         }
       }
+    }
 
-      for (let i = state.collectibles.length - 1; i >= 0; i--) {
-        const item = state.collectibles[i];
-        item.x -= speed * dt;
-        item.bobPhase += dt * 5;
-        const drawY = item.y + Math.sin(item.bobPhase) * 6;
+    function spawnObstacle() {
+      const hero = getCurrentHero();
+      const roll = Math.random();
+      const baseSpeed = (330 + state.level * 18) * hero.speedMult;
 
-        const itemBox = {
-          x: item.x - item.radius,
-          y: drawY - item.radius,
-          width: item.radius * 2,
-          height: item.radius * 2
+      if (roll < 0.32) {
+        // Individualized rival enemy for current duck
+        const lowFlight = Math.random() < 0.5;
+        state.obstacles.push({
+          type: 'rival',
+          rivalKind: hero.id,
+          x: state.width + 40,
+          y: lowFlight ? state.groundY - 46 : state.groundY - 92,
+          width: 44,
+          height: 36,
+          vx: -baseSpeed * 1.15,
+          phase: Math.random() * Math.PI * 2
+        });
+      } else {
+        const themeObsMap = {
+          harbor: ['buoy_crate', 'totem'],
+          bistro: ['rolling_cart', 'totem'],
+          cloud: ['storm_puff', 'totem'],
+          surf: ['reef_boulder', 'totem']
         };
+        const extraMap = {
+          sparkle: 'asteroid_rock',
+          hopper: 'carrot_crate',
+          quack: 'amp_speaker'
+        };
+        const pool = [...(themeObsMap[hero.theme] || themeObsMap.harbor)];
+        if (extraMap[hero.id]) pool.push(extraMap[hero.id]);
+        const obsType = pool[Math.floor(Math.random() * pool.length)];
+        const isTall = obsType === 'totem';
 
-        if (rectsOverlap(playerBox, itemBox, 2)) {
-          if (item.isFeather) {
-            state.score += 30;
-            gainXp(24);
-            state.specialCharge = Math.min(100, state.specialCharge + 25);
-            sfx.playCollect(true);
-            spawnBurst(item.x, drawY, '#FDE047', 14);
-            addFloatingText(item.x, drawY - 12, 'GOLDEN FEATHER +30', '#FDE047');
-          } else {
-            state.score += 15;
-            gainXp(12);
-            state.specialCharge = Math.min(100, state.specialCharge + 10);
-            sfx.playCollect(false);
-            spawnBurst(item.x, drawY, '#38BDF8', 8);
-            addFloatingText(item.x, drawY - 10, '+15', '#E0F2FE');
+        state.obstacles.push({
+          type: obsType,
+          x: state.width + 40,
+          y: state.groundY - (isTall ? 64 : 44),
+          width: isTall ? 36 : 44,
+          height: isTall ? 64 : 44,
+          vx: -baseSpeed,
+          phase: 0
+        });
+      }
+    }
+
+    function spawnCollectible() {
+      const isFeather = Math.random() < 0.25;
+      const heightOffset = 45 + Math.random() * 120;
+      state.collectibles.push({
+        x: state.width + 30,
+        y: state.groundY - heightOffset,
+        baseY: state.groundY - heightOffset,
+        radius: isFeather ? 16 : 12,
+        isFeather,
+        bobPhase: Math.random() * Math.PI * 2
+      });
+    }
+
+    function damagePlayer(sourceX, sourceY) {
+      const p = state.player;
+      if (p.invulnTimer > 0) return;
+
+      state.hearts -= 1;
+      p.invulnTimer = 1.25;
+      state.screenShake = 12;
+      sfx.playHurt();
+      spawnBurst(sourceX, sourceY, '#FB7185', 14);
+      addFloatingText(p.x + 24, p.y - 12, '-1 ❤️', '#FDA4AF');
+
+      if (state.hearts <= 0) {
+        state.hearts = 0;
+        syncAllUI();
+        triggerGameOver();
+      } else {
+        syncAllUI();
+      }
+    }
+
+    function updatePlaying(dt) {
+      const hero = getCurrentHero();
+      const p = state.player;
+      const speed = (330 + state.level * 18) * hero.speedMult;
+
+      state.worldScroll += speed * dt;
+      state.score += speed * dt * 0.04;
+      addXp(dt * 12);
+      state.specialCharge = Math.min(100, state.specialCharge + dt * 16);
+
+      if (p.invulnTimer > 0) {
+        p.invulnTimer = Math.max(0, p.invulnTimer - dt);
+      }
+      if (state.screenShake > 0) {
+        state.screenShake = Math.max(0, state.screenShake - dt * 32);
+      }
+      if (state.earthquakeTimer > 0) {
+        state.earthquakeTimer = Math.max(0, state.earthquakeTimer - dt);
+      }
+
+      // Smooth squash & stretch recovery
+      p.squashX += (1 - p.squashX) * Math.min(1, dt * 14);
+      p.squashY += (1 - p.squashY) * Math.min(1, dt * 14);
+
+      // Gravity & Chef glide
+      let grav = hero.gravity;
+      if (hero.id === 'chef' && !p.isGrounded && !p.isDiving && state.keys.jumpHeld && p.vy > 0) {
+        grav *= 0.35;
+      }
+      p.vy += grav * dt;
+      p.y += p.vy * dt;
+
+      if (p.y >= state.groundY - p.height) {
+        p.y = state.groundY - p.height;
+        if (!p.isGrounded) {
+          if (p.isDiving && hero.id === 'chef') {
+            p.isDiving = false;
+            state.earthquakeTimer = 0.55;
+            state.earthquakeMagnitude = 8;
+            state.screenShake = 12;
+            sfx.playStunEnemy();
+            state.obstacles = state.obstacles.filter(o => o.y + o.height < state.groundY - 10);
+            spawnBurst(p.x + p.width / 2, state.groundY, '#F9A8D4', 18);
+            addFloatingText(p.x + 30, p.y - 18, 'EARTHQUAKE!', '#F472B6');
           }
-          state.collectibles.splice(i, 1);
+          p.jumpsUsed = 0;
+          p.isGrounded = true;
+          p.isDiving = false;
+          p.squashX = 1.18;
+          p.squashY = 0.84;
+        }
+        p.vy = 0;
+        if (state.keys.duckHeld) {
+          p.isDucking = true;
+        }
+      } else {
+        p.isGrounded = false;
+      }
+
+      p.runCycle += dt * (p.isGrounded ? 13 : 6);
+
+      // Spawning
+      state.spawnTimer -= dt;
+      if (state.spawnTimer <= 0) {
+        spawnObstacle();
+        const minGap = Math.max(0.75, 1.55 - state.level * 0.03);
+        state.spawnTimer = minGap + Math.random() * 0.65;
+      }
+
+      state.collectibleTimer -= dt;
+      if (state.collectibleTimer <= 0) {
+        spawnCollectible();
+        state.collectibleTimer = 0.85 + Math.random() * 0.7;
+      }
+
+      // Player hitbox
+      const hitPadX = 10;
+      const hitPadY = p.isDucking ? 16 : 8;
+      const px = p.x + hitPadX;
+      const py = p.y + hitPadY;
+      const pw = p.width - hitPadX * 2;
+      const ph = p.height - hitPadY;
+
+      // Update obstacles
+      for (let i = state.obstacles.length - 1; i >= 0; i--) {
+        const obs = state.obstacles[i];
+        obs.x += obs.vx * dt;
+        obs.phase = (obs.phase || 0) + dt * 5;
+
+        if (obs.type === 'rival') {
+          obs.y += Math.sin(obs.phase) * 35 * dt;
+        }
+
+        const ox = obs.x + 6;
+        const oy = obs.y + 6;
+        const ow = obs.width - 12;
+        const oh = obs.height - 12;
+
+        if (px < ox + ow && px + pw > ox && py < oy + oh && py + ph > oy) {
+          state.obstacles.splice(i, 1);
+          damagePlayer(obs.x + obs.width / 2, obs.y + obs.height / 2);
           continue;
         }
 
-        if (item.x < -60) {
+        if (obs.x + obs.width < -60) {
+          state.obstacles.splice(i, 1);
+          state.score += 10;
+          addXp(8);
+        }
+      }
+
+      // Update collectibles
+      for (let i = state.collectibles.length - 1; i >= 0; i--) {
+        const item = state.collectibles[i];
+        item.x += obsSpeed(speed) * dt;
+        item.bobPhase += dt * 5;
+        const curY = item.y + Math.sin(item.bobPhase) * 6;
+
+        const dx = (p.x + p.width / 2) - item.x;
+        const dy = (p.y + p.height / 2) - curY;
+        const dist = Math.hypot(dx, dy);
+
+        if (dist < item.radius + 26) {
+          state.collectibles.splice(i, 1);
+          sfx.playCollect(item.isFeather);
+          if (item.isFeather) {
+            state.score += 50;
+            addXp(30);
+            state.specialCharge = Math.min(100, state.specialCharge + 25);
+            spawnBurst(item.x, curY, '#FDE047', 12);
+            addFloatingText(item.x, curY - 10, '+50 FEATHER!', '#FDE047');
+          } else {
+            state.score += 20;
+            addXp(15);
+            state.specialCharge = Math.min(100, state.specialCharge + 10);
+            spawnBurst(item.x, curY, '#7DD3FC', 8);
+            addFloatingText(item.x, curY - 10, '+20', '#BAE6FD');
+          }
+          continue;
+        }
+
+        if (item.x < -40) {
           state.collectibles.splice(i, 1);
         }
       }
 
+      // Particles & floating text
       for (let i = state.particles.length - 1; i >= 0; i--) {
         const pt = state.particles[i];
-        pt.life -= dt;
         pt.x += pt.vx * dt;
         pt.y += pt.vy * dt;
-        pt.vy += 460 * dt;
-        pt.alpha = Math.max(0, pt.life / 0.6);
-        if (pt.life <= 0) {
-          state.particles.splice(i, 1);
-        }
+        pt.vy += 320 * dt;
+        pt.life -= dt;
+        pt.alpha = Math.max(0, pt.life / 0.65);
+        if (pt.life <= 0) state.particles.splice(i, 1);
       }
 
       for (let i = state.floatingTexts.length - 1; i >= 0; i--) {
         const ft = state.floatingTexts[i];
-        ft.life -= dt;
         ft.y += ft.vy * dt;
+        ft.life -= dt;
         ft.alpha = Math.max(0, ft.life / 0.95);
-        if (ft.life <= 0) {
-          state.floatingTexts.splice(i, 1);
-        }
+        if (ft.life <= 0) state.floatingTexts.splice(i, 1);
       }
 
-      updateBanners(dt);
       syncAllUI();
     }
 
+    function obsSpeed(speed) {
+      return -speed;
+    }
+
     function drawBackground() {
-      const w = state.width;
-      const h = state.height;
-      const gy = state.groundY;
-      const theme = getCurrentHero().theme;
+      const hero = getCurrentHero();
+      const palettes = {
+        harbor: { skyTop: '#38BDF8', skyBot: '#E0F2FE', hill: '#0284C7', groundTop: '#FDE68A', groundBot: '#D97706' },
+        bistro: { skyTop: '#FDBA74', skyBot: '#FEF3C7', hill: '#F59E0B', groundTop: '#FBCFE8', groundBot: '#DB2777' },
+        cloud: { skyTop: '#818CF8', skyBot: '#E0E7FF', hill: '#A5B4FC', groundTop: '#FFFFFF', groundBot: '#CBD5E1' },
+        surf: { skyTop: '#06B6D4', skyBot: '#CFFAFE', hill: '#0891B2', groundTop: '#FDE047', groundBot: '#CA8A04' }
+      };
+      const pal = palettes[hero.theme] || palettes.harbor;
 
-      const skyGrad = ctx.createLinearGradient(0, 0, 0, gy);
-      if (theme === 'harbor') {
-        skyGrad.addColorStop(0, '#0284c7');
-        skyGrad.addColorStop(0.55, '#7dd3fc');
-        skyGrad.addColorStop(1, '#e0f2fe');
-      } else if (theme === 'bistro') {
-        skyGrad.addColorStop(0, '#f59e0b');
-        skyGrad.addColorStop(0.55, '#fde68a');
-        skyGrad.addColorStop(1, '#fef9c3');
-      } else if (theme === 'cloud') {
-        skyGrad.addColorStop(0, '#4f46e5');
-        skyGrad.addColorStop(0.55, '#a5b4fc');
-        skyGrad.addColorStop(1, '#eef2ff');
-      } else if (theme === 'space') {
-        skyGrad.addColorStop(0, '#090d26');
-        skyGrad.addColorStop(0.55, '#1e1b4b');
-        skyGrad.addColorStop(1, '#312e81');
-      } else if (theme === 'meadow') {
-        skyGrad.addColorStop(0, '#38bdf8');
-        skyGrad.addColorStop(0.55, '#bbf7d0');
-        skyGrad.addColorStop(1, '#fef9c3');
-      } else if (theme === 'stage') {
-        skyGrad.addColorStop(0, '#18181b');
-        skyGrad.addColorStop(0.55, '#581c87');
-        skyGrad.addColorStop(1, '#be185d');
-      } else {
-        skyGrad.addColorStop(0, '#0ea5e9');
-        skyGrad.addColorStop(0.55, '#67e8f9');
-        skyGrad.addColorStop(1, '#fef08a');
-      }
-      ctx.fillStyle = skyGrad;
-      ctx.fillRect(0, 0, w, h);
+      const grad = ctx.createLinearGradient(0, 0, 0, state.groundY);
+      grad.addColorStop(0, pal.skyTop);
+      grad.addColorStop(1, pal.skyBot);
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, state.width, state.groundY);
 
-      if (theme === 'space') {
-        ctx.save();
-        for (let s = 0; s < 26; s++) {
-          const sx = ((s * 97 - state.worldScroll * 0.12) % (w + 40) + (w + 40)) % (w + 40) - 20;
-          const sy = ((s * 53) % Math.max(80, gy - 40)) + 16;
-          const blink = 0.45 + 0.55 * Math.sin(performance.now() * 0.004 + s);
-          ctx.fillStyle = `rgba(255, 255, 255, ${blink.toFixed(2)})`;
-          ctx.beginPath();
-          ctx.arc(sx, sy, (s % 3 === 0) ? 2.6 : 1.5, 0, Math.PI * 2);
-          ctx.fill();
-        }
-        // Saturn / Planet
-        ctx.fillStyle = '#c084fc';
-        ctx.beginPath();
-        ctx.arc(w * 0.82, h * 0.2, Math.min(w, h) * 0.065, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.strokeStyle = 'rgba(253, 224, 71, 0.75)';
-        ctx.lineWidth = 3;
-        ctx.beginPath();
-        ctx.ellipse(w * 0.82, h * 0.2, Math.min(w, h) * 0.115, Math.min(w, h) * 0.025, -0.25, 0, Math.PI * 2);
-        ctx.stroke();
-        ctx.restore();
-      } else {
-        // Sun / Moon orb
-        ctx.save();
-        ctx.fillStyle = theme === 'cloud' ? 'rgba(254, 249, 195, 0.85)' : 'rgba(254, 240, 138, 0.92)';
-        ctx.beginPath();
-        ctx.arc(w * 0.82, h * 0.2, Math.min(w, h) * 0.075, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.restore();
-      }
+      // Sun
+      ctx.fillStyle = 'rgba(254, 240, 138, 0.85)';
+      ctx.beginPath();
+      ctx.arc(state.width * 0.82, state.height * 0.2, 36, 0, Math.PI * 2);
+      ctx.fill();
 
-      // Parallax clouds
-      const cloudScroll = (state.worldScroll * 0.18) % (w + 240);
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.72)';
-      for (let i = -1; i < 4; i++) {
-        const cx = i * 260 - cloudScroll;
-        const cy = h * 0.18 + (i % 2) * 34;
+      // Scrolling distant hills / waves
+      ctx.fillStyle = pal.hill;
+      const span = 220;
+      const offset = -(state.worldScroll * 0.25) % span;
+      for (let x = offset - span; x < state.width + span; x += span) {
         ctx.beginPath();
-        ctx.arc(cx, cy, 24, 0, Math.PI * 2);
-        ctx.arc(cx + 22, cy - 8, 28, 0, Math.PI * 2);
-        ctx.arc(cx + 46, cy, 22, 0, Math.PI * 2);
+        ctx.arc(x + span * 0.5, state.groundY + 12, span * 0.62, Math.PI, 0);
         ctx.fill();
       }
 
-      // Theme-specific distant scenery
-      const hillScroll = (state.worldScroll * 0.35) % 220;
-      if (theme === 'harbor') {
-        ctx.fillStyle = '#0369a1';
-        for (let x = -hillScroll; x < w + 220; x += 220) {
-          ctx.beginPath();
-          ctx.moveTo(x, gy);
-          ctx.quadraticCurveTo(x + 55, gy - 58, x + 110, gy);
-          ctx.quadraticCurveTo(x + 165, gy - 42, x + 220, gy);
-          ctx.fill();
-        }
-      } else if (theme === 'bistro') {
-        ctx.fillStyle = '#f97316';
-        for (let x = -hillScroll; x < w + 220; x += 220) {
-          ctx.beginPath();
-          ctx.moveTo(x, gy);
-          ctx.lineTo(x + 55, gy - 54);
-          ctx.lineTo(x + 110, gy);
-          ctx.fill();
-        }
-      } else if (theme === 'cloud') {
-        ctx.fillStyle = 'rgba(224, 231, 255, 0.85)';
-        for (let x = -hillScroll; x < w + 220; x += 220) {
-          ctx.beginPath();
-          ctx.arc(x + 40, gy - 12, 32, 0, Math.PI * 2);
-          ctx.arc(x + 85, gy - 22, 38, 0, Math.PI * 2);
-          ctx.arc(x + 135, gy - 10, 30, 0, Math.PI * 2);
-          ctx.fill();
-        }
-      } else {
-        ctx.fillStyle = '#06b6d4';
-        for (let x = -hillScroll; x < w + 220; x += 220) {
-          ctx.beginPath();
-          ctx.moveTo(x, gy);
-          ctx.quadraticCurveTo(x + 60, gy - 46, x + 120, gy - 14);
-          ctx.quadraticCurveTo(x + 170, gy - 38, x + 220, gy);
-          ctx.fill();
-        }
-      }
+      // Ground
+      const gGrad = ctx.createLinearGradient(0, state.groundY, 0, state.height);
+      gGrad.addColorStop(0, pal.groundTop);
+      gGrad.addColorStop(1, pal.groundBot);
+      ctx.fillStyle = gGrad;
+      ctx.fillRect(0, state.groundY, state.width, state.height - state.groundY);
 
-      // Ground deck / path
-      const groundGrad = ctx.createLinearGradient(0, gy, 0, h);
-      if (theme === 'harbor') {
-        groundGrad.addColorStop(0, '#b45309');
-        groundGrad.addColorStop(1, '#78350f');
-      } else if (theme === 'bistro') {
-        groundGrad.addColorStop(0, '#16a34a');
-        groundGrad.addColorStop(1, '#14532d');
-      } else if (theme === 'cloud') {
-        groundGrad.addColorStop(0, '#e2e8f0');
-        groundGrad.addColorStop(1, '#94a3b8');
-      } else if (theme === 'space') {
-        groundGrad.addColorStop(0, '#4338ca');
-        groundGrad.addColorStop(1, '#1e1b4b');
-      } else if (theme === 'meadow') {
-        groundGrad.addColorStop(0, '#4ade80');
-        groundGrad.addColorStop(1, '#15803d');
-      } else if (theme === 'stage') {
-        groundGrad.addColorStop(0, '#3f3f46');
-        groundGrad.addColorStop(1, '#18181b');
-      } else {
-        groundGrad.addColorStop(0, '#fbbf24');
-        groundGrad.addColorStop(1, '#d97706');
-      }
-      ctx.fillStyle = groundGrad;
-      ctx.fillRect(0, gy, w, h - gy);
+      // Ground top strip & moving markers
+      ctx.strokeStyle = 'rgba(15, 23, 42, 0.25)';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(0, state.groundY);
+      ctx.lineTo(state.width, state.groundY);
+      ctx.stroke();
 
-      // Top rim stripe
-      ctx.fillStyle = theme === 'harbor' ? '#fde68a' : theme === 'surf' ? '#fef08a' : '#4ade80';
-      ctx.fillRect(0, gy, w, 10);
-
-      // Scrolling plank / tile markers
-      const step = 48;
-      const offset = state.worldScroll % step;
-      ctx.strokeStyle = 'rgba(15, 23, 42, 0.22)';
-      ctx.lineWidth = 2;
-      for (let x = -offset; x < w + step; x += step) {
-        ctx.beginPath();
-        ctx.moveTo(x, gy + 10);
-        ctx.lineTo(x - 14, h);
-        ctx.stroke();
-      }
-
-      if (state.earthquakeTimer > 0) {
-        ctx.save();
-        ctx.strokeStyle = 'rgba(250, 204, 21, 0.85)';
-        ctx.lineWidth = 4;
-        for (let i = 0; i < 5; i++) {
-          const rx = ((state.worldScroll * 1.4 + i * 190) % (w + 100)) - 50;
-          ctx.beginPath();
-          ctx.moveTo(rx, gy + 4);
-          ctx.lineTo(rx + 26, gy + 16);
-          ctx.lineTo(rx + 12, gy + 28);
-          ctx.stroke();
-        }
-        ctx.restore();
+      const tile = 60;
+      const tOff = -(state.worldScroll) % tile;
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.35)';
+      for (let x = tOff; x < state.width + tile; x += tile) {
+        ctx.fillRect(x, state.groundY + 8, 28, 6);
       }
     }
 
-    function drawWebbedFoot(ctx, x, y, swingAngle, fillColor, strokeColor) {
+    function drawWebbedFoot(ctx, x, y, angle, fill = '#F97316', stroke = '#592C0C') {
       ctx.save();
       ctx.translate(x, y);
-      ctx.rotate(swingAngle);
-      ctx.strokeStyle = strokeColor;
-      ctx.fillStyle = fillColor;
-      ctx.lineWidth = 3;
-      ctx.lineCap = 'round';
-      ctx.lineJoin = 'round';
-
-      // Ankle / leg stem
+      ctx.rotate(angle);
+      ctx.fillStyle = fill;
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = 2.4;
       ctx.beginPath();
-      ctx.moveTo(0, -11);
-      ctx.lineTo(0, 1);
-      ctx.stroke();
-
-      // Webbed 3-toed duck foot
-      ctx.beginPath();
-      ctx.moveTo(0, 1);
-      ctx.lineTo(-10, 8);
-      ctx.quadraticCurveTo(-5, 6, 0, 9);
-      ctx.quadraticCurveTo(5, 6, 10, 8);
+      ctx.moveTo(0, -8);
+      ctx.lineTo(0, 4);
+      ctx.lineTo(12, 6);
+      ctx.lineTo(10, 0);
+      ctx.lineTo(13, -3);
+      ctx.lineTo(0, -4);
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
-
       ctx.restore();
     }
 
     function drawSailorDuck(ctx, p) {
-      const legSwing = Math.sin(p.runCycle) * 0.45;
+      const legSwing = Math.sin(p.runCycle) * 0.42;
       drawWebbedFoot(ctx, -8, 28, legSwing, '#EF670E', '#592C0C');
       drawWebbedFoot(ctx, 8, 28, -legSwing, '#EF670E', '#592C0C');
 
       ctx.fillStyle = '#FFD51C';
       ctx.strokeStyle = '#592C0C';
-      ctx.lineWidth = 3.4;
+      ctx.lineWidth = 3.2;
       ctx.beginPath();
-      ctx.ellipse(0, 3.5, 24, 17, 0, 0, Math.PI * 2);
+      ctx.ellipse(0, 3.5, 23.5, 16.5, 0, 0, Math.PI * 2);
       ctx.fill();
       ctx.stroke();
 
-      // Sailor hat
+      // Sailor cap
       ctx.fillStyle = '#FFFFFF';
       ctx.strokeStyle = '#592C0C';
-      ctx.lineWidth = 2.6;
+      ctx.lineWidth = 2.4;
       ctx.beginPath();
-      ctx.moveTo(-14, -14);
-      ctx.lineTo(-12, -23);
-      ctx.quadraticCurveTo(0, -27, 12, -23);
-      ctx.lineTo(14, -14);
-      ctx.closePath();
+      ctx.roundRect(-12, -23, 28, 10, 4);
       ctx.fill();
       ctx.stroke();
 
-      ctx.fillRect(-16, -15, 32, 6);
-      ctx.strokeRect(-16, -15, 32, 6);
-
-      // Eyes
-      ctx.fillStyle = '#FFFFFF';
+      ctx.fillStyle = '#0F172A';
       ctx.beginPath();
-      ctx.ellipse(3, -5, 5.2, 6.2, 0, 0, Math.PI * 2);
-      ctx.ellipse(13, -6, 4.8, 5.8, 0, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.stroke();
-
-      ctx.fillStyle = '#4A230A';
-      ctx.beginPath();
-      ctx.arc(4.5, -4.5, 2.2, 0, Math.PI * 2);
-      ctx.arc(14, -5.5, 2, 0, Math.PI * 2);
+      ctx.arc(3, -9, 2.6, 0, Math.PI * 2);
+      ctx.arc(12, -9.5, 2.4, 0, Math.PI * 2);
       ctx.fill();
 
-      // Beak
       ctx.fillStyle = '#EF670E';
       ctx.beginPath();
-      ctx.moveTo(4, 2);
-      ctx.quadraticCurveTo(21, 0, 22, 5.5);
-      ctx.quadraticCurveTo(21, 10, 4, 9);
+      ctx.moveTo(5, -4);
+      ctx.quadraticCurveTo(22, -5, 23, 0.5);
+      ctx.quadraticCurveTo(22, 5, 5, 4);
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
     }
 
     function drawChefDuck(ctx, p) {
-      if (p.isGliding) {
-        ctx.save();
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.75)';
-        ctx.lineWidth = 3;
-        ctx.beginPath();
-        ctx.arc(0, 4, 28, Math.PI * 0.15, Math.PI * 0.85);
-        ctx.stroke();
-        ctx.restore();
-      }
-
       const legSwing = Math.sin(p.runCycle) * 0.42;
-      drawWebbedFoot(ctx, -7, 28, legSwing, '#EF6C12', '#4A2C12');
-      drawWebbedFoot(ctx, 7, 28, -legSwing, '#EF6C12', '#4A2C12');
+      drawWebbedFoot(ctx, -8, 28, legSwing, '#38BDF8', '#3B1E12');
+      drawWebbedFoot(ctx, 8, 28, -legSwing, '#38BDF8', '#3B1E12');
 
-      // Blue paddle held behind
-      ctx.fillStyle = '#38BDF8';
-      ctx.strokeStyle = '#3B1E12';
-      ctx.lineWidth = 2.5;
-      ctx.beginPath();
-      ctx.moveTo(-18, 24);
-      ctx.lineTo(-4, -4);
-      ctx.lineTo(1, -1);
-      ctx.lineTo(-13, 27);
-      ctx.closePath();
-      ctx.fill();
-      ctx.stroke();
-
-      // Body
-      ctx.fillStyle = '#FFD23F';
+      ctx.fillStyle = '#FACC15';
       ctx.strokeStyle = '#3B1E12';
       ctx.lineWidth = 3.2;
       ctx.beginPath();
-      ctx.ellipse(0, 4.5, 24, 16.5, 0, 0, Math.PI * 2);
+      ctx.ellipse(0, 3.5, 23.5, 16.5, 0, 0, Math.PI * 2);
       ctx.fill();
       ctx.stroke();
 
-      // Puffy pink chef toque
+      // Chef toque hat
       ctx.fillStyle = '#F9A8D4';
       ctx.strokeStyle = '#3B1E12';
       ctx.lineWidth = 2.5;
       ctx.beginPath();
-      ctx.arc(-8, -20, 6.5, 0, Math.PI * 2);
-      ctx.arc(0, -24, 8, 0, Math.PI * 2);
-      ctx.arc(8, -20, 6.5, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.stroke();
-      ctx.fillRect(-12, -19, 24, 5.5);
-      ctx.strokeRect(-12, -19, 24, 5.5);
-
-      // Sunglasses
-      ctx.fillStyle = '#27272A';
-      ctx.beginPath();
-      ctx.roundRect(1, -12, 10, 7.5, 2);
-      ctx.roundRect(13, -12, 10, 7.5, 2);
+      ctx.roundRect(-11, -25, 26, 12, 5);
       ctx.fill();
       ctx.stroke();
 
-      // Beak
-      ctx.fillStyle = '#EF6C12';
+      ctx.fillStyle = '#0F172A';
       ctx.beginPath();
-      ctx.moveTo(5, -1);
-      ctx.quadraticCurveTo(21, -2, 22, 3.5);
-      ctx.quadraticCurveTo(21, 8, 5, 7);
+      ctx.arc(3, -8, 2.6, 0, Math.PI * 2);
+      ctx.arc(12, -8.5, 2.4, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = '#F97316';
+      ctx.beginPath();
+      ctx.moveTo(5, -3);
+      ctx.quadraticCurveTo(22, -4, 23, 1.5);
+      ctx.quadraticCurveTo(22, 6, 5, 5);
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
     }
 
     function drawWoolyDuck(ctx, p) {
-      const legSwing = Math.sin(p.runCycle) * 0.42;
-      drawWebbedFoot(ctx, -7, 28, legSwing, '#F47216', '#9E3404');
-      drawWebbedFoot(ctx, 7, 28, -legSwing, '#F47216', '#9E3404');
+      const legSwing = Math.sin(p.runCycle) * 0.4;
+      drawWebbedFoot(ctx, -8, 28, legSwing, '#F47216', '#9E3404');
+      drawWebbedFoot(ctx, 8, 28, -legSwing, '#F47216', '#9E3404');
 
-      // Woolly puffs hugging oval body
       ctx.fillStyle = '#FFD23F';
       ctx.strokeStyle = '#C98B12';
-      ctx.lineWidth = 2.6;
-      const puffs = [
-        [-19, 5, 8.5], [19, 5, 8.5], [-11, 15, 8], [11, 15, 8],
-        [-11, -14, 8], [0, -17.5, 9], [11, -14, 8]
-      ];
-      puffs.forEach(([px, py, pr]) => {
+      ctx.lineWidth = 3.2;
+      ctx.beginPath();
+      ctx.ellipse(0, 3.5, 24, 17, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Fluffy curls
+      ctx.fillStyle = '#FFF078';
+      [-10, 0, 10].forEach(cx => {
         ctx.beginPath();
-        ctx.arc(px, py, pr, 0, Math.PI * 2);
+        ctx.arc(cx, -16, 7.5, 0, Math.PI * 2);
         ctx.fill();
         ctx.stroke();
       });
 
-      ctx.fillStyle = '#FFF078';
-      ctx.beginPath();
-      ctx.ellipse(0, 3.5, 22, 16.5, 0, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.stroke();
-
-      ctx.fillStyle = '#F7D59C';
-      ctx.beginPath();
-      ctx.ellipse(6, -6, 12, 10, 0, 0, Math.PI * 2);
-      ctx.fill();
-
       ctx.fillStyle = '#1E0F04';
       ctx.beginPath();
-      ctx.ellipse(3, -8, 3.6, 4.6, 0, 0, Math.PI * 2);
-      ctx.ellipse(12, -9, 3.2, 4.2, 0, 0, Math.PI * 2);
+      ctx.arc(3, -8, 2.7, 0, Math.PI * 2);
+      ctx.arc(12, -8.5, 2.5, 0, Math.PI * 2);
       ctx.fill();
 
       ctx.fillStyle = '#F47216';
-      ctx.strokeStyle = '#9E3404';
       ctx.beginPath();
       ctx.moveTo(5, -3);
-      ctx.quadraticCurveTo(21, -4, 22, 1.5);
-      ctx.quadraticCurveTo(21, 6, 5, 5);
+      ctx.quadraticCurveTo(22, -4, 23, 1.5);
+      ctx.quadraticCurveTo(22, 6, 5, 5);
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
@@ -2243,7 +2093,6 @@
         ctx.arc(0, 0, 10, 0, Math.PI * 2);
         ctx.fill();
       } else {
-        // Tall totem / post / pillar
         ctx.fillStyle = '#DC2626';
         ctx.strokeStyle = '#450A0A';
         ctx.lineWidth = 3;
