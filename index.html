@@ -9,8 +9,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Rush for Ducks" />
   <link id="pwa-manifest-link" rel="manifest" href="./manifest.json" />
-  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
-  <link rel="apple-touch-icon" href="./icon.svg" />
+  
   <title>Rush for Ducks</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -148,17 +147,6 @@
   <!-- Top Title & Quick Controls Bar -->
   <header class="w-full max-w-[980px] flex flex-wrap items-center justify-between gap-2 mb-2 sm:mb-3 px-1">
     <div class="flex items-center gap-2.5">
-      <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-yellow-300 to-amber-500 border-2 border-white shadow-md flex items-center justify-center animate-bob">
-        <svg viewBox="0 0 64 64" class="w-8 h-8">
-          <ellipse cx="32" cy="37" rx="22" ry="16.5" fill="#FDE047" stroke="#0F172A" stroke-width="3"/>
-          <path d="M18 22 C19 13, 28 10, 32 10 C36 10, 45 13, 46 22 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="round"/>
-          <ellipse cx="27" cy="29" rx="4.5" ry="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
-          <ellipse cx="37" cy="29" rx="4.5" ry="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
-          <circle cx="28" cy="29" r="1.9" fill="#0F172A"/>
-          <circle cx="38" cy="29" r="1.9" fill="#0F172A"/>
-          <path d="M27 35 Q32 41 37 35 Z" fill="#F97316" stroke="#0F172A" stroke-width="2"/>
-        </svg>
-      </div>
       <div>
         <h1 class="text-xl sm:text-3xl font-bold text-sky-950 tracking-tight drop-shadow-sm leading-none">
           Rush for Ducks
@@ -607,15 +595,16 @@
         description: 'A pink-aproned chef duck with a puffy toque hat! Hold Jump to glide, and press Dive mid-air to smash the ground and trigger an earthquake!',
         svg: `
           <svg viewBox="0 0 80 80" class="w-full h-full">
-            <path d="M32 63 L32 73 M23 76 L32 72 L41 76 Z M48 63 L48 73 M39 76 L48 72 L57 76 Z" fill="#EF6C12" stroke="#4A2C12" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <ellipse cx="40" cy="48" rx="22" ry="19" fill="#FFD23F" stroke="#4A2C12" stroke-width="3.3"/>
-            <path d="M31 44 L51 44 L52 63 L30 63 Z" fill="#F79BC4" stroke="#4A2C12" stroke-width="2.6" stroke-linejoin="round"/>
-            <path d="M27 21 C22 19 22 12 27 10 C28 5 35 4 39 7 C43 4 50 5 51 10 C56 12 56 19 51 21 Z" fill="#F79BC4" stroke="#4A2C12" stroke-width="2.6" stroke-linejoin="round"/>
-            <rect x="29" y="19" width="22" height="5" rx="2" fill="#F79BC4" stroke="#4A2C12" stroke-width="2.4"/>
-            <ellipse cx="38" cy="31" rx="4.2" ry="5.5" fill="#3B200E"/>
-            <ellipse cx="48" cy="30" rx="3.8" ry="5" fill="#3B200E"/>
-            <circle cx="37" cy="29.5" r="1.5" fill="#FFFFFF"/>
-            <path d="M40 35 Q55 34 56 39 Q55 43 40 42 Z" fill="#EF6C12" stroke="#4A2C12" stroke-width="2.3" stroke-linejoin="round"/>
+            <path d="M22 68 L36 34 L41 37 L27 71 Z" fill="#38BDF8" stroke="#3B1E12" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M16 66 C15 73, 21 77, 27 75 L31 65 L20 61 Z" fill="#38BDF8" stroke="#3B1E12" stroke-width="2.4" stroke-linejoin="round"/>
+            <ellipse cx="42" cy="49" rx="21" ry="18" fill="#FACC15" stroke="#3B1E12" stroke-width="3"/>
+            <path d="M45 55 C45 48, 57 45, 62 52 C63 59, 55 66, 46 64 Z" fill="#7DD3FC" stroke="#3B1E12" stroke-width="2.2"/>
+            <path d="M25 22 C19 19 20 11 27 10 C29 4 38 3 43 7 C49 3 57 5 58 11 C64 13 63 21 56 23 Z" fill="#F9A8D4" stroke="#3B1E12" stroke-width="2.6" stroke-linejoin="round"/>
+            <rect x="28" y="20" width="26" height="6" rx="2.5" fill="#F472B6" stroke="#3B1E12" stroke-width="2.4"/>
+            <rect x="33" y="27" width="12" height="8" rx="2.5" fill="#27272A" stroke="#18181B" stroke-width="2"/>
+            <rect x="48" y="27" width="12" height="8" rx="2.5" fill="#27272A" stroke="#18181B" stroke-width="2"/>
+            <path d="M45 30 L48 30" stroke="#18181B" stroke-width="2.2"/>
+            <path d="M44 41 Q61 39 62 44 Q61 49 44 48 Z" fill="#F97316" stroke="#3B1E12" stroke-width="2.4" stroke-linejoin="round"/>
           </svg>`
       },
       wooly: {
@@ -1674,50 +1663,55 @@
       drawWebbedFoot(ctx, -7, 28, legSwing, '#EF6C12', '#4A2C12');
       drawWebbedFoot(ctx, 7, 28, -legSwing, '#EF6C12', '#4A2C12');
 
+      // Blue paddle held behind
+      ctx.fillStyle = '#38BDF8';
+      ctx.strokeStyle = '#3B1E12';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(-18, 24);
+      ctx.lineTo(-4, -4);
+      ctx.lineTo(1, -1);
+      ctx.lineTo(-13, 27);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
       // Body
       ctx.fillStyle = '#FFD23F';
-      ctx.strokeStyle = '#4A2C12';
-      ctx.lineWidth = 3.3;
+      ctx.strokeStyle = '#3B1E12';
+      ctx.lineWidth = 3.2;
       ctx.beginPath();
       ctx.ellipse(0, 4.5, 24, 16.5, 0, 0, Math.PI * 2);
       ctx.fill();
       ctx.stroke();
 
-      // Pink apron
-      ctx.fillStyle = '#F79BC4';
+      // Puffy pink chef toque
+      ctx.fillStyle = '#F9A8D4';
+      ctx.strokeStyle = '#3B1E12';
+      ctx.lineWidth = 2.5;
       ctx.beginPath();
-      ctx.moveTo(-10, 2);
-      ctx.lineTo(11, 2);
-      ctx.lineTo(13, 21);
-      ctx.lineTo(-11, 21);
-      ctx.closePath();
+      ctx.arc(-8, -20, 6.5, 0, Math.PI * 2);
+      ctx.arc(0, -24, 8, 0, Math.PI * 2);
+      ctx.arc(8, -20, 6.5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillRect(-12, -19, 24, 5.5);
+      ctx.strokeRect(-12, -19, 24, 5.5);
+
+      // Sunglasses
+      ctx.fillStyle = '#27272A';
+      ctx.beginPath();
+      ctx.roundRect(1, -12, 10, 7.5, 2);
+      ctx.roundRect(13, -12, 10, 7.5, 2);
       ctx.fill();
       ctx.stroke();
 
-      // Chef hat
-      ctx.fillStyle = '#F79BC4';
-      ctx.beginPath();
-      ctx.arc(-7, -19, 7, 0, Math.PI * 2);
-      ctx.arc(0, -23, 8.5, 0, Math.PI * 2);
-      ctx.arc(7, -19, 7, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.stroke();
-      ctx.fillRect(-11, -18, 22, 5);
-      ctx.strokeRect(-11, -18, 22, 5);
-
-      // Eyes & beak
-      ctx.fillStyle = '#3B200E';
-      ctx.beginPath();
-      ctx.ellipse(4, -7, 3.8, 5, 0, 0, Math.PI * 2);
-      ctx.ellipse(13, -8, 3.4, 4.5, 0, 0, Math.PI * 2);
-      ctx.fill();
-
+      // Beak
       ctx.fillStyle = '#EF6C12';
-      ctx.strokeStyle = '#4A2C12';
       ctx.beginPath();
-      ctx.moveTo(4, -2);
-      ctx.quadraticCurveTo(20, -3, 21, 2.5);
-      ctx.quadraticCurveTo(20, 7, 4, 6);
+      ctx.moveTo(5, -1);
+      ctx.quadraticCurveTo(21, -2, 22, 3.5);
+      ctx.quadraticCurveTo(21, 8, 5, 7);
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
