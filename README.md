@@ -1,5 +1,6 @@
 ## Rush for Ducks
 An arcade endless-runner and platformer built as an installable Progressive Web App (PWA) and hosted on GitHub Pages.
+
 🎮 Play Now: https://sadia-saizy.github.io/Game_Rush_for_Duck/
 
 📱 Scan to Play on Mobile: <br />
