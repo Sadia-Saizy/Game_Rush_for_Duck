@@ -1,25 +1,9 @@
 {
   "name": "Rush for Ducks",
   "short_name": "Rush for Ducks",
-  "description": "Arcade endless-runner starring Peep, Quack, Hoot, and Rosie!",
-  "start_url": "/Game_Rush_for_Duck/",
-  "scope": "/Game_Rush_for_Duck/",
+  "description": "Arcade endless-runner starring Sailor, Chef, Wooly, Surfer, Sparkle, Hopper, and Quack with individualized rival enemies.",
+  "start_url": "./",
   "display": "standalone",
-  "orientation": "landscape",
   "background_color": "#1a103c",
-  "theme_color": "#1a103c",
-  "icons": [
-    {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "maskable"
-    }
-  ]
+  "theme_color": "#1a103c"
 }
