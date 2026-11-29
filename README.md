@@ -22,11 +22,11 @@ Hopper (Level 19): Bunny-eared spring duck with extra hearts, triple-flap lift, 
 
 Quack (Level 22): Mohawk rockstar duck with electric guitar flair, triple-flap lift, and a Rockstar Sonic Quack at the sunset stage pier (Rival: Feedback Gremlin).
 
-Gameplay & Controls
+## Gameplay & Controls
 
 Web Audio Sound Engine: Synthesized audio cues for jumping, collecting items, hero specials, level-ups, and mute toggling.
 
-## Keyboard Controls:
+Keyboard Controls:
 
 Space / W / ArrowUp: Jump & Flap (hold with Chef to glide)
 
