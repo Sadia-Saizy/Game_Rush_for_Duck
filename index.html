@@ -1180,7 +1180,6 @@
       const baseSpeed = (330 + state.level * 18) * hero.speedMult;
 
       if (roll < 0.32) {
-        // Individualized rival enemy for current duck
         const lowFlight = Math.random() < 0.5;
         state.obstacles.push({
           type: 'rival',
@@ -1274,11 +1273,9 @@
         state.earthquakeTimer = Math.max(0, state.earthquakeTimer - dt);
       }
 
-      // Smooth squash & stretch recovery
       p.squashX += (1 - p.squashX) * Math.min(1, dt * 14);
       p.squashY += (1 - p.squashY) * Math.min(1, dt * 14);
 
-      // Gravity & Chef glide
       let grav = hero.gravity;
       if (hero.id === 'chef' && !p.isGrounded && !p.isDiving && state.keys.jumpHeld && p.vy > 0) {
         grav *= 0.35;
@@ -1315,7 +1312,6 @@
 
       p.runCycle += dt * (p.isGrounded ? 13 : 6);
 
-      // Spawning
       state.spawnTimer -= dt;
       if (state.spawnTimer <= 0) {
         spawnObstacle();
@@ -1329,7 +1325,6 @@
         state.collectibleTimer = 0.85 + Math.random() * 0.7;
       }
 
-      // Player hitbox
       const hitPadX = 10;
       const hitPadY = p.isDucking ? 16 : 8;
       const px = p.x + hitPadX;
@@ -1337,7 +1332,6 @@
       const pw = p.width - hitPadX * 2;
       const ph = p.height - hitPadY;
 
-      // Update obstacles
       for (let i = state.obstacles.length - 1; i >= 0; i--) {
         const obs = state.obstacles[i];
         obs.x += obs.vx * dt;
@@ -1365,10 +1359,9 @@
         }
       }
 
-      // Update collectibles
       for (let i = state.collectibles.length - 1; i >= 0; i--) {
         const item = state.collectibles[i];
-        item.x += obsSpeed(speed) * dt;
+        item.x += -speed * dt;
         item.bobPhase += dt * 5;
         const curY = item.y + Math.sin(item.bobPhase) * 6;
 
@@ -1400,7 +1393,6 @@
         }
       }
 
-      // Particles & floating text
       for (let i = state.particles.length - 1; i >= 0; i--) {
         const pt = state.particles[i];
         pt.x += pt.vx * dt;
@@ -1422,10 +1414,6 @@
       syncAllUI();
     }
 
-    function obsSpeed(speed) {
-      return -speed;
-    }
-
     function drawBackground() {
       const hero = getCurrentHero();
       const palettes = {
@@ -1442,13 +1430,11 @@
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, state.width, state.groundY);
 
-      // Sun
       ctx.fillStyle = 'rgba(254, 240, 138, 0.85)';
       ctx.beginPath();
       ctx.arc(state.width * 0.82, state.height * 0.2, 36, 0, Math.PI * 2);
       ctx.fill();
 
-      // Scrolling distant hills / waves
       ctx.fillStyle = pal.hill;
       const span = 220;
       const offset = -(state.worldScroll * 0.25) % span;
@@ -1458,14 +1444,12 @@
         ctx.fill();
       }
 
-      // Ground
       const gGrad = ctx.createLinearGradient(0, state.groundY, 0, state.height);
       gGrad.addColorStop(0, pal.groundTop);
       gGrad.addColorStop(1, pal.groundBot);
       ctx.fillStyle = gGrad;
       ctx.fillRect(0, state.groundY, state.width, state.height - state.groundY);
 
-      // Ground top strip & moving markers
       ctx.strokeStyle = 'rgba(15, 23, 42, 0.25)';
       ctx.lineWidth = 3;
       ctx.beginPath();
@@ -1488,16 +1472,25 @@
       ctx.fillStyle = fill;
       ctx.strokeStyle = stroke;
       ctx.lineWidth = 2.4;
+      ctx.lineJoin = 'round';
+      ctx.lineCap = 'round';
+
+      // Short leg ankle
       ctx.beginPath();
-      ctx.moveTo(0, -8);
-      ctx.lineTo(0, 4);
-      ctx.lineTo(12, 6);
-      ctx.lineTo(10, 0);
-      ctx.lineTo(13, -3);
-      ctx.lineTo(0, -4);
+      ctx.moveTo(0, -6);
+      ctx.lineTo(0, 1);
+      ctx.stroke();
+
+      // Rounded webbed foot pad
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.quadraticCurveTo(7, -3, 13, 0);
+      ctx.quadraticCurveTo(15, 3, 11, 5);
+      ctx.quadraticCurveTo(5, 6, 0, 3);
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
+
       ctx.restore();
     }
 
@@ -1514,7 +1507,6 @@
       ctx.fill();
       ctx.stroke();
 
-      // Sailor cap
       ctx.fillStyle = '#FFFFFF';
       ctx.strokeStyle = '#592C0C';
       ctx.lineWidth = 2.4;
@@ -1552,7 +1544,6 @@
       ctx.fill();
       ctx.stroke();
 
-      // Chef toque hat
       ctx.fillStyle = '#F9A8D4';
       ctx.strokeStyle = '#3B1E12';
       ctx.lineWidth = 2.5;
@@ -1590,7 +1581,6 @@
       ctx.fill();
       ctx.stroke();
 
-      // Fluffy curls
       ctx.fillStyle = '#FFF078';
       [-10, 0, 10].forEach(cx => {
         ctx.beginPath();
@@ -1616,7 +1606,6 @@
     }
 
     function drawSurferDuck(ctx, p) {
-      // Surfboard underneath
       ctx.fillStyle = '#06B6D4';
       ctx.strokeStyle = '#0F172A';
       ctx.lineWidth = 2.8;
@@ -1625,7 +1614,6 @@
       ctx.fill();
       ctx.stroke();
 
-      // Duck body
       ctx.fillStyle = '#FACC15';
       ctx.strokeStyle = '#592C0C';
       ctx.lineWidth = 3.2;
@@ -1634,7 +1622,6 @@
       ctx.fill();
       ctx.stroke();
 
-      // Sun shades
       ctx.fillStyle = '#0F172A';
       ctx.beginPath();
       ctx.roundRect(-4, -12, 12, 8.5, 2.5);
@@ -1650,7 +1637,6 @@
       ctx.lineTo(17, -5);
       ctx.stroke();
 
-      // Beak
       ctx.fillStyle = '#F97316';
       ctx.strokeStyle = '#592C0C';
       ctx.lineWidth = 2.4;
@@ -1664,7 +1650,6 @@
     }
 
     function drawSparkleDuck(ctx, p) {
-      // Twinkling star aura
       ctx.save();
       ctx.strokeStyle = 'rgba(165, 180, 252, 0.7)';
       ctx.lineWidth = 2;
@@ -1677,7 +1662,6 @@
       drawWebbedFoot(ctx, -8, 28, legSwing, '#FB923C', '#1E1B4B');
       drawWebbedFoot(ctx, 8, 28, -legSwing, '#FB923C', '#1E1B4B');
 
-      // Oval space suit body
       ctx.fillStyle = '#E0E7FF';
       ctx.strokeStyle = '#1E1B4B';
       ctx.lineWidth = 3.2;
@@ -1686,13 +1670,11 @@
       ctx.fill();
       ctx.stroke();
 
-      // Cosmic chest badge
       ctx.fillStyle = '#818CF8';
       ctx.beginPath();
       ctx.ellipse(2, 6, 8, 6, 0, 0, Math.PI * 2);
       ctx.fill();
 
-      // Helmet dome
       ctx.fillStyle = 'rgba(56, 189, 248, 0.28)';
       ctx.strokeStyle = '#1E1B4B';
       ctx.lineWidth = 2.6;
@@ -1701,13 +1683,11 @@
       ctx.fill();
       ctx.stroke();
 
-      // Oval face inside helmet
       ctx.fillStyle = '#FDE047';
       ctx.beginPath();
       ctx.ellipse(4, -7, 12.5, 9.5, 0, 0, Math.PI * 2);
       ctx.fill();
 
-      // Eyes & beak
       ctx.fillStyle = '#0F172A';
       ctx.beginPath();
       ctx.arc(1, -8, 2.5, 0, Math.PI * 2);
@@ -1731,7 +1711,6 @@
       drawWebbedFoot(ctx, -8, 28, legSwing, '#F97316', '#3F2E05');
       drawWebbedFoot(ctx, 8, 28, -legSwing, '#F97316', '#3F2E05');
 
-      // Bunny ears on top
       [-6, 7].forEach((ex, idx) => {
         ctx.save();
         ctx.translate(ex, -20);
@@ -1750,7 +1729,6 @@
         ctx.restore();
       });
 
-      // Oval duck body
       ctx.fillStyle = '#FDE047';
       ctx.strokeStyle = '#3F2E05';
       ctx.lineWidth = 3.2;
@@ -1759,7 +1737,6 @@
       ctx.fill();
       ctx.stroke();
 
-      // Eyes & beak
       ctx.fillStyle = '#1E1B4B';
       ctx.beginPath();
       ctx.arc(2, -6, 3, 0, Math.PI * 2);
@@ -1782,7 +1759,6 @@
       drawWebbedFoot(ctx, -8, 28, legSwing, '#F97316', '#18181B');
       drawWebbedFoot(ctx, 8, 28, -legSwing, '#F97316', '#18181B');
 
-      // Rocker mohawk spikes
       ctx.fillStyle = '#EC4899';
       ctx.strokeStyle = '#18181B';
       ctx.lineWidth = 2.4;
@@ -1798,7 +1774,6 @@
       ctx.fill();
       ctx.stroke();
 
-      // Oval rockstar body
       ctx.fillStyle = '#FACC15';
       ctx.strokeStyle = '#18181B';
       ctx.lineWidth = 3.2;
@@ -1807,7 +1782,6 @@
       ctx.fill();
       ctx.stroke();
 
-      // Purple star shades
       ctx.fillStyle = '#A855F7';
       ctx.beginPath();
       ctx.roundRect(-2, -11, 11, 8, 2.5);
@@ -1815,7 +1789,6 @@
       ctx.fill();
       ctx.stroke();
 
-      // Beak
       ctx.fillStyle = '#F97316';
       ctx.beginPath();
       ctx.moveTo(5, 0);
@@ -1825,7 +1798,6 @@
       ctx.fill();
       ctx.stroke();
 
-      // Electric guitar strap & body
       ctx.strokeStyle = '#F472B6';
       ctx.lineWidth = 3;
       ctx.beginPath();
