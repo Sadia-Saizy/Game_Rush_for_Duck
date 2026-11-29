@@ -1,35 +1,2652 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  
-  <rect width="512" height="512" rx="96" fill="#ffffff" stroke="#e2e8f0" stroke-width="8" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a103c" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Rush for Ducks" />
+  <link id="pwa-manifest-link" rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23e2e8f0%22%20stroke-width%3D%228%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22196%22%20fill%3D%22none%22%20stroke%3D%22%239e9ad6%22%20stroke-width%3D%2228%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22172%22%20fill%3D%22none%22%20stroke%3D%22%23fde047%22%20stroke-width%3D%2226%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M256%2060%20A196%20196%200%200%201%20452%20256%22%20fill%3D%22none%22%20stroke%3D%22%23fb7185%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M452%20256%20A196%20196%200%200%201%20256%20452%22%20fill%3D%22none%22%20stroke%3D%22%2392400e%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M256%20452%20A196%20196%200%200%201%2060%20256%22%20fill%3D%22none%22%20stroke%3D%22%237c5ce6%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M60%20256%20A196%20196%200%200%201%20256%2060%22%20fill%3D%22none%22%20stroke%3D%22%23525b6b%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cellipse%20cx%3D%22256%22%20cy%3D%22256%22%20rx%3D%22104%22%20ry%3D%22138%22%20fill%3D%22%235c2d91%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M224%20122%20C222%20106%2C%20240%20104%2C%20246%20116%20C252%20102%2C%20270%20104%2C%20270%20118%20C278%20110%2C%20290%20118%2C%20284%20130%20Z%22%20fill%3D%22%23ef4444%22%20stroke%3D%22%23181242%22%20stroke-width%3D%226%22%20stroke-linejoin%3D%22round%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22214%22%20cy%3D%22222%22%20r%3D%2221%22%20fill%3D%22%23181242%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22298%22%20cy%3D%22222%22%20r%3D%2221%22%20fill%3D%22%23181242%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22221%22%20cy%3D%22215%22%20r%3D%227.5%22%20fill%3D%22%23ffffff%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22206%22%20cy%3D%22231%22%20r%3D%223.5%22%20fill%3D%22%23fde047%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22305%22%20cy%3D%22215%22%20r%3D%227.5%22%20fill%3D%22%23ffffff%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22290%22%20cy%3D%22231%22%20r%3D%223.5%22%20fill%3D%22%23fb7185%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M188%20278%20C188%20258%2C%20224%20256%2C%20256%20246%20C288%20256%2C%20324%20258%2C%20324%20278%20C324%20294%2C%20294%20298%2C%20256%20298%20C218%20298%2C%20188%20294%2C%20188%20278%20Z%22%20fill%3D%22%23f58216%22%20/%3E%0A%20%20%3Cellipse%20cx%3D%22256%22%20cy%3D%22296%22%20rx%3D%2244%22%20ry%3D%2220%22%20fill%3D%22%23f97316%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M214%20292%20Q256%20306%20298%20292%22%20fill%3D%22none%22%20stroke%3D%22%23d96b08%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22240%22%20cy%3D%22264%22%20r%3D%223.5%22%20fill%3D%22%23c75e00%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22272%22%20cy%3D%22264%22%20r%3D%223.5%22%20fill%3D%22%23c75e00%22%20/%3E%0A%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23e2e8f0%22%20stroke-width%3D%228%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22196%22%20fill%3D%22none%22%20stroke%3D%22%239e9ad6%22%20stroke-width%3D%2228%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22172%22%20fill%3D%22none%22%20stroke%3D%22%23fde047%22%20stroke-width%3D%2226%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M256%2060%20A196%20196%200%200%201%20452%20256%22%20fill%3D%22none%22%20stroke%3D%22%23fb7185%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M452%20256%20A196%20196%200%200%201%20256%20452%22%20fill%3D%22none%22%20stroke%3D%22%2392400e%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M256%20452%20A196%20196%200%200%201%2060%20256%22%20fill%3D%22none%22%20stroke%3D%22%237c5ce6%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M60%20256%20A196%20196%200%200%201%20256%2060%22%20fill%3D%22none%22%20stroke%3D%22%23525b6b%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cellipse%20cx%3D%22256%22%20cy%3D%22256%22%20rx%3D%22104%22%20ry%3D%22138%22%20fill%3D%22%235c2d91%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M224%20122%20C222%20106%2C%20240%20104%2C%20246%20116%20C252%20102%2C%20270%20104%2C%20270%20118%20C278%20110%2C%20290%20118%2C%20284%20130%20Z%22%20fill%3D%22%23ef4444%22%20stroke%3D%22%23181242%22%20stroke-width%3D%226%22%20stroke-linejoin%3D%22round%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22214%22%20cy%3D%22222%22%20r%3D%2221%22%20fill%3D%22%23181242%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22298%22%20cy%3D%22222%22%20r%3D%2221%22%20fill%3D%22%23181242%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22221%22%20cy%3D%22215%22%20r%3D%227.5%22%20fill%3D%22%23ffffff%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22206%22%20cy%3D%22231%22%20r%3D%223.5%22%20fill%3D%22%23fde047%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22305%22%20cy%3D%22215%22%20r%3D%227.5%22%20fill%3D%22%23ffffff%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22290%22%20cy%3D%22231%22%20r%3D%223.5%22%20fill%3D%22%23fb7185%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M188%20278%20C188%20258%2C%20224%20256%2C%20256%20246%20C288%20256%2C%20324%20258%2C%20324%20278%20C324%20294%2C%20294%20298%2C%20256%20298%20C218%20298%2C%20188%20294%2C%20188%20278%20Z%22%20fill%3D%22%23f58216%22%20/%3E%0A%20%20%3Cellipse%20cx%3D%22256%22%20cy%3D%22296%22%20rx%3D%2244%22%20ry%3D%2220%22%20fill%3D%22%23f97316%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M214%20292%20Q256%20306%20298%20292%22%20fill%3D%22none%22%20stroke%3D%22%23d96b08%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22240%22%20cy%3D%22264%22%20r%3D%223.5%22%20fill%3D%22%23c75e00%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22272%22%20cy%3D%22264%22%20r%3D%223.5%22%20fill%3D%22%23c75e00%22%20/%3E%0A%3C/svg%3E" />
+  <title>Rush for Ducks</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --font-display: 'Fredoka', cursive, sans-serif;
+      --font-body: 'Nunito', sans-serif;
+    }
 
-  
-  <circle cx="256" cy="256" r="196" fill="none" stroke="#9e9ad6" stroke-width="28" />
-  <circle cx="256" cy="256" r="172" fill="none" stroke="#fde047" stroke-width="26" />
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
 
-  
-  <path d="M256 60 A196 196 0 0 1 452 256" fill="none" stroke="#fb7185" stroke-width="14" stroke-linecap="round" />
-  <path d="M452 256 A196 196 0 0 1 256 452" fill="none" stroke="#92400e" stroke-width="14" stroke-linecap="round" />
-  <path d="M256 452 A196 196 0 0 1 60 256" fill="none" stroke="#7c5ce6" stroke-width="14" stroke-linecap="round" />
-  <path d="M60 256 A196 196 0 0 1 256 60" fill="none" stroke="#525b6b" stroke-width="14" stroke-linecap="round" />
+    html, body {
+      overscroll-behavior: none;
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
 
-  
-  <ellipse cx="256" cy="256" rx="104" ry="138" fill="#5c2d91" />
+    body {
+      margin: 0;
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+      font-family: var(--font-body);
+      background: linear-gradient(180deg, #38bdf8 0%, #bae6fd 55%, #86efac 100%);
+      min-height: 100dvh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
 
-  
-  <path d="M224 122 C222 106, 240 104, 246 116 C252 102, 270 104, 270 118 C278 110, 290 118, 284 130 Z" fill="#ef4444" stroke="#181242" stroke-width="6" stroke-linejoin="round" />
+    h1, h2, h3, .font-display {
+      font-family: var(--font-display);
+    }
 
-  
-  <circle cx="214" cy="222" r="21" fill="#181242" />
-  <circle cx="298" cy="222" r="21" fill="#181242" />
-  <circle cx="221" cy="215" r="7.5" fill="#ffffff" />
-  <circle cx="206" cy="231" r="3.5" fill="#fde047" />
-  <circle cx="305" cy="215" r="7.5" fill="#ffffff" />
-  <circle cx="290" cy="231" r="3.5" fill="#fb7185" />
+    /* Custom Game Buttons */
+    .game-btn {
+      font-family: var(--font-display);
+      touch-action: manipulation;
+      cursor: pointer;
+      transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.12s ease, filter 0.15s ease;
+      box-shadow: 0 5px 0 rgba(0, 0, 0, 0.25), 0 8px 16px rgba(0, 0, 0, 0.18);
+      position: relative;
+      overflow: hidden;
+    }
 
-  
-  <path d="M188 278 C188 258, 224 256, 256 246 C288 256, 324 258, 324 278 C324 294, 294 298, 256 298 C218 298, 188 294, 188 278 Z" fill="#f58216" />
-  <ellipse cx="256" cy="296" rx="44" ry="20" fill="#f97316" />
-  <path d="M214 292 Q256 306 298 292" fill="none" stroke="#d96b08" stroke-width="4" stroke-linecap="round" />
-  <circle cx="240" cy="264" r="3.5" fill="#c75e00" />
-  <circle cx="272" cy="264" r="3.5" fill="#c75e00" />
-</svg>
+    .game-btn::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 45%;
+      background: rgba(255, 255, 255, 0.25);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    .game-btn:hover:not(:disabled) {
+      transform: translateY(-2px) scale(1.02);
+      filter: brightness(1.05);
+    }
+
+    .game-btn:active:not(:disabled) {
+      transform: translateY(3px) scale(0.98);
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.25), 0 4px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .game-btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      filter: grayscale(0.4);
+    }
+
+    /* Canvas Wrapper */
+    #game-frame {
+      position: relative;
+      width: 100%;
+      max-width: 980px;
+      aspect-ratio: 16 / 9;
+      min-height: 360px;
+      max-height: 620px;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(14, 116, 144, 0.35), 0 0 0 6px #ffffff, 0 0 0 10px #0284c7;
+      background: #7dd3fc;
+    }
+
+    @media (max-width: 640px) {
+      #game-frame {
+        aspect-ratio: auto;
+        height: 66dvh;
+        min-height: 390px;
+        border-radius: 1rem;
+        box-shadow: 0 10px 25px rgba(14, 116, 144, 0.35), 0 0 0 4px #ffffff;
+      }
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+    }
+
+    @keyframes floatBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .animate-bob {
+      animation: floatBob 2.4s ease-in-out infinite;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.4);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #0284c7;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="p-2 sm:p-4">
+
+  <!-- Top Title & Quick Controls Bar -->
+  <header class="w-full max-w-[980px] flex flex-wrap items-center justify-between gap-2 mb-2 sm:mb-3 px-1">
+    <div class="flex items-center gap-2.5">
+      <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl overflow-hidden border-2 border-white shadow-md flex items-center justify-center animate-bob bg-white">
+        <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23e2e8f0%22%20stroke-width%3D%228%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22196%22%20fill%3D%22none%22%20stroke%3D%22%239e9ad6%22%20stroke-width%3D%2228%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22172%22%20fill%3D%22none%22%20stroke%3D%22%23fde047%22%20stroke-width%3D%2226%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M256%2060%20A196%20196%200%200%201%20452%20256%22%20fill%3D%22none%22%20stroke%3D%22%23fb7185%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M452%20256%20A196%20196%200%200%201%20256%20452%22%20fill%3D%22none%22%20stroke%3D%22%2392400e%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M256%20452%20A196%20196%200%200%201%2060%20256%22%20fill%3D%22none%22%20stroke%3D%22%237c5ce6%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M60%20256%20A196%20196%200%200%201%20256%2060%22%20fill%3D%22none%22%20stroke%3D%22%23525b6b%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Cellipse%20cx%3D%22256%22%20cy%3D%22256%22%20rx%3D%22104%22%20ry%3D%22138%22%20fill%3D%22%235c2d91%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M224%20122%20C222%20106%2C%20240%20104%2C%20246%20116%20C252%20102%2C%20270%20104%2C%20270%20118%20C278%20110%2C%20290%20118%2C%20284%20130%20Z%22%20fill%3D%22%23ef4444%22%20stroke%3D%22%23181242%22%20stroke-width%3D%226%22%20stroke-linejoin%3D%22round%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22214%22%20cy%3D%22222%22%20r%3D%2221%22%20fill%3D%22%23181242%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22298%22%20cy%3D%22222%22%20r%3D%2221%22%20fill%3D%22%23181242%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22221%22%20cy%3D%22215%22%20r%3D%227.5%22%20fill%3D%22%23ffffff%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22206%22%20cy%3D%22231%22%20r%3D%223.5%22%20fill%3D%22%23fde047%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22305%22%20cy%3D%22215%22%20r%3D%227.5%22%20fill%3D%22%23ffffff%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22290%22%20cy%3D%22231%22%20r%3D%223.5%22%20fill%3D%22%23fb7185%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M188%20278%20C188%20258%2C%20224%20256%2C%20256%20246%20C288%20256%2C%20324%20258%2C%20324%20278%20C324%20294%2C%20294%20298%2C%20256%20298%20C218%20298%2C%20188%20294%2C%20188%20278%20Z%22%20fill%3D%22%23f58216%22%20/%3E%0A%20%20%3Cellipse%20cx%3D%22256%22%20cy%3D%22296%22%20rx%3D%2244%22%20ry%3D%2220%22%20fill%3D%22%23f97316%22%20/%3E%0A%20%20%3Cpath%20d%3D%22M214%20292%20Q256%20306%20298%20292%22%20fill%3D%22none%22%20stroke%3D%22%23d96b08%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22240%22%20cy%3D%22264%22%20r%3D%223.5%22%20fill%3D%22%23c75e00%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%22272%22%20cy%3D%22264%22%20r%3D%223.5%22%20fill%3D%22%23c75e00%22%20/%3E%0A%3C/svg%3E" alt="Rush for Ducks Emblem" class="w-full h-full object-cover" />
+      </div>
+      <div>
+        <h1 class="text-xl sm:text-3xl font-bold text-sky-950 tracking-tight drop-shadow-sm leading-none">
+          Rush for Ducks
+        </h1>
+        <p class="text-[11px] sm:text-sm font-bold text-sky-800/90">
+          Sailor (Lv.1) • Chef (Lv.3) • Wooly (Lv.10) • Surfer (Lv.13) • Sparkle (Lv.16) • Hopper (Lv.19) • Quack (Lv.22)
+        </p>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-1.5 sm:gap-2">
+      <div class="bg-white/85 border-2 border-sky-200 rounded-xl px-2.5 py-1.5 shadow-sm flex items-center gap-1">
+        <span class="text-amber-500 text-sm sm:text-base">★</span>
+        <span class="text-xs sm:text-sm font-extrabold text-sky-950">Max Lv: <span id="header-max-level" class="text-amber-600">1</span></span>
+      </div>
+
+      <button type="button" id="btn-open-roster" class="game-btn bg-gradient-to-b from-purple-500 to-purple-700 text-white text-xs sm:text-sm font-bold px-3 py-2 rounded-xl border-2 border-purple-300 flex items-center gap-1">
+        <span>🦆</span>
+        <span>Ducks &amp; Rivals</span>
+      </button>
+
+      <button type="button" id="btn-sound" aria-label="Toggle Sound" class="game-btn bg-gradient-to-b from-sky-500 to-sky-700 text-white text-sm font-bold p-2 sm:px-3 sm:py-2 rounded-xl border-2 border-sky-300">
+        🔊
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Game Viewport Container -->
+  <main id="game-frame">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Live In-Game HUD Overlay -->
+    <div id="hud-overlay" class="hidden absolute inset-x-0 top-0 p-2 sm:p-4 pointer-events-none flex flex-col gap-2 z-10">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2 bg-slate-900/80 text-white px-2.5 py-1.5 rounded-2xl border border-white/25 shadow-lg pointer-events-auto">
+          <div id="hud-hero-avatar" class="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center overflow-hidden"></div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span id="hud-hero-name" class="font-display font-bold text-sm sm:text-base text-yellow-300 leading-none">Sailor</span>
+              <button type="button" id="hud-switch-btn" title="Switch Unlocked Duck [C]" class="text-[11px] bg-white/20 hover:bg-white/30 px-1.5 py-0.5 rounded-md font-bold transition">
+                Switch ↻
+              </button>
+            </div>
+            <div id="hud-hearts" class="flex items-center gap-0.5 text-sm sm:text-base mt-0.5">
+              ❤️❤️❤️
+            </div>
+          </div>
+        </div>
+
+        <div class="flex-1 min-w-[140px] max-w-xs bg-slate-900/80 text-white px-3 py-1.5 rounded-2xl border border-white/25 shadow-lg">
+          <div class="flex items-center justify-between text-xs font-extrabold mb-1">
+            <span class="text-amber-300 font-display text-sm">LEVEL <span id="hud-level">1</span></span>
+            <span id="hud-next-unlock" class="text-sky-200 text-[10px] sm:text-[11px]">Next: Chef at Lv.3</span>
+          </div>
+          <div class="w-full h-2.5 sm:h-3 bg-slate-800 rounded-full overflow-hidden border border-white/20 p-0.5">
+            <div id="hud-xp-bar" class="h-full rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-lime-400 transition-all duration-150" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 pointer-events-auto">
+          <div class="bg-slate-900/80 text-white px-3 py-1.5 rounded-2xl border border-white/25 shadow-lg text-right">
+            <div class="text-[10px] uppercase tracking-wider text-sky-300 font-bold leading-none">Score</div>
+            <div id="hud-score" class="font-display font-bold text-base sm:text-xl text-white leading-tight">0</div>
+          </div>
+          <button type="button" id="btn-pause" class="game-btn bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold w-10 h-10 rounded-2xl border-2 border-amber-200 flex items-center justify-center text-base">
+            ⏸
+          </button>
+        </div>
+      </div>
+
+      <div id="hud-special-power" class="hidden self-start bg-purple-950/90 text-purple-100 px-3 py-1 rounded-xl border border-purple-400/50 text-xs font-bold flex items-center gap-2 shadow">
+        <span id="hud-special-label">☁️ Wooly Gust Blast:</span>
+        <div class="w-20 sm:w-24 h-2.5 bg-purple-900 rounded-full overflow-hidden border border-purple-400/40">
+          <div id="hud-special-bar" class="h-full bg-gradient-to-r from-fuchsia-400 to-amber-300 transition-all duration-100" style="width: 100%;"></div>
+        </div>
+        <span class="text-[10px] sm:text-[11px] text-amber-300">[E / Special]</span>
+      </div>
+    </div>
+
+    <!-- Celebratory Level-Up & Duck Unlock Toast Banner -->
+    <div id="banner-toast" class="hidden absolute top-16 sm:top-20 inset-x-4 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 sm:w-[460px] z-30 pointer-events-none">
+      <div id="banner-card" class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white p-3 sm:p-4 rounded-2xl border-4 border-yellow-300 shadow-2xl text-center">
+        <div id="banner-badge" class="inline-block bg-yellow-300 text-slate-950 font-display font-bold text-xs uppercase px-2.5 py-0.5 rounded-full mb-1">
+          LEVEL UP!
+        </div>
+        <h3 id="banner-title" class="font-display text-lg sm:text-2xl font-bold text-white drop-shadow">
+          Reached Level 2!
+        </h3>
+        <p id="banner-subtitle" class="text-xs sm:text-sm font-bold text-yellow-100 mt-0.5">
+          Speed increases! Watch out for Chirp!
+        </p>
+        <div id="banner-action-wrap" class="hidden mt-2 pointer-events-auto">
+          <button type="button" id="banner-switch-btn" class="game-btn bg-yellow-300 text-slate-950 font-bold text-xs sm:text-sm px-4 py-1.5 rounded-xl border-2 border-white">
+            Play as New Duck Now!
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- START SCREEN OVERLAY -->
+    <div id="screen-start" class="absolute inset-0 bg-sky-950/60 flex items-center justify-center p-2 sm:p-5 z-20 overflow-y-auto" style="touch-action: pan-y;">
+      <div class="bg-white/95 rounded-2xl sm:rounded-3xl border-4 border-sky-400 shadow-2xl max-w-3xl w-full p-3 sm:p-6 text-center my-auto">
+        <div class="hidden sm:inline-flex items-center gap-2 bg-amber-100 border border-amber-300 text-amber-900 text-xs font-extrabold px-3 py-1 rounded-full mb-2">
+          <span>⚓ HARBOR • BISTRO • CLOUD • SURF RUSH</span>
+          <span>•</span>
+          <span>INDIVIDUALIZED RIVAL ENEMIES PER DUCK</span>
+        </div>
+
+        <h2 class="text-xl sm:text-4xl font-bold text-sky-950 tracking-tight mb-0.5 sm:mb-1">
+          Choose Your Duck &amp; Rush!
+        </h2>
+        <p class="text-[11px] sm:text-sm text-slate-600 font-semibold mb-2 sm:mb-3.5">
+          Unlock Chef (Lv.3), Wooly (Lv.10), Surfer (Lv.13), Sparkle (Lv.16), Hopper (Lv.19), and Quack (Lv.22). Dodge each duck's rival enemy &amp; themed obstacles!
+        </p>
+
+        <div id="start-hero-cards" class="grid grid-cols-2 lg:grid-cols-4 gap-1.5 sm:gap-2.5 mb-2.5 sm:mb-4 text-left">
+          <!-- Cards populated dynamically by JS -->
+        </div>
+
+        <div class="hidden sm:flex bg-sky-50 border-2 border-sky-200 rounded-2xl p-2.5 mb-4 flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs font-bold text-sky-900">
+          <span>⬆️ <b>Space / W / Tap</b>: Jump &amp; Flap</span>
+          <span>⬇️ <b>Down / S</b>: Duck &amp; Dive Earthquake</span>
+          <span>⚡ <b>E / Shift</b>: Duck Special</span>
+          <span>↻ <b>C</b>: Switch Duck</span>
+        </div>
+
+        <div class="flex items-center justify-center">
+          <button type="button" id="btn-start-game" class="game-btn w-full sm:w-auto bg-gradient-to-b from-lime-400 to-green-600 text-white text-base sm:text-xl font-bold px-8 py-2.5 sm:py-3 rounded-2xl border-2 border-lime-200 tracking-wide">
+            ▶ START RUSHING!
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAUSE OVERLAY -->
+    <div id="screen-pause" class="hidden absolute inset-0 bg-slate-950/65 flex items-center justify-center p-3 sm:p-4 z-20">
+      <div class="bg-white rounded-3xl border-4 border-amber-400 shadow-2xl max-w-lg w-full p-4 sm:p-6 text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-1">Game Paused</h2>
+        <p class="text-xs sm:text-sm text-slate-600 font-semibold mb-3 sm:mb-4">Switch your unlocked duck or resume your run!</p>
+
+        <div id="pause-hero-switcher" class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-4 sm:mb-5">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 justify-center">
+          <button type="button" id="btn-resume" class="game-btn bg-gradient-to-b from-lime-400 to-green-600 text-white font-bold px-6 py-2.5 rounded-2xl border-2 border-lime-200">
+            ▶ Resume
+          </button>
+          <button type="button" id="btn-restart-pause" class="game-btn bg-gradient-to-b from-sky-400 to-blue-600 text-white font-bold px-6 py-2.5 rounded-2xl border-2 border-sky-200">
+            ↻ Restart
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- GAME OVER OVERLAY -->
+    <div id="screen-gameover" class="hidden absolute inset-0 bg-slate-950/75 flex items-center justify-center p-3 sm:p-4 z-20">
+      <div class="bg-white rounded-3xl border-4 border-rose-400 shadow-2xl max-w-md w-full p-4 sm:p-6 text-center">
+        <div class="inline-block bg-rose-100 text-rose-700 font-extrabold text-xs px-3 py-1 rounded-full mb-1">
+          CAUGHT BY RIVAL ENEMY!
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mb-2.5 sm:mb-3">Feather Ruffled!</h2>
+
+        <div class="grid grid-cols-3 gap-2 bg-slate-100 rounded-2xl p-2.5 sm:p-3 mb-3 sm:mb-4 border border-slate-200">
+          <div>
+            <div class="text-[11px] font-bold text-slate-500 uppercase">Score</div>
+            <div id="go-score" class="font-display text-xl sm:text-2xl font-bold text-sky-700">0</div>
+          </div>
+          <div>
+            <div class="text-[11px] font-bold text-slate-500 uppercase">Best</div>
+            <div id="go-best" class="font-display text-xl sm:text-2xl font-bold text-amber-600">0</div>
+          </div>
+          <div>
+            <div class="text-[11px] font-bold text-slate-500 uppercase">Level</div>
+            <div id="go-level" class="font-display text-xl sm:text-2xl font-bold text-purple-700">1</div>
+          </div>
+        </div>
+
+        <p id="go-unlock-hint" class="text-xs font-bold text-purple-700 bg-purple-50 border border-purple-200 rounded-xl p-2 mb-3 sm:mb-4">
+          Keep leveling up to unlock Chef (Lv.3), Wooly (Lv.10), Surfer (Lv.13), Sparkle (Lv.16), Hopper (Lv.19), and Quack (Lv.22)!
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-2 justify-center">
+          <button type="button" id="btn-play-again" class="game-btn bg-gradient-to-b from-lime-400 to-green-600 text-white text-base sm:text-lg font-bold px-7 py-2.5 sm:py-3 rounded-2xl border-2 border-lime-200">
+            ↻ Play Again
+          </button>
+          <button type="button" id="btn-go-menu" class="game-btn bg-gradient-to-b from-amber-400 to-orange-500 text-white font-bold px-5 py-2.5 sm:py-3 rounded-2xl border-2 border-amber-200">
+            🦆 Ducks
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHARACTER SHOWCASE / ROSTER MODAL -->
+    <div id="modal-roster" class="hidden absolute inset-0 bg-slate-950/75 flex items-center justify-center p-2.5 sm:p-5 z-30">
+      <div class="bg-white rounded-3xl border-4 border-purple-400 shadow-2xl max-w-2xl w-full max-h-[92%] flex flex-col overflow-hidden">
+        <div class="p-3 sm:p-4 bg-gradient-to-r from-purple-600 to-indigo-600 text-white flex items-center justify-between">
+          <div>
+            <h2 class="text-lg sm:text-2xl font-bold leading-tight">Flock &amp; Foe Encyclopedia</h2>
+            <p class="text-xs text-purple-100 font-semibold">Meet Sailor, Chef, Wooly, Surfer, Sparkle, Hopper, Quack, and each duck's individualized rival!</p>
+          </div>
+          <button type="button" id="btn-close-roster" class="game-btn bg-white/20 hover:bg-white/30 text-white font-bold w-9 h-9 rounded-xl flex items-center justify-center">
+            ✕
+          </button>
+        </div>
+
+        <div id="roster-list" class="p-3 sm:p-4 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 bg-slate-50" style="touch-action: pan-y;">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="p-2.5 sm:p-3 bg-white border-t border-slate-200 flex items-center justify-between text-xs text-slate-600 font-bold">
+          <span>Progress is saved automatically.</span>
+          <button type="button" id="btn-close-roster-bottom" class="game-btn bg-purple-600 text-white px-4 py-1.5 rounded-xl">
+            Got It!
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Touch / Mobile Friendly Controls Bar Below Canvas -->
+  <footer class="w-full max-w-[980px] mt-2 sm:mt-3 flex items-center justify-between gap-2 px-1">
+    <div class="flex items-center gap-2 w-full sm:w-auto justify-center sm:justify-start">
+      <button type="button" id="touch-jump" class="game-btn flex-1 sm:flex-initial bg-gradient-to-b from-amber-400 to-orange-500 text-white font-bold text-sm sm:text-lg px-4 sm:px-5 py-3 rounded-2xl border-2 border-amber-200 flex items-center justify-center gap-1.5">
+        <span>⬆️</span>
+        <span>JUMP / FLY</span>
+      </button>
+      <button type="button" id="touch-duck" class="game-btn flex-1 sm:flex-initial bg-gradient-to-b from-sky-500 to-blue-700 text-white font-bold text-sm sm:text-lg px-4 sm:px-5 py-3 rounded-2xl border-2 border-sky-300 flex items-center justify-center gap-1.5">
+        <span>⬇️</span>
+        <span>DUCK / DIVE</span>
+      </button>
+      <button type="button" id="touch-special" class="game-btn flex-1 sm:flex-initial bg-gradient-to-b from-purple-500 to-fuchsia-700 text-white font-bold text-sm sm:text-lg px-4 sm:px-5 py-3 rounded-2xl border-2 border-purple-300 flex items-center justify-center gap-1">
+        <span>⚡</span>
+        <span>SPECIAL</span>
+      </button>
+    </div>
+
+    <div class="hidden xl:flex items-center gap-2 text-xs font-extrabold text-sky-950/80 bg-white/65 px-3 py-2 rounded-xl border border-white">
+      <span>⚓ Sailor (Lv.1)</span>
+      <span>•</span>
+      <span>🍳 Chef (Lv.3)</span>
+      <span>•</span>
+      <span>☁️ Wooly (Lv.10)</span>
+      <span>•</span>
+      <span>🏄 Surfer (Lv.13)</span>
+      <span>•</span>
+      <span>✨ Sparkle (Lv.16)</span>
+      <span>•</span>
+      <span>🐰 Hopper (Lv.19)</span>
+      <span>•</span>
+      <span>🎸 Quack (Lv.22)</span>
+    </div>
+  </footer>
+
+  <script>
+    /**
+     * RUSH FOR DUCKS
+     * 2D Arcade Endless-Runner starring Sailor, Chef, Wooly, and Surfer
+     */
+
+    (function setupIndependentPwa() {
+      const isFileProtocol = window.location.protocol === 'file:';
+      const manifestLink = document.getElementById('pwa-manifest-link');
+
+      if (isFileProtocol && manifestLink) {
+        try {
+          const fallbackManifest = {
+            name: 'Rush for Ducks',
+            short_name: 'Rush for Ducks',
+            description: 'Arcade endless-runner starring Sailor, Chef, Wooly, and Surfer!',
+            display: 'standalone',
+            background_color: '#1a103c',
+            theme_color: '#1a103c'
+          };
+          const blob = new Blob([JSON.stringify(fallbackManifest)], { type: 'application/json' });
+          manifestLink.href = URL.createObjectURL(blob);
+        } catch (err) {
+          // Ignore blob fallback errors
+        }
+      }
+
+      if (!isFileProtocol && 'serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {
+            // Ignore if sw.js is absent
+          });
+        });
+      }
+    })();
+
+    class SoundEngine {
+      constructor() {
+        this.ctx = null;
+        this.muted = false;
+      }
+
+      init() {
+        try {
+          if (!this.ctx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (AudioCtx) {
+              this.ctx = new AudioCtx();
+            }
+          }
+          if (this.ctx && this.ctx.state === 'suspended') {
+            this.ctx.resume().catch(() => {});
+          }
+        } catch (e) {
+          // Never block gameplay if audio context is restricted
+        }
+      }
+
+      toggleMute() {
+        this.muted = !this.muted;
+        return this.muted;
+      }
+
+      playTone(freq, endFreq, duration, type = 'sine', volume = 0.15, delay = 0) {
+        if (this.muted) return;
+        try {
+          this.init();
+          if (!this.ctx) return;
+
+          const now = this.ctx.currentTime + delay;
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, now);
+          if (endFreq !== null) {
+            osc.frequency.exponentialRampToValueAtTime(Math.max(20, endFreq), now + duration);
+          }
+
+          gain.gain.setValueAtTime(volume, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+
+          osc.connect(gain);
+          gain.connect(this.ctx.destination);
+
+          osc.start(now);
+          osc.stop(now + duration);
+        } catch (e) {
+          // Ignore audio errors on mobile
+        }
+      }
+
+      playJump(heroId, jumpNum) {
+        if (heroId === 'sailor') {
+          this.playTone(320 + jumpNum * 55, 580 + jumpNum * 75, 0.14, 'triangle', 0.16);
+        } else if (heroId === 'chef') {
+          this.playTone(290, 210, 0.08, 'sawtooth', 0.11);
+          this.playTone(340, 520, 0.14, 'triangle', 0.13, 0.05);
+        } else if (heroId === 'wooly') {
+          this.playTone(220 + jumpNum * 45, 410 + jumpNum * 55, 0.18, 'sine', 0.18);
+        } else if (heroId === 'surfer') {
+          this.playTone(460 + jumpNum * 80, 820 + jumpNum * 90, 0.14, 'triangle', 0.15);
+        }
+      }
+
+      playCollect(isFeather = false) {
+        if (isFeather) {
+          this.playTone(660, 990, 0.12, 'sine', 0.14);
+          this.playTone(990, 1320, 0.18, 'triangle', 0.14, 0.09);
+        } else {
+          this.playTone(580, 880, 0.1, 'sine', 0.12);
+        }
+      }
+
+      playWoolyBlast() {
+        this.playTone(340, 250, 0.22, 'sine', 0.22);
+        this.playTone(250, 180, 0.35, 'triangle', 0.22, 0.16);
+        this.playTone(620, 140, 0.32, 'sawtooth', 0.1, 0.05);
+      }
+
+      playSurferWave() {
+        this.playTone(540, 980, 0.14, 'sine', 0.16, 0);
+        this.playTone(780, 1280, 0.16, 'triangle', 0.15, 0.07);
+        this.playTone(1040, 520, 0.22, 'sine', 0.14, 0.15);
+      }
+
+      playHurt() {
+        this.playTone(260, 95, 0.28, 'sawtooth', 0.18);
+        this.playTone(180, 75, 0.25, 'square', 0.12, 0.06);
+      }
+
+      playStunEnemy() {
+        this.playTone(420, 780, 0.16, 'square', 0.14);
+      }
+
+      playLevelUp(isUnlock = false) {
+        const notes = isUnlock
+          ? [523.25, 659.25, 783.99, 1046.5, 1318.5]
+          : [440, 554.37, 659.25, 880];
+        notes.forEach((n, idx) => {
+          this.playTone(n, n * 1.03, 0.18, 'triangle', 0.16, idx * 0.085);
+        });
+      }
+    }
+
+    const sfx = new SoundEngine();
+
+    const HEROES = {
+      sailor: {
+        id: 'sailor',
+        name: 'Sailor',
+        title: 'Skipper Sailor Duck',
+        unlockLevel: 1,
+        maxHearts: 3,
+        maxJumps: 2,
+        speedMult: 1.0,
+        jumpForce: -690,
+        gravity: 1850,
+        theme: 'harbor',
+        themeLabel: 'Harbor Pier',
+        badgeColor: 'bg-teal-200 text-teal-950',
+        abilityName: 'Anchor Hop + Double Flap',
+        description: 'A crisp sailor duck in a white cap with an anchor emblem who dashes along the harbor pier with steady agility.',
+        svg: `
+          <svg viewBox="0 0 80 80" class="w-full h-full">
+            <path d="M32 62 L32 73 M23 76 L32 72 L41 76 Z M48 62 L48 73 M39 76 L48 72 L57 76 Z" fill="#EF670E" stroke="#592C0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="40" cy="46" rx="22" ry="20" fill="#FFD51C" stroke="#592C0C" stroke-width="3.4"/>
+            <path d="M25 22 L27 13 Q40 9 53 13 L55 22 Z" fill="#FFFFFF" stroke="#592C0C" stroke-width="2.6" stroke-linejoin="round"/>
+            <path d="M23 20 L57 20 L56 26 Q40 29 24 26 Z" fill="#FFFFFF" stroke="#592C0C" stroke-width="2.6" stroke-linejoin="round"/>
+            <circle cx="48" cy="23" r="2.2" fill="#1E6F78"/>
+            <ellipse cx="37" cy="33" rx="5.2" ry="6.5" fill="#FFFFFF" stroke="#592C0C" stroke-width="2.2"/>
+            <ellipse cx="48" cy="32" rx="4.8" ry="6" fill="#FFFFFF" stroke="#592C0C" stroke-width="2.2"/>
+            <circle cx="38" cy="33.5" r="2.3" fill="#4A230A"/>
+            <circle cx="49" cy="32.5" r="2.1" fill="#4A230A"/>
+            <path d="M40 38 Q56 36 57 41 Q56 46 40 45 Z" fill="#EF670E" stroke="#592C0C" stroke-width="2.4" stroke-linejoin="round"/>
+          </svg>`
+      },
+      chef: {
+        id: 'chef',
+        name: 'Chef',
+        title: 'Pastry Chef Duck',
+        unlockLevel: 3,
+        maxHearts: 3,
+        maxJumps: 2,
+        speedMult: 1.12,
+        jumpForce: -715,
+        gravity: 1750,
+        theme: 'bistro',
+        themeLabel: 'Sunny Bistro Terrace',
+        badgeColor: 'bg-pink-200 text-pink-950',
+        abilityName: 'Air Glide + Dive Ground Smash Earthquake',
+        description: 'A pink-aproned chef duck with a puffy toque hat! Hold Jump to glide, and press Dive mid-air to smash the ground and trigger an earthquake!',
+        svg: `
+          <svg viewBox="0 0 80 80" class="w-full h-full">
+            <path d="M22 68 L36 34 L41 37 L27 71 Z" fill="#38BDF8" stroke="#3B1E12" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M16 66 C15 73, 21 77, 27 75 L31 65 L20 61 Z" fill="#38BDF8" stroke="#3B1E12" stroke-width="2.4" stroke-linejoin="round"/>
+            <ellipse cx="42" cy="49" rx="21" ry="18" fill="#FACC15" stroke="#3B1E12" stroke-width="3"/>
+            <path d="M45 55 C45 48, 57 45, 62 52 C63 59, 55 66, 46 64 Z" fill="#7DD3FC" stroke="#3B1E12" stroke-width="2.2"/>
+            <path d="M25 22 C19 19 20 11 27 10 C29 4 38 3 43 7 C49 3 57 5 58 11 C64 13 63 21 56 23 Z" fill="#F9A8D4" stroke="#3B1E12" stroke-width="2.6" stroke-linejoin="round"/>
+            <rect x="28" y="20" width="26" height="6" rx="2.5" fill="#F472B6" stroke="#3B1E12" stroke-width="2.4"/>
+            <rect x="33" y="27" width="12" height="8" rx="2.5" fill="#27272A" stroke="#18181B" stroke-width="2"/>
+            <rect x="48" y="27" width="12" height="8" rx="2.5" fill="#27272A" stroke="#18181B" stroke-width="2"/>
+            <path d="M45 30 L48 30" stroke="#18181B" stroke-width="2.2"/>
+            <path d="M44 41 Q61 39 62 44 Q61 49 44 48 Z" fill="#F97316" stroke="#3B1E12" stroke-width="2.4" stroke-linejoin="round"/>
+          </svg>`
+      },
+      wooly: {
+        id: 'wooly',
+        name: 'Wooly',
+        title: 'Fluffy Cloud-Wool Duck',
+        unlockLevel: 10,
+        maxHearts: 4,
+        maxJumps: 3,
+        speedMult: 1.18,
+        jumpForce: -730,
+        gravity: 1680,
+        theme: 'cloud',
+        themeLabel: 'Skyward Cloud Meadow',
+        badgeColor: 'bg-amber-200 text-amber-950',
+        abilityName: 'Triple Flap + Sonic Wooly Blast',
+        description: 'A plush golden-wooly duck with bouncy curls, triple-flap lift, and a sonic puff blast that clears incoming hazards!',
+        svg: `
+          <svg viewBox="0 0 80 80" class="w-full h-full">
+            <path d="M32 63 L32 73 M23 76 L32 72 L41 76 Z M48 63 L48 73 M39 76 L48 72 L57 76 Z" fill="#F47216" stroke="#9E3404" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="24" cy="46" r="10" fill="#FFD23F" stroke="#C98B12" stroke-width="2.4"/>
+            <circle cx="56" cy="46" r="10" fill="#FFD23F" stroke="#C98B12" stroke-width="2.4"/>
+            <ellipse cx="40" cy="48" rx="23" ry="17.5" fill="#FFD23F" stroke="#C98B12" stroke-width="3"/>
+            <circle cx="29" cy="24" r="9" fill="#FFF078" stroke="#C98B12" stroke-width="2.4"/>
+            <circle cx="40" cy="20" r="10" fill="#FFF078" stroke="#C98B12" stroke-width="2.4"/>
+            <circle cx="51" cy="24" r="9" fill="#FFF078" stroke="#C98B12" stroke-width="2.4"/>
+            <ellipse cx="42" cy="33" rx="13" ry="11" fill="#F7D59C" stroke="#C98B12" stroke-width="2"/>
+            <ellipse cx="38" cy="31" rx="3.8" ry="4.8" fill="#1E0F04"/>
+            <ellipse cx="48" cy="30" rx="3.4" ry="4.4" fill="#1E0F04"/>
+            <circle cx="37" cy="29.5" r="1.4" fill="#FFFFFF"/>
+            <path d="M42 35 Q56 34 57 39 Q56 43 42 42 Z" fill="#F47216" stroke="#9E3404" stroke-width="2.2" stroke-linejoin="round"/>
+          </svg>`
+      },
+      surfer: {
+        id: 'surfer',
+        name: 'Surfer',
+        title: 'Sun-Shades Wave Duck',
+        unlockLevel: 13,
+        maxHearts: 4,
+        maxJumps: 3,
+        speedMult: 1.22,
+        jumpForce: -735,
+        gravity: 1660,
+        theme: 'surf',
+        themeLabel: 'Golden Reef Break',
+        badgeColor: 'bg-cyan-200 text-cyan-950',
+        abilityName: 'Tidal Wave Surge (Scares Shark!)',
+        description: 'A cool wave-riding duck rocking dark shades and a bright surfboard who unleashes a sparkling tidal surge that sends Chirp flying!',
+        svg: `
+          <svg viewBox="0 0 80 80" class="w-full h-full">
+            <rect x="14" y="64" width="52" height="7" rx="3.5" fill="#06B6D4" stroke="#0F172A" stroke-width="2.6"/>
+            <path d="M33 56 L32 64 M47 56 L48 64" stroke="#592C0C" stroke-width="3.2" stroke-linecap="round"/>
+            <ellipse cx="40" cy="41" rx="21" ry="19" fill="#FACC15" stroke="#592C0C" stroke-width="3.2"/>
+            <rect x="30" y="25" width="13" height="9" rx="2.5" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+            <rect x="46" y="25" width="13" height="9" rx="2.5" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+            <line x1="43" y1="28" x2="46" y2="28" stroke="#0F172A" stroke-width="2.5"/>
+            <line x1="33" y1="27" x2="36" y2="32" stroke="#38BDF8" stroke-width="1.6"/>
+            <line x1="49" y1="27" x2="52" y2="32" stroke="#38BDF8" stroke-width="1.6"/>
+      surfer: {
+        id: 'surfer',
+        name: 'Surfer',
+        title: 'Sun-Shades Wave Duck',
+        unlockLevel: 13,
+        maxHearts: 4,
+        maxJumps: 3,
+        speedMult: 1.22,
+        jumpForce: -735,
+        gravity: 1660,
+        theme: 'surf',
+        themeLabel: 'Golden Reef Break',
+        badgeColor: 'bg-cyan-200 text-cyan-950',
+        abilityName: 'Tidal Wave Surge (Scares Shark!)',
+        description: 'A cool wave-riding duck rocking dark shades and a bright surfboard who unleashes a sparkling tidal surge that sends Chirp flying!',
+        svg: `
+          <svg viewBox="0 0 80 80" class="w-full h-full">
+            <rect x="14" y="64" width="52" height="7" rx="3.5" fill="#06B6D4" stroke="#0F172A" stroke-width="2.6"/>
+            <path d="M33 56 L32 64 M47 56 L48 64" stroke="#592C0C" stroke-width="3.2" stroke-linecap="round"/>
+            <ellipse cx="40" cy="41" rx="21" ry="19" fill="#FACC15" stroke="#592C0C" stroke-width="3.2"/>
+            <rect x="30" y="25" width="13" height="9" rx="2.5" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+            <rect x="46" y="25" width="13" height="9" rx="2.5" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+            <line x1="43" y1="28" x2="46" y2="28" stroke="#0F172A" stroke-width="2.5"/>
+            <line x1="33" y1="27" x2="36" y2="32" stroke="#38BDF8" stroke-width="1.6"/>
+            <line x1="49" y1="27" x2="52" y2="32" stroke="#38BDF8" stroke-width="1.6"/>
+            <path d="M43 37 Q59 36 60 41 Q59 46 43 45 Z" fill="#F97316" stroke="#592C0C" stroke-width="2.4" stroke-linejoin="round"/>
+          </svg>`
+      },
+      sparkle: {
+        id: 'sparkle',
+        name: 'Sparkle',
+        title: 'Cosmic Space Duck',
+        unlockLevel: 16,
+        maxHearts: 4,
+        maxJumps: 3,
+        speedMult: 1.24,
+        jumpForce: -670,
+        gravity: 1320,
+        theme: 'space',
+        themeLabel: 'Starlight Space Orbit',
+        badgeColor: 'bg-indigo-200 text-indigo-950',
+        abilityName: 'Low-G Star Float + Meteor Spark Burst',
+        description: 'An astronaut-visored oval space duck cruising through deep starlight with low gravity and a sparkling star burst that vaporizes hazards!',
+        svg: `
+          <svg viewBox="0 0 80 80" class="w-full h-full">
+            <path d="M32 63 L32 73 M23 76 L32 72 L41 76 Z M48 63 L48 73 M39 76 L48 72 L57 76 Z" fill="#FB923C" stroke="#1E1B4B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="40" cy="46" rx="23.5" ry="17" fill="#E0E7FF" stroke="#1E1B4B" stroke-width="3.2"/>
+            <ellipse cx="42" cy="34" rx="15" ry="12" fill="#38BDF8" fill-opacity="0.35" stroke="#1E1B4B" stroke-width="2.6"/>
+            <ellipse cx="42" cy="35" rx="11" ry="8.5" fill="#FDE047" stroke="#1E1B4B" stroke-width="2.2"/>
+            <circle cx="38" cy="34" r="2.6" fill="#0F172A"/>
+            <circle cx="47" cy="34" r="2.4" fill="#0F172A"/>
+            <path d="M44 37 Q58 36 59 40.5 Q58 44.5 44 44 Z" fill="#FB923C" stroke="#1E1B4B" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M62 16 L64 21 L69 23 L64 25 L62 30 L60 25 L55 23 L60 21 Z" fill="#FDE047"/>
+          </svg>`
+      },
+      hopper: {
+        id: 'hopper',
+        name: 'Hopper',
+        title: 'Spring-Loaded Bunny-Ear Duck',
+        unlockLevel: 19,
+        maxHearts: 4,
+        maxJumps: 3,
+        speedMult: 1.27,
+        jumpForce: -810,
+        gravity: 1920,
+        theme: 'meadow',
+        themeLabel: 'Spring Clover Meadow',
+        badgeColor: 'bg-lime-200 text-lime-950',
+        abilityName: 'Super Spring Hop + Triple Bounce',
+        description: 'A bouncy oval duck wearing tall perked bunny ears who launches sky-high with springy hops and nimble mid-air bounds!',
+        svg: `
+          <svg viewBox="0 0 80 80" class="w-full h-full">
+            <path d="M32 63 L32 73 M23 76 L32 72 L41 76 Z M48 63 L48 73 M39 76 L48 72 L57 76 Z" fill="#F97316" stroke="#3F2E05" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="32" cy="17" rx="5.5" ry="13" transform="rotate(-10 32 17)" fill="#FEF08A" stroke="#3F2E05" stroke-width="2.6"/>
+            <ellipse cx="46" cy="17" rx="5.5" ry="13" transform="rotate(10 46 17)" fill="#FEF08A" stroke="#3F2E05" stroke-width="2.6"/>
+            <ellipse cx="32" cy="17.5" rx="2.4" ry="8" transform="rotate(-10 32 17.5)" fill="#F9A8D4"/>
+            <ellipse cx="46" cy="17.5" rx="2.4" ry="8" transform="rotate(10 46 17.5)" fill="#F9A8D4"/>
+            <ellipse cx="40" cy="46" rx="23.5" ry="17" fill="#FDE047" stroke="#3F2E05" stroke-width="3.2"/>
+            <circle cx="36" cy="36" r="3.4" fill="#1E1B4B"/>
+            <circle cx="46" cy="35" r="3.2" fill="#1E1B4B"/>
+            <circle cx="35" cy="34.8" r="1.3" fill="#FFFFFF"/>
+            <path d="M41 40 Q57 39 58 43.5 Q57 47.5 41 47 Z" fill="#F97316" stroke="#3F2E05" stroke-width="2.2" stroke-linejoin="round"/>
+          </svg>`
+      },
+      quack: {
+        id: 'quack',
+        name: 'Quack',
+        title: 'Rockstar Duck',
+        unlockLevel: 22,
+        maxHearts: 5,
+        maxJumps: 3,
+        speedMult: 1.3,
+        jumpForce: -755,
+        gravity: 1700,
+        theme: 'stage',
+        themeLabel: 'Neon Rock Arena',
+        badgeColor: 'bg-fuchsia-200 text-fuchsia-950',
+        abilityName: 'Power-Chord Sonic Quack Blast',
+        description: 'Quack is a rockstar duck with a spiky mohawk crest, cool star shades, and a blasting electric guitar who rocks the stage with a sonic quack wave!',
+        svg: `
+          <svg viewBox="0 0 80 80" class="w-full h-full">
+            <path d="M32 63 L32 73 M23 76 L32 72 L41 76 Z M48 63 L48 73 M39 76 L48 72 L57 76 Z" fill="#F97316" stroke="#18181B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <polygon points="30,22 25,9 36,19 41,7 45,19 54,11 49,23" fill="#EC4899" stroke="#18181B" stroke-width="2.4" stroke-linejoin="round"/>
+            <ellipse cx="40" cy="46" rx="23.5" ry="17" fill="#FACC15" stroke="#18181B" stroke-width="3.2"/>
+            <polygon points="34,26 36.5,31 42,31.5 37.8,35 39.2,40.5 34,37.5 28.8,40.5 30.2,35 26,31.5 31.5,31" fill="#A855F7" stroke="#18181B" stroke-width="1.8"/>
+            <polygon points="48,26 50.5,31 56,31.5 51.8,35 53.2,40.5 48,37.5 42.8,40.5 44.2,35 40,31.5 45.5,31" fill="#A855F7" stroke="#18181B" stroke-width="1.8"/>
+            <path d="M43 40 Q59 39 60 44 Q59 48 43 47 Z" fill="#F97316" stroke="#18181B" stroke-width="2.2" stroke-linejoin="round"/>
+            <ellipse cx="26" cy="50" rx="11" ry="6.5" transform="rotate(-24 26 50)" fill="#EF4444" stroke="#18181B" stroke-width="2.4"/>
+            <rect x="34" y="42" width="22" height="4" rx="2" transform="rotate(-24 34 42)" fill="#E4E4E7" stroke="#18181B" stroke-width="1.8"/>
+          </svg>`
+      }
+    };
+
+    const DUCK_RIVALS = {
+      sailor: {
+        name: 'Pirate',
+        title: 'Swashbuckling Sea Raider',
+        color: '#DC2626',
+        accent: '#FACC15',
+        description: 'A mischievous pirate raider who charges along the harbor with hat and eye-patch—fleeing when Sailor blasts waves!'
+      },
+      chef: {
+        name: 'Fire',
+        title: 'Blazing Stove Flame',
+        color: '#EF4444',
+        accent: '#FDE047',
+        description: 'A flickering kitchen flame spirit that dances and darts across the bistro—extinguished when Chef slams down with a Pan Earthquake!'
+      },
+      wooly: {
+        name: 'Wolf',
+        title: 'Howling Cloud Wolf',
+        color: '#475569',
+        accent: '#E2E8F0',
+        description: 'A nimble mountain wolf prowling the cloud meadow—blown away when Wooly unleashes a Sonic Wooly Blast!'
+      },
+      surfer: {
+        name: 'Shark',
+        title: 'Fin-Slashing Reef Shark',
+        color: '#0284C7',
+        accent: '#BAE6FD',
+        description: 'A sleek finned shark slicing through the surf break—sent zooming away when Surfer triggers a Tidal Wave Surge!'
+      },
+      sparkle: {
+        name: 'Meteor',
+        title: 'Blazing Space Meteor',
+        color: '#A855F7',
+        accent: '#FDE047',
+        description: 'A streaking cosmic meteor rocketing through deep space—shattered into stardust by Sparkle’s Cosmic Star Burst!'
+      },
+      hopper: {
+        name: 'Fox',
+        title: 'Pouncing Meadow Fox',
+        color: '#EA580C',
+        accent: '#FEF08A',
+        description: 'A quick-footed red fox bounding through the clover meadow—out-jumped by Hopper’s Super Spring Hop!'
+      },
+      quack: {
+        name: 'Rival Rocker',
+        title: 'Backstage Riff Rival',
+        color: '#EC4899',
+        accent: '#38BDF8',
+        description: 'A rival rockstar trying to steal the spotlight on stage—blown off-beat by Quack’s Power-Chord Sonic Quack Blast!'
+      }
+    };
+
+    function getCurrentRival() {
+      const heroId = state.selectedHeroId;
+      return DUCK_RIVALS[heroId] || DUCK_RIVALS.sailor;
+    }
+
+    const ENEMY_CHIRP = {
+      name: 'Chirp',
+      title: 'Swooping Robin Rival',
+      description: 'A feisty red-breasted robin who patrols high, mid, and low flight paths and dives as levels rise—or flees when Chef triggers an earthquake or Surfer unleashes a tidal wave!',
+      svg: `
+        <svg viewBox="0 0 80 80" class="w-full h-full">
+          <path d="M52 44 L72 36 L68 48 Z" fill="#78350F" stroke="#451A03" stroke-width="2.5" stroke-linejoin="round"/>
+          <ellipse cx="40" cy="43" rx="22" ry="17" fill="#92400E" stroke="#451A03" stroke-width="3"/>
+          <ellipse cx="31" cy="47" rx="12" ry="11" fill="#F97316"/>
+          <circle cx="27" cy="36" r="5" fill="#FFFFFF" stroke="#451A03" stroke-width="2.2"/>
+          <circle cx="26" cy="36" r="2.2" fill="#0F172A"/>
+          <polygon points="18,38 8,41 18,44" fill="#FBBF24" stroke="#451A03" stroke-width="2" stroke-linejoin="round"/>
+        </svg>`
+    };
+
+    const HERO_ORDER = ['sailor', 'chef', 'wooly', 'surfer', 'sparkle', 'hopper', 'quack'];
+
+    const STORAGE_KEYS = {
+      maxLevel: 'rushForDucks_maxLevel_v2',
+      bestScore: 'rushForDucks_bestScore_v2',
+      selectedHero: 'rushForDucks_selectedHero_v2'
+    };
+
+    function loadProgress() {
+      let maxLevel = 1;
+      let bestScore = 0;
+      let selectedHero = 'sailor';
+      try {
+        const savedLv = parseInt(localStorage.getItem(STORAGE_KEYS.maxLevel), 10);
+        if (!isNaN(savedLv) && savedLv >= 1) maxLevel = savedLv;
+
+        const savedBest = parseInt(localStorage.getItem(STORAGE_KEYS.bestScore), 10);
+        if (!isNaN(savedBest) && savedBest >= 0) bestScore = savedBest;
+
+        const savedHero = localStorage.getItem(STORAGE_KEYS.selectedHero);
+        if (savedHero && HEROES[savedHero] && maxLevel >= HEROES[savedHero].unlockLevel) {
+          selectedHero = savedHero;
+        }
+      } catch (e) {
+        // Fallback if storage is restricted
+      }
+      return { maxLevel, bestScore, selectedHero };
+    }
+
+    function saveProgress(maxLevel, bestScore, selectedHero) {
+      try {
+        localStorage.setItem(STORAGE_KEYS.maxLevel, String(maxLevel));
+        localStorage.setItem(STORAGE_KEYS.bestScore, String(bestScore));
+        localStorage.setItem(STORAGE_KEYS.selectedHero, selectedHero);
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    const progress = loadProgress();
+
+    const state = {
+      mode: 'start', // 'start' | 'playing' | 'paused' | 'gameover'
+      selectedHeroId: progress.selectedHero,
+      maxUnlockedLevel: progress.maxLevel,
+      bestScore: progress.bestScore,
+
+      level: 1,
+      xp: 0,
+      xpToNext: 100,
+      score: 0,
+      hearts: 3,
+      maxHearts: 3,
+
+      player: {
+        x: 150,
+        y: 0,
+        vy: 0,
+        width: 54,
+        height: 58,
+        jumpsUsed: 0,
+        isDucking: false,
+        isGliding: false,
+        isDiveSmashing: false,
+        invulnTimer: 0,
+        runCycle: 0,
+        squashX: 1,
+        squashY: 1
+      },
+
+      specialCharge: 100,
+      earthquakeTimer: 0,
+      earthquakeMagnitude: 0,
+      waveSurgeTimer: 0,
+      screenShake: 0,
+
+      worldScroll: 0,
+      baseSpeed: 310,
+      obstacles: [],
+      collectibles: [],
+      particles: [],
+      floatingTexts: [],
+      spawnTimer: 0.9,
+      collectibleTimer: 0.7,
+
+      keys: {
+        jumpHeld: false,
+        duckHeld: false
+      },
+
+      bannerQueue: [],
+      activeBanner: null,
+      bannerTimer: 0,
+      pendingUnlockHeroId: null,
+
+      lastTime: 0,
+      width: 960,
+      height: 540,
+      groundY: 445
+    };
+
+    const canvas = document.getElementById('gameCanvas');
+    const ctx = canvas.getContext('2d');
+    const gameFrame = document.getElementById('game-frame');
+
+    function resizeCanvas() {
+      const rect = gameFrame.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      state.width = Math.max(320, rect.width);
+      state.height = Math.max(280, rect.height);
+      canvas.width = Math.round(state.width * dpr);
+      canvas.height = Math.round(state.height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      state.groundY = Math.round(state.height * 0.81);
+      state.player.x = Math.round(Math.min(170, Math.max(68, state.width * 0.17)));
+
+      if (state.mode === 'start') {
+        state.player.y = state.groundY - state.player.height;
+      } else if (state.player.y > state.groundY - state.player.height) {
+        state.player.y = state.groundY - state.player.height;
+      }
+    }
+
+    window.addEventListener('resize', resizeCanvas);
+
+    function getCurrentHero() {
+      return HEROES[state.selectedHeroId] || HEROES.sailor;
+    }
+
+    function isHeroUnlocked(heroId) {
+      return state.maxUnlockedLevel >= HEROES[heroId].unlockLevel;
+    }
+
+    function getXpRequirementForLevel(lv) {
+      return Math.round(100 + (lv - 1) * 35);
+    }
+
+    function getCurrentSpeed() {
+      const hero = getCurrentHero();
+      const levelBoost = 1 + (state.level - 1) * 0.065;
+      return state.baseSpeed * hero.speedMult * levelBoost;
+    }
+
+    function selectHero(heroId) {
+      if (!isHeroUnlocked(heroId)) return false;
+      state.selectedHeroId = heroId;
+      const hero = getCurrentHero();
+      state.maxHearts = hero.maxHearts;
+      if (state.hearts > state.maxHearts) {
+        state.hearts = state.maxHearts;
+      }
+      if (state.mode === 'start') {
+        state.hearts = hero.maxHearts;
+        state.player.y = state.groundY - state.player.height;
+      }
+      saveProgress(state.maxUnlockedLevel, state.bestScore, state.selectedHeroId);
+      syncAllUI();
+      spawnBurst(state.player.x + 25, state.player.y + 25, '#FACC15', 14);
+      return true;
+    }
+
+    function cycleUnlockedHero() {
+      const unlocked = HERO_ORDER.filter(id => isHeroUnlocked(id));
+      if (unlocked.length <= 1) return;
+      const idx = unlocked.indexOf(state.selectedHeroId);
+      const nextId = unlocked[(idx + 1) % unlocked.length];
+      selectHero(nextId);
+      addFloatingText(state.player.x, state.player.y - 16, `Switched to ${HEROES[nextId].name}!`, '#FDE047');
+    }
+
+    function queueBanner(bannerObj) {
+      state.bannerQueue.push(bannerObj);
+      if (!state.activeBanner) {
+        showNextBanner();
+      }
+    }
+
+    function showNextBanner() {
+      if (state.bannerQueue.length === 0) {
+        state.activeBanner = null;
+        document.getElementById('banner-toast').classList.add('hidden');
+        return;
+      }
+      const next = state.bannerQueue.shift();
+      state.activeBanner = next;
+      state.bannerTimer = next.duration || 3.2;
+
+      const toast = document.getElementById('banner-toast');
+      const card = document.getElementById('banner-card');
+      document.getElementById('banner-badge').textContent = next.badge;
+      document.getElementById('banner-title').textContent = next.title;
+      document.getElementById('banner-subtitle').textContent = next.subtitle;
+
+      if (next.unlockHeroId) {
+        state.pendingUnlockHeroId = next.unlockHeroId;
+        document.getElementById('banner-action-wrap').classList.remove('hidden');
+        document.getElementById('banner-switch-btn').textContent = `Switch to ${HEROES[next.unlockHeroId].name} Now!`;
+        card.className = 'bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 text-white p-3 sm:p-4 rounded-2xl border-4 border-white shadow-2xl text-center';
+      } else {
+        state.pendingUnlockHeroId = null;
+        document.getElementById('banner-action-wrap').classList.add('hidden');
+        card.className = 'bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white p-3 sm:p-4 rounded-2xl border-4 border-yellow-300 shadow-2xl text-center';
+      }
+
+      toast.classList.remove('hidden');
+    }
+
+    function updateBanners(dt) {
+      if (!state.activeBanner) return;
+      state.bannerTimer -= dt;
+      if (state.bannerTimer <= 0) {
+        showNextBanner();
+      }
+    }
+
+    function gainXp(amount) {
+      if (state.mode !== 'playing') return;
+      state.xp += amount;
+      while (state.xp >= state.xpToNext) {
+        state.xp -= state.xpToNext;
+        state.level += 1;
+        state.xpToNext = getXpRequirementForLevel(state.level);
+
+        if (state.level > state.maxUnlockedLevel) {
+          state.maxUnlockedLevel = state.level;
+        }
+
+        if (state.hearts < state.maxHearts) {
+          state.hearts += 1;
+        }
+
+        const newlyUnlockedHero = HERO_ORDER.find(id => HEROES[id].unlockLevel === state.level);
+        saveProgress(state.maxUnlockedLevel, state.bestScore, state.selectedHeroId);
+
+        if (newlyUnlockedHero) {
+          const h = HEROES[newlyUnlockedHero];
+          sfx.playLevelUp(true);
+          queueBanner({
+            badge: `NEW DUCK UNLOCKED! • LV.${state.level}`,
+            title: `${h.name} Joined the Rush!`,
+            subtitle: `${h.abilityName} • ${h.themeLabel}`,
+            unlockHeroId: newlyUnlockedHero,
+            duration: 4.4
+          });
+        } else {
+          sfx.playLevelUp(false);
+          queueBanner({
+            badge: `LEVEL UP! • LV.${state.level}`,
+            title: `Reached Level ${state.level}!`,
+            subtitle: 'Faster pace & trickier flock hazards ahead!',
+            duration: 2.6
+          });
+        }
+
+        spawnBurst(state.player.x + 26, state.player.y + 26, '#FDE047', 24);
+      }
+    }
+
+    function startNewGame() {
+      sfx.init();
+      const hero = getCurrentHero();
+      state.mode = 'playing';
+      state.level = 1;
+      state.xp = 0;
+      state.xpToNext = getXpRequirementForLevel(1);
+      state.score = 0;
+      state.maxHearts = hero.maxHearts;
+      state.hearts = hero.maxHearts;
+
+      state.player.y = state.groundY - state.player.height;
+      state.player.vy = 0;
+      state.player.jumpsUsed = 0;
+      state.player.isDucking = false;
+      state.player.isGliding = false;
+      state.player.isDiveSmashing = false;
+      state.player.invulnTimer = 1.0;
+      state.player.squashX = 1.15;
+      state.player.squashY = 0.85;
+
+      state.specialCharge = 100;
+      state.earthquakeTimer = 0;
+      state.waveSurgeTimer = 0;
+      state.screenShake = 0;
+
+      state.obstacles = [];
+      state.collectibles = [];
+      state.particles = [];
+      state.floatingTexts = [];
+      state.spawnTimer = 0.85;
+      state.collectibleTimer = 0.55;
+      state.bannerQueue = [];
+      state.activeBanner = null;
+      document.getElementById('banner-toast').classList.add('hidden');
+
+      setOverlay('none');
+      syncAllUI();
+    }
+
+    function triggerGameOver() {
+      state.mode = 'gameover';
+      state.player.isDiveSmashing = false;
+      state.player.isGliding = false;
+      if (state.score > state.bestScore) {
+        state.bestScore = Math.floor(state.score);
+      }
+      saveProgress(state.maxUnlockedLevel, state.bestScore, state.selectedHeroId);
+
+      document.getElementById('go-score').textContent = Math.floor(state.score);
+      document.getElementById('go-best').textContent = Math.floor(state.bestScore);
+      document.getElementById('go-level').textContent = state.level;
+
+      const nextLocked = HERO_ORDER.find(id => !isHeroUnlocked(id));
+      const hintEl = document.getElementById('go-unlock-hint');
+      if (nextLocked) {
+        const nh = HEROES[nextLocked];
+        hintEl.textContent = `Next Duck: ${nh.name} unlocks at Level ${nh.unlockLevel} (${nh.abilityName})!`;
+      } else {
+        hintEl.textContent = 'All 7 ducks unlocked! Keep pushing your high score!';
+      }
+
+      setOverlay('gameover');
+      syncAllUI();
+    }
+
+    function togglePause() {
+      if (state.mode === 'playing') {
+        state.mode = 'paused';
+        renderPauseSwitcher();
+        setOverlay('pause');
+      } else if (state.mode === 'paused') {
+        state.mode = 'playing';
+        state.lastTime = performance.now();
+        setOverlay('none');
+      }
+    }
+
+    function setOverlay(which) {
+      document.getElementById('screen-start').classList.toggle('hidden', which !== 'start');
+      document.getElementById('screen-pause').classList.toggle('hidden', which !== 'pause');
+      document.getElementById('screen-gameover').classList.toggle('hidden', which !== 'gameover');
+      document.getElementById('hud-overlay').classList.toggle('hidden', which === 'start');
+    }
+
+    function performJump() {
+      if (state.mode !== 'playing') return;
+      const hero = getCurrentHero();
+      const p = state.player;
+      const onGround = p.y >= state.groundY - p.height - 1;
+
+      if (onGround || p.jumpsUsed < hero.maxJumps) {
+        p.jumpsUsed += 1;
+        p.vy = hero.jumpForce;
+        p.isDucking = false;
+        p.isDiveSmashing = false;
+        p.squashX = 0.82;
+        p.squashY = 1.22;
+        sfx.playJump(hero.id, p.jumpsUsed);
+        spawnBurst(p.x + p.width * 0.4, state.groundY - 4, '#FFFFFF', p.jumpsUsed === 1 ? 8 : 13);
+        if (p.jumpsUsed > 1) {
+          addFloatingText(p.x, p.y - 10, p.jumpsUsed === 3 ? 'TRIPLE FLAP!' : 'DOUBLE FLAP!', '#FDE047');
+        }
+      }
+    }
+
+    function performDuckOrDive(active) {
+      state.keys.duckHeld = active;
+      if (state.mode !== 'playing') return;
+      const p = state.player;
+      const onGround = p.y >= state.groundY - p.height - 1;
+
+      if (active) {
+        if (!onGround && !p.isDiveSmashing) {
+          p.isDiveSmashing = true;
+          p.isGliding = false;
+          p.vy = Math.max(p.vy + 520, 760);
+          p.squashX = 0.78;
+          p.squashY = 1.25;
+        } else {
+          p.isDucking = true;
+        }
+      } else {
+        p.isDucking = false;
+      }
+    }
+
+    function triggerHeroSpecial() {
+      if (state.mode !== 'playing') return;
+      const hero = getCurrentHero();
+      const p = state.player;
+
+      if (hero.id === 'wooly') {
+        if (state.specialCharge < 100) {
+          addFloatingText(p.x, p.y - 14, `Blast ${Math.floor(state.specialCharge)}%`, '#E9D5FF');
+          return;
+        }
+        state.specialCharge = 0;
+        state.screenShake = 14;
+        sfx.playWoolyBlast();
+        addFloatingText(p.x + 20, p.y - 24, '☁️ WOOLY GUST BLAST!', '#FDE047');
+
+        let cleared = 0;
+        state.obstacles = state.obstacles.filter(obs => {
+          if (obs.x > p.x - 40 && obs.x < state.width + 120) {
+            spawnBurst(obs.x + obs.width / 2, obs.y + obs.height / 2, '#FDE047', 16);
+            cleared++;
+            return false;
+          }
+          return true;
+        });
+        state.score += cleared * 35;
+        gainXp(cleared * 15);
+      } else if (hero.id === 'surfer') {
+        if (state.specialCharge < 100) {
+          addFloatingText(p.x, p.y - 14, `Wave ${Math.floor(state.specialCharge)}%`, '#FECDD3');
+          return;
+        }
+        state.specialCharge = 0;
+        state.waveSurgeTimer = 2.6;
+        state.screenShake = 10;
+        sfx.playSurferWave();
+        addFloatingText(p.x + 20, p.y - 26, '🏄 TIDAL SURGE! SHARK FLEES!', '#38BDF8');
+
+        state.obstacles.forEach(obs => {
+          if (obs.type === 'rival') {
+          if (obs.fleeing) {
+            obs.x += obs.vx * dt;
+            obs.y += obs.vy * dt;
+            obs.vy += 650 * dt;
+          } else {
+            obs.x += obs.vx * dt;
+            const rKind = obs.rivalKind || state.selectedHeroId;
+            if (rKind === 'sparkle') {
+              obs.x -= speed * 0.25 * dt;
+              obs.y = obs.baseY + Math.sin(obs.phase * 1.3) * 18;
+            } else if (rKind === 'chef') {
+              obs.y = obs.baseY + Math.sin(obs.phase * 1.8) * 14;
+            } else if (rKind === 'hopper') {
+              obs.y = Math.min(state.groundY - obs.height, obs.baseY - Math.abs(Math.sin(obs.phase * 1.2)) * 22);
+            } else {
+              obs.y = Math.min(state.groundY - obs.height, obs.baseY + Math.sin(obs.phase) * 6);
+            }
+          }
+        } } else {
+          obs.x += obs.vx * dt;
+        }
+
+        if (!obs.passed && obs.x + obs.width < p.x) {
+          obs.passed = true;
+          state.score += 10;
+          gainXp(6);
+        }
+
+        if (!obs.fleeing && rectsOverlap(playerBox, obs, 7)) {
+          if (p.isDiveSmashing && obs.type !== 'rival') {
+            obs.crumbled = true;
+            spawnBurst(obs.x + obs.width / 2, obs.y + obs.height / 2, '#FDE047', 14);
+            addFloatingText(obs.x, obs.y - 10, 'SMASH +25', '#FDE047');
+            state.score += 25;
+            sfx.playStunEnemy();
+          } else {
+            handlePlayerHit(obs.type === 'rival' ? getCurrentRival().name : 'Obstacle');
+          }
+        }
+
+        if (obs.crumbled || obs.x < -120 || obs.x > state.width + 260 || obs.y < -160) {
+          state.obstacles.splice(i, 1);
+        }
+      }
+
+      for (let i = state.collectibles.length - 1; i >= 0; i--) {
+        const item = state.collectibles[i];
+        item.x -= speed * dt;
+        item.bobPhase += dt * 5;
+        const drawY = item.y + Math.sin(item.bobPhase) * 6;
+
+        const itemBox = {
+          x: item.x - item.radius,
+          y: drawY - item.radius,
+          width: item.radius * 2,
+          height: item.radius * 2
+        };
+
+        if (rectsOverlap(playerBox, itemBox, 2)) {
+          if (item.isFeather) {
+            state.score += 30;
+            gainXp(24);
+            state.specialCharge = Math.min(100, state.specialCharge + 25);
+            sfx.playCollect(true);
+            spawnBurst(item.x, drawY, '#FDE047', 14);
+            addFloatingText(item.x, drawY - 12, 'GOLDEN FEATHER +30', '#FDE047');
+          } else {
+            state.score += 15;
+            gainXp(12);
+            state.specialCharge = Math.min(100, state.specialCharge + 10);
+            sfx.playCollect(false);
+            spawnBurst(item.x, drawY, '#38BDF8', 8);
+            addFloatingText(item.x, drawY - 10, '+15', '#E0F2FE');
+          }
+          state.collectibles.splice(i, 1);
+          continue;
+        }
+
+        if (item.x < -60) {
+          state.collectibles.splice(i, 1);
+        }
+      }
+
+      for (let i = state.particles.length - 1; i >= 0; i--) {
+        const pt = state.particles[i];
+        pt.life -= dt;
+        pt.x += pt.vx * dt;
+        pt.y += pt.vy * dt;
+        pt.vy += 460 * dt;
+        pt.alpha = Math.max(0, pt.life / 0.6);
+        if (pt.life <= 0) {
+          state.particles.splice(i, 1);
+        }
+      }
+
+      for (let i = state.floatingTexts.length - 1; i >= 0; i--) {
+        const ft = state.floatingTexts[i];
+        ft.life -= dt;
+        ft.y += ft.vy * dt;
+        ft.alpha = Math.max(0, ft.life / 0.95);
+        if (ft.life <= 0) {
+          state.floatingTexts.splice(i, 1);
+        }
+      }
+
+      updateBanners(dt);
+      syncAllUI();
+    }
+
+    function drawBackground() {
+      const w = state.width;
+      const h = state.height;
+      const gy = state.groundY;
+      const theme = getCurrentHero().theme;
+
+      const skyGrad = ctx.createLinearGradient(0, 0, 0, gy);
+      if (theme === 'harbor') {
+        skyGrad.addColorStop(0, '#0284c7');
+        skyGrad.addColorStop(0.55, '#7dd3fc');
+        skyGrad.addColorStop(1, '#e0f2fe');
+      } else if (theme === 'bistro') {
+        skyGrad.addColorStop(0, '#f59e0b');
+        skyGrad.addColorStop(0.55, '#fde68a');
+        skyGrad.addColorStop(1, '#fef9c3');
+      } else if (theme === 'cloud') {
+        skyGrad.addColorStop(0, '#4f46e5');
+        skyGrad.addColorStop(0.55, '#a5b4fc');
+        skyGrad.addColorStop(1, '#eef2ff');
+      } else if (theme === 'space') {
+        skyGrad.addColorStop(0, '#090d26');
+        skyGrad.addColorStop(0.55, '#1e1b4b');
+        skyGrad.addColorStop(1, '#312e81');
+      } else if (theme === 'meadow') {
+        skyGrad.addColorStop(0, '#38bdf8');
+        skyGrad.addColorStop(0.55, '#bbf7d0');
+        skyGrad.addColorStop(1, '#fef9c3');
+      } else if (theme === 'stage') {
+        skyGrad.addColorStop(0, '#18181b');
+        skyGrad.addColorStop(0.55, '#581c87');
+        skyGrad.addColorStop(1, '#be185d');
+      } else {
+        skyGrad.addColorStop(0, '#0ea5e9');
+        skyGrad.addColorStop(0.55, '#67e8f9');
+        skyGrad.addColorStop(1, '#fef08a');
+      }
+      ctx.fillStyle = skyGrad;
+      ctx.fillRect(0, 0, w, h);
+
+      if (theme === 'space') {
+        ctx.save();
+        for (let s = 0; s < 26; s++) {
+          const sx = ((s * 97 - state.worldScroll * 0.12) % (w + 40) + (w + 40)) % (w + 40) - 20;
+          const sy = ((s * 53) % Math.max(80, gy - 40)) + 16;
+          const blink = 0.45 + 0.55 * Math.sin(performance.now() * 0.004 + s);
+          ctx.fillStyle = `rgba(255, 255, 255, ${blink.toFixed(2)})`;
+          ctx.beginPath();
+          ctx.arc(sx, sy, (s % 3 === 0) ? 2.6 : 1.5, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        // Saturn / Planet
+        ctx.fillStyle = '#c084fc';
+        ctx.beginPath();
+        ctx.arc(w * 0.82, h * 0.2, Math.min(w, h) * 0.065, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(253, 224, 71, 0.75)';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.ellipse(w * 0.82, h * 0.2, Math.min(w, h) * 0.115, Math.min(w, h) * 0.025, -0.25, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+      } else {
+        // Sun / Moon orb
+        ctx.save();
+        ctx.fillStyle = theme === 'cloud' ? 'rgba(254, 249, 195, 0.85)' : 'rgba(254, 240, 138, 0.92)';
+        ctx.beginPath();
+        ctx.arc(w * 0.82, h * 0.2, Math.min(w, h) * 0.075, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      // Parallax clouds
+      const cloudScroll = (state.worldScroll * 0.18) % (w + 240);
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.72)';
+      for (let i = -1; i < 4; i++) {
+        const cx = i * 260 - cloudScroll;
+        const cy = h * 0.18 + (i % 2) * 34;
+        ctx.beginPath();
+        ctx.arc(cx, cy, 24, 0, Math.PI * 2);
+        ctx.arc(cx + 22, cy - 8, 28, 0, Math.PI * 2);
+        ctx.arc(cx + 46, cy, 22, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Theme-specific distant scenery
+      const hillScroll = (state.worldScroll * 0.35) % 220;
+      if (theme === 'harbor') {
+        ctx.fillStyle = '#0369a1';
+        for (let x = -hillScroll; x < w + 220; x += 220) {
+          ctx.beginPath();
+          ctx.moveTo(x, gy);
+          ctx.quadraticCurveTo(x + 55, gy - 58, x + 110, gy);
+          ctx.quadraticCurveTo(x + 165, gy - 42, x + 220, gy);
+          ctx.fill();
+        }
+      } else if (theme === 'bistro') {
+        ctx.fillStyle = '#f97316';
+        for (let x = -hillScroll; x < w + 220; x += 220) {
+          ctx.beginPath();
+          ctx.moveTo(x, gy);
+          ctx.lineTo(x + 55, gy - 54);
+          ctx.lineTo(x + 110, gy);
+          ctx.fill();
+        }
+      } else if (theme === 'cloud') {
+        ctx.fillStyle = 'rgba(224, 231, 255, 0.85)';
+        for (let x = -hillScroll; x < w + 220; x += 220) {
+          ctx.beginPath();
+          ctx.arc(x + 40, gy - 12, 32, 0, Math.PI * 2);
+          ctx.arc(x + 85, gy - 22, 38, 0, Math.PI * 2);
+          ctx.arc(x + 135, gy - 10, 30, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      } else {
+        ctx.fillStyle = '#06b6d4';
+        for (let x = -hillScroll; x < w + 220; x += 220) {
+          ctx.beginPath();
+          ctx.moveTo(x, gy);
+          ctx.quadraticCurveTo(x + 60, gy - 46, x + 120, gy - 14);
+          ctx.quadraticCurveTo(x + 170, gy - 38, x + 220, gy);
+          ctx.fill();
+        }
+      }
+
+      // Ground deck / path
+      const groundGrad = ctx.createLinearGradient(0, gy, 0, h);
+      if (theme === 'harbor') {
+        groundGrad.addColorStop(0, '#b45309');
+        groundGrad.addColorStop(1, '#78350f');
+      } else if (theme === 'bistro') {
+        groundGrad.addColorStop(0, '#16a34a');
+        groundGrad.addColorStop(1, '#14532d');
+      } else if (theme === 'cloud') {
+        groundGrad.addColorStop(0, '#e2e8f0');
+        groundGrad.addColorStop(1, '#94a3b8');
+      } else if (theme === 'space') {
+        groundGrad.addColorStop(0, '#4338ca');
+        groundGrad.addColorStop(1, '#1e1b4b');
+      } else if (theme === 'meadow') {
+        groundGrad.addColorStop(0, '#4ade80');
+        groundGrad.addColorStop(1, '#15803d');
+      } else if (theme === 'stage') {
+        groundGrad.addColorStop(0, '#3f3f46');
+        groundGrad.addColorStop(1, '#18181b');
+      } else {
+        groundGrad.addColorStop(0, '#fbbf24');
+        groundGrad.addColorStop(1, '#d97706');
+      }
+      ctx.fillStyle = groundGrad;
+      ctx.fillRect(0, gy, w, h - gy);
+
+      // Top rim stripe
+      ctx.fillStyle = theme === 'harbor' ? '#fde68a' : theme === 'surf' ? '#fef08a' : '#4ade80';
+      ctx.fillRect(0, gy, w, 10);
+
+      // Scrolling plank / tile markers
+      const step = 48;
+      const offset = state.worldScroll % step;
+      ctx.strokeStyle = 'rgba(15, 23, 42, 0.22)';
+      ctx.lineWidth = 2;
+      for (let x = -offset; x < w + step; x += step) {
+        ctx.beginPath();
+        ctx.moveTo(x, gy + 10);
+        ctx.lineTo(x - 14, h);
+        ctx.stroke();
+      }
+
+      if (state.earthquakeTimer > 0) {
+        ctx.save();
+        ctx.strokeStyle = 'rgba(250, 204, 21, 0.85)';
+        ctx.lineWidth = 4;
+        for (let i = 0; i < 5; i++) {
+          const rx = ((state.worldScroll * 1.4 + i * 190) % (w + 100)) - 50;
+          ctx.beginPath();
+          ctx.moveTo(rx, gy + 4);
+          ctx.lineTo(rx + 26, gy + 16);
+          ctx.lineTo(rx + 12, gy + 28);
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+    }
+
+    function drawWebbedFoot(ctx, x, y, swingAngle, fillColor, strokeColor) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(swingAngle);
+      ctx.strokeStyle = strokeColor;
+      ctx.fillStyle = fillColor;
+      ctx.lineWidth = 3;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+
+      // Ankle / leg stem
+      ctx.beginPath();
+      ctx.moveTo(0, -11);
+      ctx.lineTo(0, 1);
+      ctx.stroke();
+
+      // Webbed 3-toed duck foot
+      ctx.beginPath();
+      ctx.moveTo(0, 1);
+      ctx.lineTo(-10, 8);
+      ctx.quadraticCurveTo(-5, 6, 0, 9);
+      ctx.quadraticCurveTo(5, 6, 10, 8);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.restore();
+    }
+
+    function drawSailorDuck(ctx, p) {
+      const legSwing = Math.sin(p.runCycle) * 0.45;
+      drawWebbedFoot(ctx, -8, 28, legSwing, '#EF670E', '#592C0C');
+      drawWebbedFoot(ctx, 8, 28, -legSwing, '#EF670E', '#592C0C');
+
+      ctx.fillStyle = '#FFD51C';
+      ctx.strokeStyle = '#592C0C';
+      ctx.lineWidth = 3.4;
+      ctx.beginPath();
+      ctx.ellipse(0, 3.5, 24, 17, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Sailor hat
+      ctx.fillStyle = '#FFFFFF';
+      ctx.strokeStyle = '#592C0C';
+      ctx.lineWidth = 2.6;
+      ctx.beginPath();
+      ctx.moveTo(-14, -14);
+      ctx.lineTo(-12, -23);
+      ctx.quadraticCurveTo(0, -27, 12, -23);
+      ctx.lineTo(14, -14);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillRect(-16, -15, 32, 6);
+      ctx.strokeRect(-16, -15, 32, 6);
+
+      // Eyes
+      ctx.fillStyle = '#FFFFFF';
+      ctx.beginPath();
+      ctx.ellipse(3, -5, 5.2, 6.2, 0, 0, Math.PI * 2);
+      ctx.ellipse(13, -6, 4.8, 5.8, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = '#4A230A';
+      ctx.beginPath();
+      ctx.arc(4.5, -4.5, 2.2, 0, Math.PI * 2);
+      ctx.arc(14, -5.5, 2, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Beak
+      ctx.fillStyle = '#EF670E';
+      ctx.beginPath();
+      ctx.moveTo(4, 2);
+      ctx.quadraticCurveTo(21, 0, 22, 5.5);
+      ctx.quadraticCurveTo(21, 10, 4, 9);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    }
+
+    function drawChefDuck(ctx, p) {
+      if (p.isGliding) {
+        ctx.save();
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.75)';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.arc(0, 4, 28, Math.PI * 0.15, Math.PI * 0.85);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      const legSwing = Math.sin(p.runCycle) * 0.42;
+      drawWebbedFoot(ctx, -7, 28, legSwing, '#EF6C12', '#4A2C12');
+      drawWebbedFoot(ctx, 7, 28, -legSwing, '#EF6C12', '#4A2C12');
+
+      // Blue paddle held behind
+      ctx.fillStyle = '#38BDF8';
+      ctx.strokeStyle = '#3B1E12';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(-18, 24);
+      ctx.lineTo(-4, -4);
+      ctx.lineTo(1, -1);
+      ctx.lineTo(-13, 27);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // Body
+      ctx.fillStyle = '#FFD23F';
+      ctx.strokeStyle = '#3B1E12';
+      ctx.lineWidth = 3.2;
+      ctx.beginPath();
+      ctx.ellipse(0, 4.5, 24, 16.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Puffy pink chef toque
+      ctx.fillStyle = '#F9A8D4';
+      ctx.strokeStyle = '#3B1E12';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.arc(-8, -20, 6.5, 0, Math.PI * 2);
+      ctx.arc(0, -24, 8, 0, Math.PI * 2);
+      ctx.arc(8, -20, 6.5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillRect(-12, -19, 24, 5.5);
+      ctx.strokeRect(-12, -19, 24, 5.5);
+
+      // Sunglasses
+      ctx.fillStyle = '#27272A';
+      ctx.beginPath();
+      ctx.roundRect(1, -12, 10, 7.5, 2);
+      ctx.roundRect(13, -12, 10, 7.5, 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Beak
+      ctx.fillStyle = '#EF6C12';
+      ctx.beginPath();
+      ctx.moveTo(5, -1);
+      ctx.quadraticCurveTo(21, -2, 22, 3.5);
+      ctx.quadraticCurveTo(21, 8, 5, 7);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    }
+
+    function drawWoolyDuck(ctx, p) {
+      const legSwing = Math.sin(p.runCycle) * 0.42;
+      drawWebbedFoot(ctx, -7, 28, legSwing, '#F47216', '#9E3404');
+      drawWebbedFoot(ctx, 7, 28, -legSwing, '#F47216', '#9E3404');
+
+      // Woolly puffs hugging oval body
+      ctx.fillStyle = '#FFD23F';
+      ctx.strokeStyle = '#C98B12';
+      ctx.lineWidth = 2.6;
+      const puffs = [
+        [-19, 5, 8.5], [19, 5, 8.5], [-11, 15, 8], [11, 15, 8],
+        [-11, -14, 8], [0, -17.5, 9], [11, -14, 8]
+      ];
+      puffs.forEach(([px, py, pr]) => {
+        ctx.beginPath();
+        ctx.arc(px, py, pr, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+      });
+
+      ctx.fillStyle = '#FFF078';
+      ctx.beginPath();
+      ctx.ellipse(0, 3.5, 22, 16.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = '#F7D59C';
+      ctx.beginPath();
+      ctx.ellipse(6, -6, 12, 10, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = '#1E0F04';
+      ctx.beginPath();
+      ctx.ellipse(3, -8, 3.6, 4.6, 0, 0, Math.PI * 2);
+      ctx.ellipse(12, -9, 3.2, 4.2, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = '#F47216';
+      ctx.strokeStyle = '#9E3404';
+      ctx.beginPath();
+      ctx.moveTo(5, -3);
+      ctx.quadraticCurveTo(21, -4, 22, 1.5);
+      ctx.quadraticCurveTo(21, 6, 5, 5);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    }
+
+    function drawSurferDuck(ctx, p) {
+      // Surfboard underneath
+      ctx.fillStyle = '#06B6D4';
+      ctx.strokeStyle = '#0F172A';
+      ctx.lineWidth = 2.8;
+      ctx.beginPath();
+      ctx.roundRect(-24, 22, 52, 8, 4);
+      ctx.fill();
+      ctx.stroke();
+
+      // Duck body
+      ctx.fillStyle = '#FACC15';
+      ctx.strokeStyle = '#592C0C';
+      ctx.lineWidth = 3.2;
+      ctx.beginPath();
+      ctx.ellipse(0, 3.5, 23.5, 16.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Sun shades
+      ctx.fillStyle = '#0F172A';
+      ctx.beginPath();
+      ctx.roundRect(-4, -12, 12, 8.5, 2.5);
+      ctx.roundRect(10, -12, 12, 8.5, 2.5);
+      ctx.fill();
+
+      ctx.strokeStyle = '#38BDF8';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(0, -10);
+      ctx.lineTo(3, -5);
+      ctx.moveTo(14, -10);
+      ctx.lineTo(17, -5);
+      ctx.stroke();
+
+      // Beak
+      ctx.fillStyle = '#F97316';
+      ctx.strokeStyle = '#592C0C';
+      ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      ctx.moveTo(5, 0);
+      ctx.quadraticCurveTo(21, -1, 22, 4);
+      ctx.quadraticCurveTo(21, 9, 5, 8);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    }
+
+    function drawSparkleDuck(ctx, p) {
+      // Twinkling star aura
+      ctx.save();
+      ctx.strokeStyle = 'rgba(165, 180, 252, 0.7)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(0, 2, 28 + Math.sin(p.runCycle * 0.6) * 2, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+
+      const legSwing = Math.sin(p.runCycle) * 0.35;
+      drawWebbedFoot(ctx, -8, 28, legSwing, '#FB923C', '#1E1B4B');
+      drawWebbedFoot(ctx, 8, 28, -legSwing, '#FB923C', '#1E1B4B');
+
+      // Oval space suit body
+      ctx.fillStyle = '#E0E7FF';
+      ctx.strokeStyle = '#1E1B4B';
+      ctx.lineWidth = 3.2;
+      ctx.beginPath();
+      ctx.ellipse(0, 3.5, 24, 17, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Cosmic chest badge
+      ctx.fillStyle = '#818CF8';
+      ctx.beginPath();
+      ctx.ellipse(2, 6, 8, 6, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Helmet dome
+      ctx.fillStyle = 'rgba(56, 189, 248, 0.28)';
+      ctx.strokeStyle = '#1E1B4B';
+      ctx.lineWidth = 2.6;
+      ctx.beginPath();
+      ctx.ellipse(4, -8, 16, 13, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Oval face inside helmet
+      ctx.fillStyle = '#FDE047';
+      ctx.beginPath();
+      ctx.ellipse(4, -7, 12.5, 9.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Eyes & beak
+      ctx.fillStyle = '#0F172A';
+      ctx.beginPath();
+      ctx.arc(1, -8, 2.5, 0, Math.PI * 2);
+      ctx.arc(10, -8, 2.3, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = '#FB923C';
+      ctx.strokeStyle = '#1E1B4B';
+      ctx.beginPath();
+      ctx.moveTo(5, -4);
+      ctx.quadraticCurveTo(21, -5, 22, 0.5);
+      ctx.quadraticCurveTo(21, 5, 5, 4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    }
+
+    function drawHopperDuck(ctx, p) {
+      const earBounce = Math.sin(p.runCycle * 1.4) * 0.14;
+      const legSwing = Math.sin(p.runCycle) * 0.5;
+      drawWebbedFoot(ctx, -8, 28, legSwing, '#F97316', '#3F2E05');
+      drawWebbedFoot(ctx, 8, 28, -legSwing, '#F97316', '#3F2E05');
+
+      // Bunny ears on top
+      [-6, 7].forEach((ex, idx) => {
+        ctx.save();
+        ctx.translate(ex, -20);
+        ctx.rotate((idx === 0 ? -0.18 : 0.18) + (idx === 0 ? earBounce : -earBounce));
+        ctx.fillStyle = '#FEF08A';
+        ctx.strokeStyle = '#3F2E05';
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.ellipse(0, -6, 5, 11, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#F9A8D4';
+        ctx.beginPath();
+        ctx.ellipse(0, -6, 2.2, 6.8, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+
+      // Oval duck body
+      ctx.fillStyle = '#FDE047';
+      ctx.strokeStyle = '#3F2E05';
+      ctx.lineWidth = 3.2;
+      ctx.beginPath();
+      ctx.ellipse(0, 3.5, 24, 17, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Eyes & beak
+      ctx.fillStyle = '#1E1B4B';
+      ctx.beginPath();
+      ctx.arc(2, -6, 3, 0, Math.PI * 2);
+      ctx.arc(12, -7, 2.8, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = '#F97316';
+      ctx.strokeStyle = '#3F2E05';
+      ctx.beginPath();
+      ctx.moveTo(5, -1);
+      ctx.quadraticCurveTo(21, -2, 22, 3.5);
+      ctx.quadraticCurveTo(21, 8, 5, 7);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    }
+
+    function drawQuackRockstarDuck(ctx, p) {
+      const legSwing = Math.sin(p.runCycle) * 0.46;
+      drawWebbedFoot(ctx, -8, 28, legSwing, '#F97316', '#18181B');
+      drawWebbedFoot(ctx, 8, 28, -legSwing, '#F97316', '#18181B');
+
+      // Rocker mohawk spikes
+      ctx.fillStyle = '#EC4899';
+      ctx.strokeStyle = '#18181B';
+      ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      ctx.moveTo(-10, -13);
+      ctx.lineTo(-15, -25);
+      ctx.lineTo(-3, -15);
+      ctx.lineTo(1, -27);
+      ctx.lineTo(6, -15);
+      ctx.lineTo(14, -24);
+      ctx.lineTo(11, -12);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // Oval rockstar body
+      ctx.fillStyle = '#FACC15';
+      ctx.strokeStyle = '#18181B';
+      ctx.lineWidth = 3.2;
+      ctx.beginPath();
+      ctx.ellipse(0, 3.5, 24, 17, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Purple star shades
+      ctx.fillStyle = '#A855F7';
+      ctx.beginPath();
+      ctx.roundRect(-2, -11, 11, 8, 2.5);
+      ctx.roundRect(11, -11, 11, 8, 2.5);
+      ctx.fill();
+      ctx.stroke();
+
+      // Beak
+      ctx.fillStyle = '#F97316';
+      ctx.beginPath();
+      ctx.moveTo(5, 0);
+      ctx.quadraticCurveTo(22, -1, 23, 4.5);
+      ctx.quadraticCurveTo(22, 9, 5, 8);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // Electric guitar strap & body
+      ctx.strokeStyle = '#F472B6';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(-6, -6);
+      ctx.lineTo(4, 12);
+      ctx.stroke();
+
+      ctx.fillStyle = '#EF4444';
+      ctx.strokeStyle = '#18181B';
+      ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      ctx.ellipse(-10, 10, 10, 6.5, -0.35, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = '#E4E4E7';
+      ctx.fillRect(-2, 4, 22, 4);
+      ctx.strokeRect(-2, 4, 22, 4);
+    }
+
+    function drawPlayer() {
+      const p = state.player;
+      const hero = getCurrentHero();
+      if (p.invulnTimer > 0 && Math.floor(p.invulnTimer * 18) % 2 === 0) {
+        return;
+      }
+
+      ctx.save();
+      const centerX = p.x + p.width / 2;
+      const bottomY = p.y + p.height;
+      ctx.translate(centerX, bottomY);
+
+      let sx = p.squashX;
+      let sy = p.squashY;
+      if (p.isDucking) {
+        sx = 1.22;
+        sy = 0.68;
+      }
+      ctx.scale(sx, sy);
+      ctx.translate(0, -p.height / 2);
+
+      if (hero.id === 'sailor') {
+        drawSailorDuck(ctx, p);
+      } else if (hero.id === 'chef') {
+        drawChefDuck(ctx, p);
+      } else if (hero.id === 'wooly') {
+        drawWoolyDuck(ctx, p);
+      } else if (hero.id === 'surfer') {
+        drawSurferDuck(ctx, p);
+      } else if (hero.id === 'sparkle') {
+        drawSparkleDuck(ctx, p);
+      } else if (hero.id === 'hopper') {
+        drawHopperDuck(ctx, p);
+      } else {
+        drawQuackRockstarDuck(ctx, p);
+      }
+
+      ctx.restore();
+    }
+
+    function drawObstacle(obs) {
+      ctx.save();
+      ctx.translate(obs.x + obs.width / 2, obs.y + obs.height / 2);
+
+      if (obs.type === 'rival') {
+        const rKind = obs.rivalKind || state.selectedHeroId;
+        if (rKind === 'sailor') {
+          ctx.fillStyle = '#1E293B';
+          ctx.strokeStyle = '#090D16';
+          ctx.lineWidth = 2.6;
+          ctx.beginPath();
+          ctx.ellipse(0, 2, 20, 16, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#0F172A';
+          ctx.beginPath();
+          ctx.moveTo(-22, -8);
+          ctx.quadraticCurveTo(0, -24, 22, -8);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#FACC15';
+          ctx.beginPath();
+          ctx.arc(-8, -2, 3, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = '#EF4444';
+          ctx.fillRect(-14, -4, 7, 5);
+        } else if (rKind === 'chef') {
+          const flicker = Math.sin(obs.phase * 2.5) * 4;
+          ctx.fillStyle = '#EF4444';
+          ctx.strokeStyle = '#7F1D1D';
+          ctx.lineWidth = 2.6;
+          ctx.beginPath();
+          ctx.moveTo(0, -24 + flicker);
+          ctx.quadraticCurveTo(22, -4, 15, 16);
+          ctx.quadraticCurveTo(0, 22, -15, 16);
+          ctx.quadraticCurveTo(-22, -4, 0, -24 + flicker);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#FDE047';
+          ctx.beginPath();
+          ctx.arc(0, 5, 10, 0, Math.PI * 2);
+          ctx.fill();
+        } else if (rKind === 'wooly') {
+          ctx.fillStyle = '#475569';
+          ctx.strokeStyle = '#0F172A';
+          ctx.lineWidth = 2.8;
+          ctx.beginPath();
+          ctx.ellipse(0, 2, 23, 15, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(-14, -8);
+          ctx.lineTo(-18, -22);
+          ctx.lineTo(-6, -12);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#FACC15';
+          ctx.beginPath();
+          ctx.arc(-11, -3, 2.8, 0, Math.PI * 2);
+          ctx.fill();
+        } else if (rKind === 'surfer') {
+          ctx.fillStyle = '#0284C7';
+          ctx.strokeStyle = '#082F49';
+          ctx.lineWidth = 2.8;
+          ctx.beginPath();
+          ctx.ellipse(0, 2, 25, 13, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(-4, -10);
+          ctx.lineTo(2, -24);
+          ctx.lineTo(10, -10);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(22, 0);
+          ctx.lineTo(34, -11);
+          ctx.lineTo(30, 2);
+          ctx.lineTo(34, 12);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+        } else if (rKind === 'sparkle') {
+          ctx.fillStyle = 'rgba(251, 146, 60, 0.55)';
+          ctx.beginPath();
+          ctx.moveTo(-4, -12);
+          ctx.lineTo(34, -18);
+          ctx.lineTo(28, 16);
+          ctx.closePath();
+          ctx.fill();
+          ctx.fillStyle = '#7E22CE';
+          ctx.strokeStyle = '#FDE047';
+          ctx.lineWidth = 2.6;
+          ctx.beginPath();
+          ctx.arc(-4, 0, 16, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+        } else if (rKind === 'hopper') {
+          ctx.fillStyle = '#EA580C';
+          ctx.strokeStyle = '#431407';
+          ctx.lineWidth = 2.6;
+          ctx.beginPath();
+          ctx.ellipse(0, 2, 22, 14, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(-12, -8);
+          ctx.lineTo(-16, -21);
+          ctx.lineTo(-4, -12);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#FEF9C3';
+          ctx.beginPath();
+          ctx.ellipse(16, 0, 9, 5, -0.3, 0, Math.PI * 2);
+          ctx.fill();
+        } else {
+          ctx.fillStyle = '#EC4899';
+          ctx.strokeStyle = '#18181B';
+          ctx.lineWidth = 2.6;
+          ctx.beginPath();
+          ctx.ellipse(0, 2, 21, 15, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#38BDF8';
+          ctx.beginPath();
+          ctx.arc(-8, -3, 4.5, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      } else if (obs.type === 'buoy_crate') {
+        ctx.fillStyle = '#EA580C';
+        ctx.strokeStyle = '#431407';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.roundRect(-22, -22, 44, 44, 7);
+        ctx.fill();
+        ctx.stroke();
+        ctx.strokeStyle = '#FED7AA';
+        ctx.beginPath();
+        ctx.moveTo(-12, -12);
+        ctx.lineTo(12, 12);
+        ctx.moveTo(12, -12);
+        ctx.lineTo(-12, 12);
+        ctx.stroke();
+      } else if (obs.type === 'rolling_cart') {
+        ctx.fillStyle = '#F472B6';
+        ctx.strokeStyle = '#4A2C12';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.roundRect(-22, -18, 44, 28, 6);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#334155';
+        ctx.beginPath();
+        ctx.arc(-12, 14, 7, 0, Math.PI * 2);
+        ctx.arc(12, 14, 7, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (obs.type === 'storm_puff') {
+        ctx.fillStyle = '#64748B';
+        ctx.strokeStyle = '#1E293B';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.arc(-10, 4, 14, 0, Math.PI * 2);
+        ctx.arc(10, 4, 14, 0, Math.PI * 2);
+        ctx.arc(0, -8, 17, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+      } else if (obs.type === 'reef_boulder') {
+        ctx.fillStyle = '#0284C7';
+        ctx.strokeStyle = '#082F49';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.arc(0, 2, 21, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+      } else if (obs.type === 'asteroid_rock') {
+        ctx.fillStyle = '#6366F1';
+        ctx.strokeStyle = '#1E1B4B';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.arc(0, 2, 21, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+      } else if (obs.type === 'carrot_crate') {
+        ctx.fillStyle = '#F97316';
+        ctx.strokeStyle = '#431407';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.roundRect(-22, -20, 44, 40, 8);
+        ctx.fill();
+        ctx.stroke();
+      } else if (obs.type === 'amp_speaker') {
+        ctx.fillStyle = '#27272A';
+        ctx.strokeStyle = '#EC4899';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.roundRect(-22, -22, 44, 44, 6);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#EC4899';
+        ctx.beginPath();
+        ctx.arc(0, 0, 10, 0, Math.PI * 2);
+        ctx.fill();
+      } else {
+        // Tall totem / post / pillar
+        ctx.fillStyle = '#DC2626';
+        ctx.strokeStyle = '#450A0A';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.roundRect(-18, -32, 36, 64, 6);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#FDE047';
+        ctx.fillRect(-18, -10, 36, 12);
+        ctx.strokeRect(-18, -10, 36, 12);
+      }
+
+      ctx.restore();
+    }
+
+    function drawCollectibles() {
+      state.collectibles.forEach(item => {
+        const y = item.y + Math.sin(item.bobPhase) * 6;
+        ctx.save();
+        ctx.translate(item.x, y);
+
+        if (item.isFeather) {
+          ctx.fillStyle = '#FDE047';
+          ctx.strokeStyle = '#92400E';
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.ellipse(0, 0, 16, 8, -0.45, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+        } else {
+          ctx.fillStyle = '#38BDF8';
+          ctx.strokeStyle = '#0369A1';
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.arc(0, 0, item.radius, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+        }
+        ctx.restore();
+      });
+    }
+
+    function drawParticlesAndTexts() {
+      state.particles.forEach(pt => {
+        ctx.save();
+        ctx.globalAlpha = pt.alpha;
+        ctx.fillStyle = pt.color;
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, pt.size, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+
+      state.floatingTexts.forEach(ft => {
+        ctx.save();
+        ctx.globalAlpha = ft.alpha;
+        ctx.font = '800 15px Fredoka, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = 'rgba(15, 23, 42, 0.85)';
+        ctx.strokeText(ft.text, ft.x, ft.y);
+        ctx.fillStyle = ft.color;
+        ctx.fillText(ft.text, ft.x, ft.y);
+        ctx.restore();
+      });
+    }
+
+    function renderFrame() {
+      ctx.save();
+      let shakeX = 0;
+      let shakeY = 0;
+      if (state.screenShake > 0) {
+        shakeX = (Math.random() - 0.5) * state.screenShake;
+        shakeY = (Math.random() - 0.5) * state.screenShake;
+      }
+      if (state.earthquakeTimer > 0) {
+        shakeY += Math.sin(performance.now() * 0.05) * state.earthquakeMagnitude;
+      }
+      ctx.translate(shakeX, shakeY);
+
+      drawBackground();
+      drawCollectibles();
+      state.obstacles.forEach(drawObstacle);
+      drawPlayer();
+      drawParticlesAndTexts();
+
+      ctx.restore();
+    }
+
+    function renderStartHeroCards() {
+      const container = document.getElementById('start-hero-cards');
+      container.innerHTML = '';
+
+      HERO_ORDER.forEach(id => {
+        const h = HEROES[id];
+        const unlocked = isHeroUnlocked(id);
+        const selected = state.selectedHeroId === id;
+
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.disabled = !unlocked;
+        card.className = `p-2 sm:p-2.5 rounded-2xl border-2 text-left transition flex flex-col justify-between ${
+          selected
+            ? 'bg-amber-50 border-amber-500 shadow-md ring-2 ring-amber-300'
+            : unlocked
+              ? 'bg-white border-sky-200 hover:border-sky-400 cursor-pointer'
+              : 'bg-slate-100 border-slate-200 opacity-75 cursor-not-allowed'
+        }`;
+
+        card.innerHTML = `
+          <div class="flex items-center gap-2 mb-1">
+            <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-center shrink-0 overflow-hidden">
+              ${h.svg}
+            </div>
+            <div class="min-w-0">
+              <div class="font-display font-bold text-sm sm:text-base text-slate-900 truncate">${h.name}</div>
+              <div class="text-[10px] font-extrabold ${unlocked ? 'text-emerald-700' : 'text-purple-700'}">
+                ${unlocked ? (selected ? '★ Selected' : 'Unlocked') : `🔒 Lv.${h.unlockLevel}`}
+              </div>
+            </div>
+          </div>
+          <div class="text-[10px] sm:text-[11px] font-bold text-slate-600 leading-snug line-clamp-2">
+            ${h.abilityName}
+          </div>
+        `;
+
+        if (unlocked) {
+          card.addEventListener('click', () => {
+            selectHero(id);
+            renderStartHeroCards();
+          });
+        }
+        container.appendChild(card);
+      });
+    }
+
+    function renderPauseSwitcher() {
+      const container = document.getElementById('pause-hero-switcher');
+      container.innerHTML = '';
+
+      HERO_ORDER.forEach(id => {
+        const h = HEROES[id];
+        const unlocked = isHeroUnlocked(id);
+        const selected = state.selectedHeroId === id;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.disabled = !unlocked;
+        btn.className = `p-2 rounded-2xl border-2 text-center transition ${
+          selected
+            ? 'bg-amber-100 border-amber-500 font-extrabold'
+            : unlocked
+              ? 'bg-sky-50 border-sky-200 hover:border-sky-400 cursor-pointer'
+              : 'bg-slate-100 border-slate-200 opacity-60 cursor-not-allowed'
+        }`;
+
+        btn.innerHTML = `
+          <div class="w-10 h-10 mx-auto mb-1">${h.svg}</div>
+          <div class="font-display text-xs sm:text-sm font-bold text-slate-900">${h.name}</div>
+          <div class="text-[10px] font-bold ${unlocked ? 'text-sky-700' : 'text-purple-700'}">
+            ${unlocked ? (selected ? 'Active' : 'Select') : `Lv.${h.unlockLevel}`}
+          </div>
+        `;
+
+        if (unlocked) {
+          btn.addEventListener('click', () => {
+            selectHero(id);
+            renderPauseSwitcher();
+          });
+        }
+        container.appendChild(btn);
+      });
+    }
+
+    function renderRosterModal() {
+      const list = document.getElementById('roster-list');
+      list.innerHTML = '';
+
+      HERO_ORDER.forEach(id => {
+        const h = HEROES[id];
+        const unlocked = isHeroUnlocked(id);
+        const card = document.createElement('div');
+        card.className = `p-3 rounded-2xl border-2 bg-white flex gap-3 items-start ${
+          unlocked ? 'border-purple-200' : 'border-slate-200 opacity-80'
+        }`;
+        card.innerHTML = `
+          <div class="w-12 h-12 rounded-xl bg-purple-50 border border-purple-200 p-1 shrink-0">${h.svg}</div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="font-display font-bold text-base text-slate-900">${h.name}</span>
+              <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full ${h.badgeColor}">
+                ${unlocked ? `Unlocked • ${h.themeLabel}` : `Unlocks at Lv.${h.unlockLevel}`}
+              </span>
+            </div>
+            <p class="text-xs font-bold text-purple-800 mt-0.5">${h.abilityName}</p>
+            <p class="text-[11px] text-slate-600 mt-1 leading-snug">${h.description}</p>
+          </div>
+        `;
+        list.appendChild(card);
+      });
+
+      HERO_ORDER.forEach(id => {
+        const h = HEROES[id];
+        const r = DUCK_RIVALS[id];
+        const rCard = document.createElement('div');
+        rCard.className = 'p-3 rounded-2xl border-2 border-rose-200 bg-rose-50/60 flex gap-3 items-start';
+        rCard.innerHTML = `
+          <div class="w-11 h-11 rounded-xl bg-white border border-rose-200 flex items-center justify-center shrink-0 font-display font-extrabold text-sm" style="color:${r.color}">
+            ${r.name[0]}
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="font-display font-bold text-sm text-rose-950">${r.name}</span>
+              <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-rose-200 text-rose-900">vs ${h.name}</span>
+            </div>
+            <p class="text-[11px] text-rose-900/85 mt-1 leading-snug">${r.description}</p>
+          </div>
+        `;
+        list.appendChild(rCard);
+      });
+    }
+
+    function syncAllUI() {
+      const hero = getCurrentHero();
+      document.getElementById('header-max-level').textContent = state.maxUnlockedLevel;
+      document.getElementById('hud-hero-name').textContent = hero.name;
+      document.getElementById('hud-hero-avatar').innerHTML = hero.svg;
+      document.getElementById('hud-level').textContent = state.level;
+      document.getElementById('hud-score').textContent = Math.floor(state.score);
+
+      const pct = Math.min(100, Math.max(0, (state.xp / state.xpToNext) * 100));
+      document.getElementById('hud-xp-bar').style.width = `${pct}%`;
+
+      const nextLocked = HERO_ORDER.find(id => !isHeroUnlocked(id));
+      document.getElementById('hud-next-unlock').textContent = nextLocked
+        ? `Next: ${HEROES[nextLocked].name} at Lv.${HEROES[nextLocked].unlockLevel}`
+        : 'All Ducks Unlocked!';
+
+      let heartsStr = '';
+      for (let i = 0; i < state.maxHearts; i++) {
+        heartsStr += i < state.hearts ? '❤️' : '🖤';
+      }
+      document.getElementById('hud-hearts').textContent = heartsStr;
+
+      const specialWrap = document.getElementById('hud-special-power');
+      const specialLabels = {
+        wooly: '☁️ Wooly Gust Blast:',
+        surfer: '🏄 Tidal Wave Surge:',
+        sparkle: '✨ Cosmic Star Burst:',
+        hopper: '🐰 Spring Mega-Hop:',
+        quack: '🎸 Rockstar Sonic Quack:'
+      };
+      if (specialLabels[hero.id]) {
+        specialWrap.classList.remove('hidden');
+        document.getElementById('hud-special-label').textContent = specialLabels[hero.id];
+        document.getElementById('hud-special-bar').style.width = `${state.specialCharge}%`;
+      } else {
+        specialWrap.classList.add('hidden');
+      }
+    }
+
+    function gameLoop(timestamp) {
+      if (!state.lastTime) state.lastTime = timestamp;
+      const dt = Math.min(0.05, (timestamp - state.lastTime) / 1000);
+      state.lastTime = timestamp;
+
+      if (state.mode === 'playing') {
+        updatePlaying(dt);
+      } else if (state.mode === 'start') {
+        state.worldScroll += dt * 95;
+        state.player.runCycle += dt * 5;
+        state.player.y = state.groundY - state.player.height;
+      }
+
+      renderFrame();
+      requestAnimationFrame(gameLoop);
+    }
+
+    // Event Listeners
+    document.getElementById('btn-start-game').addEventListener('click', startNewGame);
+    document.getElementById('btn-resume').addEventListener('click', togglePause);
+    document.getElementById('btn-restart-pause').addEventListener('click', startNewGame);
+    document.getElementById('btn-play-again').addEventListener('click', startNewGame);
+
+    document.getElementById('btn-go-menu').addEventListener('click', () => {
+      state.mode = 'start';
+      renderStartHeroCards();
+      setOverlay('start');
+      syncAllUI();
+    });
+
+    document.getElementById('btn-pause').addEventListener('click', togglePause);
+    document.getElementById('hud-switch-btn').addEventListener('click', cycleUnlockedHero);
+
+    document.getElementById('banner-switch-btn').addEventListener('click', () => {
+      if (state.pendingUnlockHeroId && isHeroUnlocked(state.pendingUnlockHeroId)) {
+        selectHero(state.pendingUnlockHeroId);
+        state.pendingUnlockHeroId = null;
+        showNextBanner();
+      }
+    });
+
+    document.getElementById('btn-sound').addEventListener('click', () => {
+      const muted = sfx.toggleMute();
+      document.getElementById('btn-sound').textContent = muted ? '🔇' : '🔊';
+    });
+
+    document.getElementById('btn-open-roster').addEventListener('click', () => {
+      if (state.mode === 'playing') togglePause();
+      renderRosterModal();
+      document.getElementById('modal-roster').classList.remove('hidden');
+    });
+
+    function closeRoster() {
+      document.getElementById('modal-roster').classList.add('hidden');
+    }
+    document.getElementById('btn-close-roster').addEventListener('click', closeRoster);
+    document.getElementById('btn-close-roster-bottom').addEventListener('click', closeRoster);
+
+    // Touch / Pointer controls
+    const touchJumpBtn = document.getElementById('touch-jump');
+    const touchDuckBtn = document.getElementById('touch-duck');
+    const touchSpecialBtn = document.getElementById('touch-special');
+
+    touchJumpBtn.addEventListener('pointerdown', e => {
+      e.preventDefault();
+      state.keys.jumpHeld = true;
+      performJump();
+    });
+    touchJumpBtn.addEventListener('pointerup', () => { state.keys.jumpHeld = false; });
+    touchJumpBtn.addEventListener('pointercancel', () => { state.keys.jumpHeld = false; });
+
+    touchDuckBtn.addEventListener('pointerdown', e => {
+      e.preventDefault();
+      performDuckOrDive(true);
+    });
+    touchDuckBtn.addEventListener('pointerup', () => { performDuckOrDive(false); });
+    touchDuckBtn.addEventListener('pointercancel', () => { performDuckOrDive(false); });
+
+    touchSpecialBtn.addEventListener('pointerdown', e => {
+      e.preventDefault();
+      triggerHeroSpecial();
+    });
+
+    canvas.addEventListener('pointerdown', e => {
+      if (state.mode === 'playing') {
+        e.preventDefault();
+        state.keys.jumpHeld = true;
+        performJump();
+      }
+    });
+    window.addEventListener('pointerup', () => {
+      state.keys.jumpHeld = false;
+    });
+
+    // Keyboard controls
+    window.addEventListener('keydown', e => {
+      if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') {
+        if (state.mode === 'playing') {
+          e.preventDefault();
+          if (!e.repeat) {
+            state.keys.jumpHeld = true;
+            performJump();
+          }
+        }
+      } else if (e.code === 'ArrowDown' || e.code === 'KeyS') {
+        if (state.mode === 'playing') {
+          e.preventDefault();
+          if (!e.repeat) performDuckOrDive(true);
+        }
+      } else if (e.code === 'KeyE' || e.code === 'ShiftLeft' || e.code === 'ShiftRight') {
+        if (state.mode === 'playing' && !e.repeat) {
+          e.preventDefault();
+          triggerHeroSpecial();
+        }
+      } else if (e.code === 'KeyC') {
+        if (state.mode === 'playing' && !e.repeat) {
+          cycleUnlockedHero();
+        }
+      } else if (e.code === 'Escape' || e.code === 'KeyP') {
+        if (state.mode === 'playing' || state.mode === 'paused') {
+          togglePause();
+        }
+      }
+    });
+
+    window.addEventListener('keyup', e => {
+      if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') {
+        state.keys.jumpHeld = false;
+      } else if (e.code === 'ArrowDown' || e.code === 'KeyS') {
+        performDuckOrDive(false);
+      }
+    });
+
+    // Boot
+    resizeCanvas();
+    renderStartHeroCards();
+    syncAllUI();
+    requestAnimationFrame(gameLoop);
+  </script>
+</body>
+</html>
