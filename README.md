@@ -5,7 +5,6 @@ Rush for Ducks
 An arcade endless-runner and platformer built as an installable Progressive Web App (PWA) and hosted on GitHub Pages.
 
 📱 Scan to Play on Mobile:
-
 <br />
 <img width="220" alt="Rush for Ducks QR Code" src="https://github.com/user-attachments/assets/c196bcbf-447a-47ff-874c-1a17ef35fde4" />
 
