@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rush for Ducks Emblem">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a103c" />
+      <stop offset="55%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+    <linearGradient id="duckGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="100%" stop-color="#facc15" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#bgGrad)" stroke="#ffffff" stroke-width="16" />
+
+  
+  <path d="M74 176 H142 M58 232 H126 M82 288 H138" stroke="#e0f2fe" stroke-width="12" stroke-linecap="round" opacity="0.7" />
+
+  
+  <ellipse cx="264" cy="304" rx="116" ry="86" fill="url(#duckGrad)" stroke="#451a03" stroke-width="14" />
+
+  
+  <circle cx="298" cy="196" r="64" fill="url(#duckGrad)" stroke="#451a03" stroke-width="14" />
+
+  
+  <path d="M254 140 L272 104 L298 134 L326 102 L342 140 Z" fill="#ffffff" stroke="#451a03" stroke-width="10" stroke-linejoin="round" />
+
+  
+  <circle cx="322" cy="184" r="11" fill="#1e1b4b" />
+  <circle cx="326" cy="180" r="4" fill="#ffffff" />
+
+  
+  <path d="M348 202 Q418 198 422 222 Q418 246 348 240 Z" fill="#f97316" stroke="#451a03" stroke-width="12" stroke-linejoin="round" />
+
+  
+  <path d="M228 386 L216 424 M192 432 L216 422 L238 434 Z" fill="#f97316" stroke="#451a03" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M292 386 L304 424 M280 434 L304 422 L326 432 Z" fill="#f97316" stroke="#451a03" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
