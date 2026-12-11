@@ -24,7 +24,7 @@ Sparkle (Level 16): Starlight cosmo duck with a helmet aura, triple-flap lift, a
 
 Hopper (Level 19): Bunny-eared spring duck with extra hearts, triple-flap lift, and a Spring Mega-Hop on the sunlit garden path (Rival: Burrow Bandit).
 
-Quack (Level 22): Mohawk rockstar duck with electric guitar flair, triple-flap lift, and a Rockstar Sonic Quack at the sunset stage pier (Rival: Feedback Gremlin).
+Quack (Level 22): Rockstar duck with electric guitar flair, triple-flap lift, and a Rockstar Sonic Quack at the sunset stage pier (Rival: Feedback Gremlin).
 
 ## Gameplay & Controls
 
