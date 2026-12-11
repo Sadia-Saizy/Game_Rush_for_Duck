@@ -1,3 +1,7 @@
+📱 **Now on the App Store:** [Download Rush for Ducks for iPhone and iPad](https://apps.apple.com/us/app/rush-for-ducks/id6843839583)
+
+> This page describes the original web version. The iPhone and iPad app on the App Store has its own ducks, worlds, and Easy Mode.
+
 ## Rush for Ducks
 An arcade endless-runner and platformer built as an installable Progressive Web App (PWA) and hosted on GitHub Pages.
 
@@ -8,7 +12,7 @@ An arcade endless-runner and platformer built as an installable Progressive Web 
 
 ## Playable Cast & Rivals
 
-Sailor Duck (Level 1): Sailoe duck in a white cap with an anchor emblem and double-flap agility along the harbor pier (Rival: Barnacle Crow).
+Sailor Duck (Level 1): Sailor duck in a white cap with an anchor emblem and double-flap agility along the harbor pier (Rival: Barnacle Crow).
 
 Chef Duck (Level 3): Pastry chef duck in a pink toque hat and apron featuring air gliding and a mid-air dive ground-smash earthquake on the sunny bistro terrace (Rival: Skillet Ember).
 
